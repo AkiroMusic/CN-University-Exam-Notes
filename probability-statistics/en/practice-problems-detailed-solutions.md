@@ -34,7 +34,7 @@
 
 $$P_{A}=\frac{|A|}{|\Omega|}=\frac{5040}{10000}=0.504.$$
 
-**【Note】** This is the classical model. The slides give two equivalent views: digit by digit, the product $1\times0.9\times0.8\times0.7=0.504$ (multiplication of conditional probabilities); globally, the ratio of permutations $\dfrac{P_{10}^4}{10^4}$. “Sequential” and “global counting” must refer to the same sample space.
+**Note:** This is the classical model. The slides give two equivalent views: digit by digit, the product $1\times0.9\times0.8\times0.7=0.504$ (multiplication of conditional probabilities); globally, the ratio of permutations $\dfrac{P_{10}^4}{10^4}$. “Sequential” and “global counting” must refer to the same sample space.
 
 ## Problem 2 (Drawing defectives)
 
@@ -50,7 +50,7 @@ $$P_{A}=\frac{P_3^3}{P_{10}^3}=\frac{3!\,7!}{10!}=\frac{1}{120}\approx0.0083.$$
 
 $$P_{A}=\frac{3^3}{10^3}=0.027.$$
 
-**【Note】** The slides stress: without replacement use permutations (or combinations); with replacement use powers. The two sample spaces differ and must not be mixed. Without replacement can also be handled by the multiplication rule: $\dfrac{3}{10}\cdot\dfrac{2}{9}\cdot\dfrac{1}{8}=\dfrac{1}{120}$.
+**Note:** The slides stress: without replacement use permutations (or combinations); with replacement use powers. The two sample spaces differ and must not be mixed. Without replacement can also be handled by the multiplication rule: $\dfrac{3}{10}\cdot\dfrac{2}{9}\cdot\dfrac{1}{8}=\dfrac{1}{120}$.
 
 ## Problem 3 (Divisible by 2 or 3)
 
@@ -60,7 +60,7 @@ $$P_{A}=\frac{3^3}{10^3}=0.027.$$
 
 $$P_{A\cup B}=P_{A}+P_{B}-P_{AB}=\frac{45+30-15}{90}=\frac{2}{3}.$$
 
-**【Note】** “At least one” calls for the union; counting $A\cup B$ directly double-counts, so the intersection must be subtracted — this is the meaning of the slides' difference-to-intersection identity $A\cup B=A\cup(B-AB)$.
+**Note:** “At least one” calls for the union; counting $A\cup B$ directly double-counts, so the intersection must be subtracted — this is the meaning of the slides' difference-to-intersection identity $A\cup B=A\cup(B-AB)$.
 
 ## Problem 4 (Drawing balls twice)
 
@@ -77,7 +77,7 @@ $$P_{R_1\bar R_2}+P_{\bar R_1R_2}=\frac{5}{7}\cdot\frac{2}{6}+\frac{2}{7}\cdot\f
 (3) “Same color” splits into red-red and white-white:
 $$P_{R_1R_2}+P_{\bar R_1\bar R_2}=\frac{5}{7}\cdot\frac{4}{6}+\frac{2}{7}\cdot\frac{1}{6}=\frac{11}{21}.$$
 
-**【Note】** The slides' “two most basic methods”: sequential (multiplication principle → conditional probability) and categorical (addition principle → add mutually exclusive cases). Parts (2) and (3) both use “classify first, then proceed step by step”.
+**Note:** The slides' “two most basic methods”: sequential (multiplication principle → conditional probability) and categorical (addition principle → add mutually exclusive cases). Parts (2) and (3) both use “classify first, then proceed step by step”.
 
 ## Problem 5 (Shoe pairing)
 
@@ -90,7 +90,7 @@ $$P_{A_i}=\frac{C_n^i\,C_{n-i}^{2r-2i}\,2^{2r-2i}}{C_{2n}^{2r}},\qquad i=0,1,\do
 
 Substituting: $P_{A_0}=\dfrac{C_n^{2r}2^{2r}}{C_{2n}^{2r}}$, $P_{A_1}=\dfrac{C_n^1C_{n-1}^{2r-2}2^{2r-2}}{C_{2n}^{2r}}$, $P_{A_2}=\dfrac{C_n^2C_{n-2}^{2r-4}2^{2r-4}}{C_{2n}^{2r}}$, and $P_{A_r}=\dfrac{C_n^r}{C_{2n}^{2r}}$ (then the $2r$ shoes are exactly $r$ complete pairs, so steps ② and ③ disappear).
 
-**【Note】** In sequential counting, each step must handle only the current constraint and must not overlap with earlier steps. The factor $2^{2r-2i}$ in step ③ is easy to miss; the denominator is always $C_{2n}^{2r}$, and numerator and denominator must count in the same sample space (the slides' discussion of the fairness of drawing lots).
+**Note:** In sequential counting, each step must handle only the current constraint and must not overlap with earlier steps. The factor $2^{2r-2i}$ in step ③ is easy to miss; the denominator is always $C_{2n}^{2r}$, and numerator and denominator must count in the same sample space (the slides' discussion of the fairness of drawing lots).
 
 ## Problem 6 (Tossing a coin $2n$ times)
 
@@ -104,7 +104,7 @@ so $P_{A}=\dfrac{1-P_{C}}{2}$, i.e.
 
 $$P_{A}=\frac{1}{2}-\frac{C_{2n}^n}{2^{2n+1}}=\frac{1}{2}\left(1-\frac{C_{2n}^n}{2^{2n}}\right).$$
 
-**【Note】** Computing $P_{A}=\sum_{k=n+1}^{2n}C_{2n}^k/2^{2n}$ directly requires summing a long series; using symmetry $P_{A}=P_{B}$ to convert to the complementary event is the key simplification (the solution idea of Course Example 1.6).
+**Note:** Computing $P_{A}=\sum_{k=n+1}^{2n}C_{2n}^k/2^{2n}$ directly requires summing a long series; using symmetry $P_{A}=P_{B}$ to convert to the complementary event is the key simplification (the solution idea of Course Example 1.6).
 
 ## Problem 7 (Choosing digits)
 
@@ -118,7 +118,7 @@ $$P_{A}=\frac{1}{2}-\frac{C_{2n}^n}{2^{2n+1}}=\frac{1}{2}\left(1-\frac{C_{2n}^n}
 
 $$P_{\text{no 0 or no 5}}=1-\frac{C_8^1}{C_{10}^3}=1-\frac{8}{120}=\frac{14}{15}.$$
 
-**【Note】** “Does not contain 0 or does not contain 5” = “at least one is missing” = the De Morgan law $\overline{A}\cup\overline{B}=\overline{AB}$; using the complement $P_{\bar A}=1-P_{A}$ is the least effort (an application of De Morgan's laws from the slides).
+**Note:** “Does not contain 0 or does not contain 5” = “at least one is missing” = the De Morgan law $\overline{A}\cup\overline{B}=\overline{AB}$; using the complement $P_{\bar A}=1-P_{A}$ is the least effort (an application of De Morgan's laws from the slides).
 
 ## Problem 8 (Drawing 3 of 12 balls)
 
@@ -134,7 +134,7 @@ $$P_{\text{no 0 or no 5}}=1-\frac{C_8^1}{C_{10}^3}=1-\frac{8}{120}=\frac{14}{15}
 
 (4) All white or all black (mutually exclusive, add): $P_{\text{same color}}=\dfrac{C_8^3+C_4^3}{C_{12}^3}=\dfrac{60}{220}=\dfrac{3}{11}$.
 
-**【Note】** Part (3) demonstrates the slides' “complement probability” trick: for problems containing “at least”, first think of $1-P_{\text{complement}}$.
+**Note:** Part (3) demonstrates the slides' “complement probability” trick: for problems containing “at least”, first think of $1-P_{\text{complement}}$.
 
 ## Problem 9 (Birthday problem)
 
@@ -144,7 +144,7 @@ $$P_{\text{no 0 or no 5}}=1-\frac{C_8^1}{C_{10}^3}=1-\frac{8}{120}=\frac{14}{15}
 
 $$P_{\bar A}=\left(\frac{364}{365}\right)^{500},\qquad P_{A}=1-\left(\frac{364}{365}\right)^{500}\approx0.7463.$$
 
-**【Note】** “At least one” → take the complement “none” → multiply the independent probabilities. This is the same technique as the slides' birthday problem (50 people all with different birthdays $\approx0.97$).
+**Note:** “At least one” → take the complement “none” → multiply the independent probabilities. This is the same technique as the slides' birthday problem (50 people all with different birthdays $\approx0.97$).
 
 ## Problem 10 (Round-table seating)
 
@@ -154,7 +154,7 @@ $$P_{\bar A}=\left(\frac{364}{365}\right)^{500},\qquad P_{A}=1-\left(\frac{364}{
 
 $$P_{A}=\frac{2}{n-1}.$$
 
-**【Note】** “Fix one person, then count the other” is the standard simplification for circular arrangements (the method of Course Example 1.10); it is more direct than the ratio “total arrangements $(n-1)!$, adjacent arrangements $2(n-2)!$”, and the two agree.
+**Note:** “Fix one person, then count the other” is the standard simplification for circular arrangements (the method of Course Example 1.10); it is more direct than the ratio “total arrangements $(n-1)!$, adjacent arrangements $2(n-2)!$”, and the two agree.
 
 ## Problem 11 (Book matching)
 
@@ -167,7 +167,7 @@ $$P_{A}=\frac{4}{6}=\frac{2}{3}.$$
 Another solution (inclusion–exclusion): let $A_i=$ “book $i$ is in its original position”. $P_{A_i}=\frac13$, $P_{A_iA_j}=\frac16$, $P_{A_1A_2A_3}=\frac16$,
 $$P_{A_1\cup A_2\cup A_3}=3\cdot\frac13-3\cdot\frac16+\frac16=\frac23.$$
 
-**【Note】** For small samples, direct enumeration is safest; for larger samples use the general addition formula (the three-term inclusion–exclusion in the slides' “Properties of probability” section).
+**Note:** For small samples, direct enumeration is safest; for larger samples use the general addition formula (the three-term inclusion–exclusion in the slides' “Properties of probability” section).
 
 ## Problem 12 (Coins totaling more than 10 fen)
 
@@ -178,7 +178,7 @@ $$P_{A_1\cup A_2\cup A_3}=3\cdot\frac13-3\cdot\frac16+\frac16=\frac23.$$
 
 $$P_{\text{more than 10 fen}}=\frac{56+60+10}{252}=\frac{126}{252}=0.5.$$
 
-**【Note】** The classification must be “no overlap, no omissions” (the slides' words): one 5-fen + one 2-fen + three 1-fen = 10 fen does not “exceed”; with no 5-fen the maximum is 8 fen. Both must be excluded.
+**Note:** The classification must be “no overlap, no omissions” (the slides' words): one 5-fen + one 2-fen + three 1-fen = 10 fen does not “exceed”; with no 5-fen the maximum is 8 fen. Both must be excluded.
 
 ## Problem 13 (At least 4 defectives)
 
@@ -188,7 +188,7 @@ $$P_{\text{more than 10 fen}}=\frac{56+60+10}{252}=\frac{126}{252}=0.5.$$
 
 $$P_{\text{at least 4 defectives}}=\frac{C_{10}^4C_{30}^1+C_{10}^5}{C_{40}^5}=\frac{6300+252}{658008}=\frac{6552}{658008}=\frac{7}{703}\approx0.00996.$$
 
-**【Note】** A direct application of the sampling model “the number of defectives $X=k$ has probability $C_a^kC_b^{n-k}/C_{a+b}^n$” (the slides' hypergeometric distribution).
+**Note:** A direct application of the sampling model “the number of defectives $X=k$ has probability $C_a^kC_b^{n-k}/C_{a+b}^n$” (the slides' hypergeometric distribution).
 
 ## Problem 14 (Drawing lots with replacement)
 
@@ -198,7 +198,7 @@ $$P_{\text{at least 4 defectives}}=\frac{C_{10}^4C_{30}^1+C_{10}^5}{C_{40}^5}=\f
 
 $$P_{\text{at least one lot never drawn}}=1-\frac{3!}{3^3}=1-\frac{6}{27}=\frac79.$$
 
-**【Note】** With-replacement problems count sample points with powers; “every lot is drawn” is equivalent to “the draws form a permutation” — translating the abstract condition into a countable structure is the key.
+**Note:** With-replacement problems count sample points with powers; “every lot is drawn” is equivalent to “the draws form a permutation” — translating the abstract condition into a countable structure is the key.
 
 ## Problem 15 (Dialing a phone)
 
@@ -210,7 +210,7 @@ $$P_{A}=1-P_{\bar A}=1-\frac{9}{10}\cdot\frac89\cdot\frac78=\frac{3}{10}.$$
 
 If the last digit is known to be odd (5 possibilities): $P_{A}=1-\dfrac45\cdot\dfrac34\cdot\dfrac23=\dfrac35$.
 
-**【Note】** Exactly as in Course Example 1.15: dialing without repetition = sampling without replacement. One can also compute directly $P_{A}=\frac1{10}+\frac9{10}\cdot\frac19+\cdots=\frac{3}{10}$ (by cases); the two methods are equivalent.
+**Note:** Exactly as in Course Example 1.15: dialing without repetition = sampling without replacement. One can also compute directly $P_{A}=\frac1{10}+\frac9{10}\cdot\frac19+\cdots=\frac{3}{10}$ (by cases); the two methods are equivalent.
 
 ## Problem 16 (Student ID mix-up)
 
@@ -220,7 +220,7 @@ If the last digit is known to be odd (5 possibilities): $P_{A}=1-\dfrac45\cdot\d
 
 $$P_{A_1\cup A_2\cup A_3}=3\cdot\frac13-3\cdot\frac16+\frac16=\frac23,\qquad P_{\text{nobody gets their own}}=1-\frac23=\frac13.$$
 
-**【Note】** For general $n$ students, the probability that nobody gets their own ID (a derangement) is $\sum_{i=0}^n\frac{(-1)^i}{i!}\approx e^{-1}\approx0.368$, the famous result given in the slides.
+**Note:** For general $n$ students, the probability that nobody gets their own ID (a derangement) is $\sum_{i=0}^n\frac{(-1)^i}{i!}\approx e^{-1}\approx0.368$, the famous result given in the slides.
 
 ## Problem 17 (Two numbers in an interval)
 
@@ -240,7 +240,7 @@ $$P_{B}=\frac14+\int_{1/4}^{1}\frac{1}{4x}\,dx=\frac14\left(1+2\ln2\right)=\frac
 
 $$P_{AB}=\frac15+\int_{1/5}^{\frac{6-\sqrt{11}}{10}}\left(\frac65-x\right)dx+\int_{\frac{6-\sqrt{11}}{10}}^{\frac{6+\sqrt{11}}{10}}\frac{dx}{4x}+\int_{\frac{6+\sqrt{11}}{10}}^{1}\left(\frac65-x\right)dx=\frac{17-3\sqrt{11}}{25}+\frac12\ln\frac{6+\sqrt{11}}{5}\approx0.5932.$$
 
-**【Note】** The three steps of the geometric model (slides): define $\Omega$ → write the event as inequalities → take the area ratio (possibly by integration). In (3), first find the curve intersections to determine the breakpoints, then take “whichever is smaller” at each point ($\min\{6/5-x,\ 1/(4x)\}$).
+**Note:** The three steps of the geometric model (slides): define $\Omega$ → write the event as inequalities → take the area ratio (possibly by integration). In (3), first find the curve intersections to determine the breakpoints, then take “whichever is smaller” at each point ($\min\{6/5-x,\ 1/(4x)\}$).
 
 ## Problem 18 (Three points on a circle forming an acute triangle)
 
@@ -254,7 +254,7 @@ a triangle with legs $\pi$, $|D|=\frac{\pi^2}{2}$, $|\Omega|=\frac{(2\pi)^2}{2}=
 
 $$P_{D}=\frac{\pi^2/2}{2\pi^2}=\frac14.$$
 
-**【Note】** Translate “triangle shape” into “three arc lengths” (the core modeling step of geometric probability); “acute $\Leftrightarrow$ every arc $<\pi$” comes from the inscribed-angle theorem.
+**Note:** Translate “triangle shape” into “three arc lengths” (the core modeling step of geometric probability); “acute $\Leftrightarrow$ every arc $<\pi$” comes from the inscribed-angle theorem.
 
 ## Problem 19 (Meeting while waiting for the bus)
 
@@ -268,7 +268,7 @@ $$P_{D}=\frac{\pi^2/2}{2\pi^2}=\frac14.$$
 
 $$P_{\text{same or adjacent period}}=\frac{4+6}{16}=\frac58.$$
 
-**【Note】** Continuous uniform arrivals + equally spaced buses = treat the periods as equally likely sample points (a discretization of the geometric model). This is the bus version of the meeting problem (the slides' 5/9).
+**Note:** Continuous uniform arrivals + equally spaced buses = treat the periods as equally likely sample points (a discretization of the geometric model). This is the bus version of the meeting problem (the slides' 5/9).
 
 ## Problem 20 (Breaking a segment into a triangle)
 
@@ -282,7 +282,7 @@ a triangle with legs $a/2$, $|A|=\frac{a^2}{8}$,
 
 $$P_{A}=\frac{a^2/8}{a^2/2}=\frac14.$$
 
-**【Note】** This is Course Example 1.20; “the triangle condition $\Rightarrow$ every part $<a/2$” has the same origin as Problem 18.
+**Note:** This is Course Example 1.20; “the triangle condition $\Rightarrow$ every part $<a/2$” has the same origin as Problem 18.
 
 ## Problem 21 (Mine alarm system)
 
@@ -296,7 +296,7 @@ $$P_{A\cup B}=P_{A}+P_{\bar AB}=P_{A}+P_{\bar A}P_{B|\bar A}=0.92+0.08\times0.85
 (2) Definition of conditional probability:
 $$P_{A|\bar B}=\frac{P_{A\bar B}}{P_{\bar B}}=\frac{P_{A\cup B}-P_{B}}{1-P_{B}}=\frac{0.988-0.93}{0.07}\approx0.8286.$$
 
-**【Note】** In (1) we do not use $P_{A}+P_{B}-P_{AB}$ directly because $P_{AB}$ is unknown. In (2), $A\bar B=(A\cup B)-B$ (the difference-to-intersection identity $A\bar B=A-B$) is an application of the slides' identity.
+**Note:** In (1) we do not use $P_{A}+P_{B}-P_{AB}$ directly because $P_{AB}$ is unknown. In (2), $A\bar B=(A\cup B)-B$ (the difference-to-intersection identity $A\bar B=A-B$) is an application of the slides' identity.
 
 ## Problem 22 (Three boxes)
 
@@ -306,7 +306,7 @@ $$P_{A|\bar B}=\frac{P_{A\bar B}}{P_{\bar B}}=\frac{P_{A\cup B}-P_{B}}{1-P_{B}}=
 
 $$P_{D}=P_{C}P_{D|C}+P_{\bar C}P_{D|\bar C}=\frac58\times\frac48+\frac38\times\frac68=\frac{19}{32}.$$
 
-**【Note】** Course Example 1.22: different experimental paths (going to different boxes) → use the mutually exclusive “paths” as a complete set, compute each path's conditional probability, and add.
+**Note:** Course Example 1.22: different experimental paths (going to different boxes) → use the mutually exclusive “paths” as a complete set, compute each path's conditional probability, and add.
 
 ## Problem 23 (Glassware inspection)
 
@@ -322,7 +322,7 @@ $$P_{B}=0.8\times1+0.15\times\frac56+0.05\times\frac{95}{138}=\frac{331}{345}.$$
 (2) Bayes (reason backward from the result):
 $$P_{A_0|B}=\frac{P_{A_0}P_{B|A_0}}{P_{B}}=\frac{0.8}{331/345}=\frac{276}{331}.$$
 
-**【Note】** “Inspecting and passing to infer box quality” is the typical Bayes scenario (the slides' “reason backward from the result”); $P_{B|A_i}$ is the hypergeometric probability that the sample contains no defective.
+**Note:** “Inspecting and passing to infer box quality” is the typical Bayes scenario (the slides' “reason backward from the result”); $P_{B|A_i}$ is the hypergeometric probability that the sample contains no defective.
 
 ## Problem 24 (New and old balls)
 
@@ -340,7 +340,7 @@ $$P_{B}=\sum_{i=0}^{3}\frac{C_9^iC_6^{3-i}}{C_{15}^3}\cdot\frac{C_{9-i}^3}{C_{15
 (2) Bayes:
 $$P_{A_2|B}=\frac{P_{A_2}P_{B|A_2}}{P_{B}}=\frac{7560}{18480}=\frac{9}{22}.$$
 
-**【Note】** The balls are put back “after the match”, but new balls have become old ones — the box composition changes with the first result, so the law of total probability is required; the denominator of the conditional probability is the answer to (1).
+**Note:** The balls are put back “after the match”, but new balls have become old ones — the box composition changes with the first result, so the law of total probability is required; the denominator of the conditional probability is the answer to (1).
 
 ## Problem 25 (Three artillery pieces)
 
@@ -358,7 +358,7 @@ $$P_{D}=0.47\times0.2+0.22\times0.6+0.03\times0.9=0.253.$$
 
 $$P_{\text{only A hit}|D}=\frac{0.07\times0.2}{0.253}=\frac{0.014}{0.253}=\frac{14}{253}\approx0.0553.$$
 
-**【Note】** The complete set is partitioned by “number of hits” rather than “who hit”, which reduces the number of events and clarifies the structure. The numerator in (2) is “the cause occurs” × “destroyed under that cause”, a further refinement of the Bayes numerator $P_{B_i}P_{D|B_i}$.
+**Note:** The complete set is partitioned by “number of hits” rather than “who hit”, which reduces the number of events and clarifies the structure. The numerator in (2) is “the cause occurs” × “destroyed under that cause”, a further refinement of the Bayes numerator $P_{B_i}P_{D|B_i}$.
 
 ## Problem 26 (Ship damage rate)
 
@@ -372,7 +372,7 @@ Bayes' formula:
 
 $$P_{A_0|B}=\frac{0.8\times0.941192}{0.8623536}\approx0.8731,\quad P_{A_1|B}\approx0.1268,\quad P_{A_2|B}\approx0.0001.$$
 
-**【Note】** Course Example 1.26; “(1 − damage rate)$^3$” uses independence and the binomial model (the “large lot” approximation in sampling).
+**Note:** Course Example 1.26; “(1 − damage rate)$^3$” uses independence and the binomial model (the “large lot” approximation in sampling).
 
 ## Problem 27 (Registration forms)
 
@@ -388,7 +388,7 @@ $$P_{A\bar B}=\frac13\left(\frac{3}{10}\cdot\frac{7}{9}+\frac{7}{15}\cdot\frac{8
 $$P_{\bar B}=\frac13\left(\frac{7}{10}+\frac{8}{15}+\frac{4}{5}\right)=\frac13\times\frac{61}{30}=\frac{61}{90},$$
 $$q=P_{A|\bar B}=\frac{P_{A\bar B}}{P_{\bar B}}=\frac{2/9}{61/90}=\frac{20}{61}.$$
 
-**【Note】** Drawing in sequence without replacement uses the conditional probability $P_{\text{male second}|\text{female first}}=\frac{\text{males}-?}{\text{total}-1}$ for each region, then combines them by total probability. Part (2) applies the definition of conditional probability (and the Bayes idea).
+**Note:** Drawing in sequence without replacement uses the conditional probability $P_{\text{male second}|\text{female first}}=\frac{\text{males}-?}{\text{total}-1}$ for each region, then combines them by total probability. Part (2) applies the definition of conditional probability (and the Bayes idea).
 
 ## Problem 28 (Inferring a batch defect rate)
 
@@ -405,7 +405,7 @@ $$P_{B}=0.05+0.0653+0.0716+0.0086\approx0.1955.$$
 Bayes:
 $$P_{A_0\cup A_1\cup A_2\ |\ B}=\frac{0.05+0.0653}{0.1955}\approx0.5897=\frac{23}{39}.$$
 
-**【Note】** Same type as Course Example 1.26: infer batch quality from an inspection result. “At most 2” means adding the corresponding Bayes numerators and then dividing by $P_{B}$.
+**Note:** Same type as Course Example 1.26: infer batch quality from an inspection result. “At most 2” means adding the corresponding Bayes numerators and then dividing by $P_{B}$.
 
 ## Problem 29 (Transferring one ball from A to B)
 
@@ -420,7 +420,7 @@ $$P_{D}=\frac{6}{10}\cdot\frac{5}{11}+\frac{4}{10}\cdot\frac{4}{11}=\frac{46}{11
 
 $$P_{\bar C|\bar D}=\frac{P_{\bar C\bar D}}{P_{\bar D}}=\frac{14/55}{32/55}=\frac{7}{16}.$$
 
-**【Note】** After the transfer the receiving bag's composition changes (red becomes 5 or 4), and the two paths are mutually exclusive — the most basic use of the law of total probability.
+**Note:** After the transfer the receiving bag's composition changes (red becomes 5 or 4), and the two paths are mutually exclusive — the most basic use of the law of total probability.
 
 ## Problem 30 (Drawing two same-colored balls after a transfer)
 
@@ -430,7 +430,7 @@ $$P_{\bar C|\bar D}=\frac{P_{\bar C\bar D}}{P_{\bar D}}=\frac{14/55}{32/55}=\fra
 
 $$P_{\text{two balls same color}}=\frac35\cdot\frac{C_5^2+C_6^2}{C_{11}^2}+\frac25\cdot\frac{C_6^2+C_5^2}{C_{11}^2}=\frac35\cdot\frac{25}{55}+\frac25\cdot\frac{25}{55}=\frac{25}{55}=\frac{5}{11}\approx0.4545.$$
 
-**【Note】** ⚠️ **The stem and the answer key disagree**: as written, the result is $\frac{5}{11}$, while the answer key gives $\frac{129}{275}$. $\frac{129}{275}=\frac25\cdot\frac{C_7^2+C_4^2}{C_{11}^2}+\frac35\cdot\frac{C_6^2+C_5^2}{C_{11}^2}$ is exactly the result of “**transfer from B to A, then draw two balls from A**” (the reverse direction): when A becomes 7 red and 4 white, the same-color count is $C_7^2+C_4^2=27$; when it becomes 6 red and 5 white, it is 25. Learn both versions; in the exam, follow the direction actually stated.
+**Note:** ⚠️ **The stem and the answer key disagree**: as written, the result is $\frac{5}{11}$, while the answer key gives $\frac{129}{275}$. $\frac{129}{275}=\frac25\cdot\frac{C_7^2+C_4^2}{C_{11}^2}+\frac35\cdot\frac{C_6^2+C_5^2}{C_{11}^2}$ is exactly the result of “**transfer from B to A, then draw two balls from A**” (the reverse direction): when A becomes 7 red and 4 white, the same-color count is $C_7^2+C_4^2=27$; when it becomes 6 red and 5 white, it is 25. Learn both versions; in the exam, follow the direction actually stated.
 
 ## Problem 31 (Drawing sequentially after transferring two balls)
 
@@ -448,7 +448,7 @@ $$P_{\text{red then white}}=\frac13\cdot\frac{6}{12}\cdot\frac{6}{11}+\frac{8}{1
 
 (Exactly: $\frac13\cdot\frac{3}{11}+\frac{8}{15}\cdot\frac{35}{132}+\frac{2}{15}\cdot\frac{32}{132}=\frac{131}{495}\approx0.2646$.)
 
-**【Note】** “$k$ red balls transferred” is itself hypergeometric and forms a complete set; the receiving bag's composition changes with $k$ → law of total probability (the sequential-drawing version of Problem 30).
+**Note:** “$k$ red balls transferred” is itself hypergeometric and forms a complete set; the receiving bag's composition changes with $k$ → law of total probability (the sequential-drawing version of Problem 30).
 
 ## Problem 32 (Exchanging a black ball)
 
@@ -460,7 +460,7 @@ $$p_{n+1}=\frac{9}{10}p_n+\frac{1}{10}(1-p_n)=\frac{1}{10}+\frac45p_n,\qquad p_0
 
 $$p_1=\frac9{10},\quad p_2=\frac{9}{10}\cdot\frac9{10}+\frac{1}{10}\cdot\frac1{10}=0.82,\quad p_3=0.82\times0.9+0.18\times0.1=0.756.$$
 
-**【Note】** The black ball has only two states, “in A” or “in B”; recurse on the current state using total probability — the same method as Course Example 1.37 (the coin recursion for $P_{A_n}$).
+**Note:** The black ball has only two states, “in A” or “in B”; recurse on the current state using total probability — the same method as Course Example 1.37 (the coin recursion for $P_{A_n}$).
 
 ## Problem 33 (Components leaving the factory)
 
@@ -472,7 +472,7 @@ $$P_{B|A_i}=0.99^{3-i}\times0.05^{i},\qquad P_{A_i}=\frac{C_4^iC_{96}^{3-i}}{C_{
 
 $$P_{B}=\sum_{i=0}^{3}\frac{C_4^iC_{96}^{3-i}}{C_{100}^3}0.99^{3-i}\times0.05^{i}=0.85737+0.00553+0.00000+0.00000\approx0.8629.$$
 
-**【Note】** Course Example 1.33; “inspection error” is captured by $P_{B|A_i}$, and the batch composition by $P_{A_i}$; after modeling the two layers independently, combine them by total probability.
+**Note:** Course Example 1.33; “inspection error” is captured by $P_{B|A_i}$, and the batch composition by $P_{A_i}$; after modeling the two layers independently, combine them by total probability.
 
 ## Problem 34 (First-grade refrigerators)
 
@@ -486,7 +486,7 @@ Classify by whether the sold unit was first- or second-grade: $P_{B}=\dfrac{1}{C
 
 $$P_{A|B}=\frac{P_{AB}}{P_{B}}=\frac{7/24}{7/15}=\frac{15}{24}=\frac58.$$
 
-**【Note】** The numerator and denominator of Bayes' formula have clear meanings: the numerator is “a first-grade unit was sold and two first-grade units are then found”; the denominator is “two first-grade units are found” (total probability over the sold unit).
+**Note:** The numerator and denominator of Bayes' formula have clear meanings: the numerator is “a first-grade unit was sold and two first-grade units are then found”; the denominator is “two first-grade units are found” (total probability over the sold unit).
 
 ## Problem 35 (Bags A, B, and C)
 
@@ -499,7 +499,7 @@ $$P_{A|B}=\frac{P_{AB}}{P_{B}}=\frac{7/24}{7/15}=\frac{15}{24}=\frac58.$$
 
 $$P_{\text{both drawn balls white}}=\frac1{10}\times1+\frac6{10}\times\frac13+\frac3{10}\times0=0.3.$$
 
-**【Note】** “Bag B is all white” makes the third source certainly white, immediately reducing the model to two sources; still use “the number of white balls from A” as the complete set.
+**Note:** “Bag B is all white” makes the third source certainly white, immediately reducing the model to two sources; still use “the number of white balls from A” as the complete set.
 
 ## Problem 36 (Defectives in two boxes, then another draw)
 
@@ -516,7 +516,7 @@ The defective is put back, so the composition is unchanged; hence the probabilit
 
 $$P_{C}=\frac13\times\frac78+\frac23\times\frac34=\frac{7}{24}+\frac{12}{24}=\frac{19}{24}.$$
 
-**【Note】** Course Example 1.36: the first part uses “a defective was drawn” as information to update the probability of “which box” by Bayes; the second part then uses total probability.
+**Note:** Course Example 1.36: the first part uses “a defective was drawn” as information to update the probability of “which box” by Bayes; the second part then uses total probability.
 
 ## Problem 37 (Coin recursion)
 
@@ -533,7 +533,7 @@ $$\boxed{\,P_{A_n}=\frac12+(2p-1)^{n-1}\left(c-\frac12\right)\,}$$
 
 Discussion: for $p=1$, $P_{A_n}=c$ (the first toss always repeats); for $p=0$ and $c\ne\frac12$, $P_{A_n}$ alternates between $c$ and $1-c$ and has no limit; for $0<p<1$, $|2p-1|<1$, so $\lim\limits_{n\to\infty}P_{A_n}=\frac12$.
 
-**【Note】** Course Example 1.37: “subtract the fixed point $\frac12$, then recurse” is the standard technique for linear recursions.
+**Note:** Course Example 1.37: “subtract the fixed point $\frac12$, then recurse” is the standard technique for linear recursions.
 
 ## Problem 38 (Lead and wing aircraft bombing)
 
@@ -548,7 +548,7 @@ Second layer (bombing): each arriving aircraft destroys the target independently
 $$P_{D}=0.8\left[0.64\times(1-0.7^3)+0.32\times(1-0.7^2)+0.04\times0.3\right]$$
 $$=0.8\times\left[0.64\times0.657+0.32\times0.51+0.04\times0.3\right]=0.8\times0.59568\approx0.4765.$$
 
-**【Note】** “The lead is shot down ⇒ nobody can attack” is handled by multiplying by the lead's arrival probability 0.8; whether the wingmen arrive is then classified by a binomial distribution — a nested use of independence (the slides' “system reliability”) and total probability.
+**Note:** “The lead is shot down ⇒ nobody can attack” is handled by multiplying by the lead's arrival probability 0.8; whether the wingmen arrive is then classified by a binomial distribution — a nested use of independence (the slides' “system reliability”) and total probability.
 
 # Chapter 2 Random Variables and Their Distributions
 
@@ -564,7 +564,7 @@ $$=0.8\times\left[0.64\times0.657+0.32\times0.51+0.04\times0.3\right]=0.8\times0
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | $p_k$ | $\frac1{36}$ | $\frac1{18}$ | $\frac1{12}$ | $\frac19$ | $\frac5{36}$ | $\frac16$ | $\frac5{36}$ | $\frac19$ | $\frac1{12}$ | $\frac1{18}$ | $\frac1{36}$ |
 
-**【Note】** A typical “enumerate + count” classical model; the probabilities are symmetric ($2\leftrightarrow12$, etc.), which is useful as a self-check.
+**Note:** A typical “enumerate + count” classical model; the probabilities are symmetric ($2\leftrightarrow12$, etc.), which is useful as a self-check.
 
 ## Problem 2 (Maximum number)
 
@@ -580,7 +580,7 @@ $$F(x)=\begin{cases}0, & x<3\\ 0.1, & 3\le x<4\\ 0.4, & 4\le x<5\\ 1, & x\ge5\en
 
 (A staircase graph, with jumps of $0.1,0.3,0.6$ at $3,4,5$ respectively.)
 
-**【Note】** “Fix the maximum, choose the rest arbitrarily” is the basic counting technique for order statistics; the distribution function takes the value after the jump at a jump point (right-continuous).
+**Note:** “Fix the maximum, choose the rest arbitrarily” is the basic counting technique for order statistics; the distribution function takes the value after the jump at a jump point (right-continuous).
 
 ## Problem 3 (Number of new balls)
 
@@ -594,7 +594,7 @@ $$F(x)=\begin{cases}0, & x<3\\ 0.1, & 3\le x<4\\ 0.4, & 4\le x<5\\ 1, & x\ge5\en
 
 $$F(x)=\begin{cases}0, & x<0\\ 0.1, & 0\le x<1\\ 0.7, & 1\le x<2\\ 1, & x\ge2\end{cases}$$
 
-**【Note】** A direct application of the slides' “sampling model (without replacement) → hypergeometric distribution”.
+**Note:** A direct application of the slides' “sampling model (without replacement) → hypergeometric distribution”.
 
 ## Problem 4 (Balls with repeated labels)
 
@@ -608,7 +608,7 @@ $$F(x)=\begin{cases}0, & x<0\\ 0.1, & 0\le x<1\\ 0.7, & 1\le x<2\\ 1, & x\ge2\en
 
 $$F(x)=\begin{cases}0, & x<1\\ 1/6, & 1\le x<2\\ 2/3, & 2\le x<3\\ 1, & x\ge3\end{cases}$$
 
-**【Note】** Balls with the same label must have their probabilities merged (count label values, not physical balls).
+**Note:** Balls with the same label must have their probabilities merged (count label values, not physical balls).
 
 ## Problem 5 (Until a good item is drawn)
 
@@ -625,7 +625,7 @@ $$P_{\{X=n\}}=\left(\frac{3}{13}\right)^{n-1}\frac{10}{13},\quad n=1,2,\dots$$
 (3) Each defective drawn is replaced by a good item: the number of defectives decreases and the success probability increases:
 $$P_{\{X=1\}}=\frac{10}{13},\ P_{\{X=2\}}=\frac3{13}\cdot\frac{11}{13}=\frac{33}{13^2},\ P_{\{X=3\}}=\frac3{13}\cdot\frac2{13}\cdot\frac{12}{13}=\frac{72}{13^3},\ P_{\{X=4\}}=\frac3{13}\cdot\frac2{13}\cdot\frac1{13}=\frac6{13^3}.$$
 
-**【Note】** The “success probability” differs from draw to draw in the three sampling schemes ((1) denominator decreases; (3) numerator increases while the denominator stays fixed). Write the multiplication rule draw by draw; do not force one formula onto all three.
+**Note:** The “success probability” differs from draw to draw in the three sampling schemes ((1) denominator decreases; (3) numerator increases while the denominator stays fixed). Write the multiplication rule draw by draw; do not force one formula onto all three.
 
 ## Problem 6 (Finding all defectives)
 
@@ -639,7 +639,7 @@ $$P_{\{X=2\}}=\frac25\cdot\frac14=\frac{1}{10},\quad P_{\{X=3\}}=\frac{2\times3\
 
 $$P_{\{2<X<5\}}=P_{\{X=3\}}+P_{\{X=4\}}=\frac15+\frac3{10}=\frac12.$$
 
-**【Note】** First determine the possible range of $X$, then compute probabilities; filling the last probability with $1-\sum$ provides a self-check.
+**Note:** First determine the possible range of $X$, then compute probabilities; filling the last probability with $1-\sum$ provides a self-check.
 
 ## Problem 7 (Recovering a discrete distribution from F)
 
@@ -653,7 +653,7 @@ Hence $P_{\{X=-1\}}=a-0=\frac16$, $P_{\{X=1\}}=(\frac23-a)-a=\frac12-\frac16=\fr
 |---|---|---|---|
 | $p_k$ | $\frac16$ | $\frac13$ | $\frac12$ |
 
-**【Note】** Two key points for discrete distribution functions: $F(\infty)=1$; and $P_{\{X=x_k\}}=F(x_k)-F(x_k^-)$ (the jump height).
+**Note:** Two key points for discrete distribution functions: $F(\infty)=1$; and $P_{\{X=x_k\}}=F(x_k)-F(x_k^-)$ (the jump height).
 
 ## Problem 8 (Determining constants for a continuous distribution function)
 
@@ -663,7 +663,7 @@ Hence $P_{\{X=-1\}}=a-0=\frac16$, $P_{\{X=1\}}=(\frac23-a)-a=\frac12-\frac16=\fr
 
 (2) The discriminant $\Delta=16X^2-16(X+2)<0\Leftrightarrow X^2-X-2<0\Leftrightarrow-1<X<2$. From $F$, $P_{\{-1<X\le2\}}=F(2)-F(-1)=1-\frac19=\frac89$.
 
-**【Note】** A continuous distribution function is continuous everywhere; this is the basis for determining the constants. “The discriminant condition for roots” turns the probability problem into the probability that $X$ falls in an interval.
+**Note:** A continuous distribution function is continuous everywhere; this is the basis for determining the constants. “The discriminant condition for roots” turns the probability problem into the probability that $X$ falls in an interval.
 
 ## Problem 9 (Sine-type distribution function)
 
@@ -675,7 +675,7 @@ Hence $P_{\{X=-1\}}=a-0=\frac16$, $P_{\{X=1\}}=(\frac23-a)-a=\frac12-\frac16=\fr
 
 (3) $f(x)=F'(x)=\begin{cases}\cos x,&0\le x\le\frac\pi2\\ 0,&\text{otherwise}\end{cases}$.
 
-**【Note】** The density is the derivative of $F$ (differentiate piecewise; endpoint values do not affect probabilities).
+**Note:** The density is the derivative of $F$ (differentiate piecewise; endpoint values do not affect probabilities).
 
 ## Problem 10 (Sine-type density)
 
@@ -688,7 +688,7 @@ $$F(x)=\begin{cases}0,&x<0\\ \frac{1-\cos x}{2},&0\le x<\pi\\ 1,&x\ge\pi.\end{ca
 
 (3) $P_{\{\frac\pi2\le X\le\frac{3\pi}4\}}=F(\frac{3\pi}4)-F(\frac\pi2)=\frac{1-\cos(3\pi/4)}2-\frac{1-\cos(\pi/2)}2=\frac{1+\sqrt2/2}{2}-\frac12=\frac{\sqrt2}{4}$.
 
-**【Note】** For a continuous variable, $P_{\{a\le X\le b\}}=F(b)-F(a)$; whether endpoints are included does not affect the result.
+**Note:** For a continuous variable, $P_{\{a\le X\le b\}}=F(b)-F(a)$; whether endpoints are included does not affect the result.
 
 ## Problem 11 (Arcsine distribution)
 
@@ -701,7 +701,7 @@ $$F(x)=\begin{cases}0,&x<0\\ \frac{1-\cos x}{2},&0\le x<\pi\\ 1,&x\ge\pi.\end{ca
 (3) $F(x)=\frac1\pi\arcsin x+\frac12$ ($-1\le x<1$), i.e.
 $$F(x)=\begin{cases}0,&x<-1\\ \frac1\pi\arcsin x+\frac12,&-1\le x<1\\ 1,&x\ge1.\end{cases}$$
 
-**【Note】** The antiderivative $\arcsin$ is available directly (no need to integrate from $-1$ and then adjust the constant; use $F(+\infty)=1$, or verify $F(-1)=0$).
+**Note:** The antiderivative $\arcsin$ is available directly (no need to integrate from $-1$ and then adjust the constant; use $F(+\infty)=1$, or verify $F(-1)=0$).
 
 ## Problem 12 (Binomial distribution)
 
@@ -711,7 +711,7 @@ $$F(x)=\begin{cases}0,&x<-1\\ \frac1\pi\arcsin x+\frac12,&-1\le x<1\\ 1,&x\ge1.\
 
 At least one success in 4 trials: $P_{\text{at least one success}}=1-(1-\frac13)^4=1-(\frac23)^4=\frac{65}{81}$.
 
-**【Note】** “At least once” → the complement “all fail” multiplied out is the most common binomial technique (same origin as Chapter 1, Problem 9).
+**Note:** “At least once” → the complement “all fail” multiplied out is the most common binomial technique (same origin as Chapter 1, Problem 9).
 
 ## Problem 13 (Normal quantiles)
 
@@ -723,7 +723,7 @@ At least one success in 4 trials: $P_{\text{at least one success}}=1-(1-\frac13)
 
 (2) $P_{\{|X-5|>a\}}=2\left[1-\Phi(\frac a2)\right]=0.01\Rightarrow\Phi(\frac a2)=0.995\Rightarrow\frac a2=2.58\Rightarrow a=5.16$.
 
-**【Note】** Always standardize before computing normal probabilities; (2) uses the symmetry $P_{\{|Z|>c\}}=2[1-\Phi(c)]$.
+**Note:** Always standardize before computing normal probabilities; (2) uses the symmetry $P_{\{|Z|>c\}}=2[1-\Phi(c)]$.
 
 ## Problem 14 (Maximum probability for a normal variable)
 
@@ -734,7 +734,7 @@ $$\frac{dP}{d\sigma}=-\frac{b}{\sigma^2}\varphi\!\left(\frac b\sigma\right)+\fra
 Take logarithms: $\ln\frac ab=\frac{a^2-b^2}{2\sigma^2}$, giving
 $$\sigma=\sqrt{\frac{b^2-a^2}{2(\ln b-\ln a)}}\ (\sigma>0).$$
 
-**【Note】** This is a “maximum of a probability containing a parameter” problem: write the probability → differentiate → stationary point. The derivative changes sign around the stationary point (increases then decreases), so it is the maximum.
+**Note:** This is a “maximum of a probability containing a parameter” problem: write the probability → differentiate → stationary point. The derivative changes sign around the stationary point (increases then decreases), so it is the maximum.
 
 ## Problem 15 (Door height)
 
@@ -746,7 +746,7 @@ $$\sigma=\sqrt{\frac{b^2-a^2}{2(\ln b-\ln a)}}\ (\sigma>0).$$
 
 $$P_{\{Y\le2\}}\approx e^{-2.28}\left(1+2.28+\frac{2.28^2}{2}\right)\approx0.6005.$$
 
-**【Note】** (1) is “find a quantile from a probability”; (2) is the “Poisson theorem for the binomial distribution” (large $n$, small $p$, $\lambda=np$), a standard application of the slides' sampling and distribution convergence.
+**Note:** (1) is “find a quantile from a probability”; (2) is the “Poisson theorem for the binomial distribution” (large $n$, small $p$, $\lambda=np$), a standard application of the slides' sampling and distribution convergence.
 
 ## Problem 16 (PMF of a sine function)
 
@@ -760,7 +760,7 @@ $$P_{\{Y=1\}}=\sum_{j=0}^\infty\frac1{2^{4j+1}}=\frac{1/2}{1-1/16}=\frac8{15},\q
 |---|---|---|---|
 | $p_k$ | $\frac2{15}$ | $\frac13$ | $\frac8{15}$ |
 
-**【Note】** For a many-to-one function $Y=g(X)$, group the values of $X$ by the value of $g$ and then sum ($\sum p_k=1$ provides a self-check).
+**Note:** For a many-to-one function $Y=g(X)$, group the values of $X$ by the value of $g$ and then sum ($\sum p_k=1$ provides a self-check).
 
 ## Problem 17 (Density of a cosine)
 
@@ -770,7 +770,7 @@ $$P_{\{Y=1\}}=\sum_{j=0}^\infty\frac1{2^{4j+1}}=\frac{1/2}{1-1/16}=\frac8{15},\q
 
 $$f_Y(y)=f_X(-\arccos y)\frac1{\sqrt{1-y^2}}+f_X(\arccos y)\frac1{\sqrt{1-y^2}}=\frac{1}{\pi}\cdot\frac{2}{\sqrt{1-y^2}}=\frac{2}{\pi\sqrt{1-y^2}},\ 0<y<1.$$
 
-**【Note】** For a non-monotone transformation, either apply the formula method separately on each interval or find the distribution function first and differentiate; each branch contributes one density term.
+**Note:** For a non-monotone transformation, either apply the formula method separately on each interval or find the distribution function first and differentiate; each branch contributes one density term.
 
 ## Problem 18 (Density of $e^{-X}$)
 
@@ -780,7 +780,7 @@ $$f_Y(y)=f_X(-\arccos y)\frac1{\sqrt{1-y^2}}+f_X(\arccos y)\frac1{\sqrt{1-y^2}}=
 
 $$f_Y(y)=2(-\ln y)\cdot\frac1y=-\frac{2\ln y}{y},\qquad e^{-1}<y<1.$$
 
-**【Note】** Three steps of the formula method: determine the range, find the inverse, multiply by $|h'|$; monotonicity guarantees a one-to-one correspondence.
+**Note:** Three steps of the formula method: determine the range, find the inverse, multiply by $|h'|$; monotonicity guarantees a one-to-one correspondence.
 
 ## Problem 19 (Density of $\ln X$)
 
@@ -790,7 +790,7 @@ $$f_Y(y)=2(-\ln y)\cdot\frac1y=-\frac{2\ln y}{y},\qquad e^{-1}<y<1.$$
 
 $$f_Y(y)=f_X(e^y)e^y=\frac{2e^y}{\pi(1+e^{2y})},\qquad-\infty<y<+\infty.$$
 
-**【Note】** When the range is the whole line, the transformation no longer needs piecewise treatment; one can numerically verify $\int f_Y=1$.
+**Note:** When the range is the whole line, the transformation no longer needs piecewise treatment; one can numerically verify $\int f_Y=1$.
 
 ## Problem 20 (Distribution function of $\min(X,2)$)
 
@@ -803,7 +803,7 @@ $$F_Y(y)=P_{\{X\le y\}}=1-e^{-3y};\qquad y\ge2:\ F_Y(y)=1.$$
 That is,
 $$F_Y(y)=\begin{cases}0,&y<0\\ 1-e^{-3y},&0\le y<2\\ 1,&y\ge2.\end{cases}$$
 
-**【Note】** For the truncated variable $Y=\min(X,c)$: the continuous part follows $X$'s distribution, and an atom of probability $P_{\{X\ge c\}}=e^{-3c}$ is placed at $c$ — $F_Y$ jumps at $y=2$ ($Y$ is no longer continuous).
+**Note:** For the truncated variable $Y=\min(X,c)$: the continuous part follows $X$'s distribution, and an atom of probability $P_{\{X\ge c\}}=e^{-3c}$ is placed at $c$ — $F_Y$ jumps at $y=2$ ($Y$ is no longer continuous).
 
 # Chapter 3 Multidimensional Random Variables and Their Distributions
 
@@ -833,7 +833,7 @@ $$F(x,y)=\begin{cases}0,&x<0\text{ or }y<0\\ \frac{25}{36},&0\le x<1,0\le y<1\\ 
 
 $F(x,y)$ has the same structure as above, replacing $\frac{25}{36}$ by $\frac{45}{66}$; the $\frac56$ entries are unchanged (same marginals, different joint!), so the breakpoints are $\frac{45}{66},\frac56,\frac56,1$.
 
-**【Note】** With replacement, $p_{ij}=p_{i\cdot}p_{\cdot j}$ (independent); without replacement this fails (e.g. $\frac{45}{66}\ne\frac56\cdot\frac56$) — “same marginals, different joint” is the core phenomenon of multidimensional distributions.
+**Note:** With replacement, $p_{ij}=p_{i\cdot}p_{\cdot j}$ (independent); without replacement this fails (e.g. $\frac{45}{66}\ne\frac56\cdot\frac56$) — “same marginals, different joint” is the core phenomenon of multidimensional distributions.
 
 ## Problem 2 (Drawing numbered balls without replacement)
 
@@ -852,7 +852,7 @@ For example, $P_{\{X=1,Y=2\}}=\frac14\times\frac23=\frac16$ (after removing ball
 
 **Not independent**: $P_{\{X=1,Y=1\}}=0\ne P_{\{X=1\}}P_{\{Y=1\}}=\frac1{16}$.
 
-**【Note】** To test independence, one counterexample cell suffices: joint ≠ product of marginals. The zeros on the diagonal reflect “without replacement necessarily has an influence”.
+**Note:** To test independence, one counterexample cell suffices: joint ≠ product of marginals. The zeros on the diagonal reflect “without replacement necessarily has an influence”.
 
 ## Problem 3 (Counting on dice)
 
@@ -869,7 +869,7 @@ For example, $P_{\{X=1,Y=2\}}=\frac14\times\frac23=\frac16$ (after removing ball
 
 For example, $P_{\{X=1,Y=1\}}=\underbrace{2\cdot\frac13\cdot\frac16}_{\{2,4\}\text{ and }\{3\}}+\underbrace{2\cdot\frac16\cdot\frac13}_{\{6\}\text{ and }\{1,5\}}=\frac29$.
 
-**【Note】** Cell $(1,1)$ has two realization paths (“only X + only Y” or “both + neither”), which must be added — the only pitfall in this problem. The marginal of $X$ is $B(2,\frac12)$ (the probability of an even outcome is $\frac12$).
+**Note:** Cell $(1,1)$ has two realization paths (“only X + only Y” or “both + neither”), which must be added — the only pitfall in this problem. The marginal of $X$ is $B(2,\frac12)$ (the probability of an even outcome is $\frac12$).
 
 ## Problem 4 (Three-category counting)
 
@@ -881,7 +881,7 @@ $$p_{ij}=\frac{5!}{i!\,j!\,(5-i-j)!}\,0.3^i\,0.5^j\,0.2^{5-i-j},\quad i,j\ge0,\ 
 
 $$p_{i\cdot}=C_5^i\,0.3^i\,0.7^{5-i},\qquad p_{\cdot j}=C_5^j\,0.5^j\,0.5^{5-j}.$$
 
-**【Note】** “With replacement” = independent repeated trials = multinomial distribution; each marginal is binomial (the marginals of a multinomial are binomial).
+**Note:** “With replacement” = independent repeated trials = multinomial distribution; each marginal is binomial (the marginals of a multinomial are binomial).
 
 ## Problem 5 (Three categories without replacement)
 
@@ -900,7 +900,7 @@ $$p_{i\cdot}=C_5^i\,0.3^i\,0.7^{5-i},\qquad p_{\cdot j}=C_5^j\,0.5^j\,0.5^{5-j}.
 
 $$P_{\{Y=2|X=0\}}=\frac{21/120}{56/120}=\frac38,\qquad P_{\{Y=3|X=0\}}=\frac58.$$
 
-**【Note】** There is only 1 defective, so the “number of defectives” is $\le1$, which determines which cells are zero; a conditional distribution is the joint divided by the row sum.
+**Note:** There is only 1 defective, so the “number of defectives” is $\le1$, which determines which cells are zero; a conditional distribution is the joint divided by the row sum.
 
 ## Problem 6 (Polynomial density on a rectangle)
 
@@ -914,7 +914,7 @@ $f(x,y)\ne f_X(x)f_Y(y)$ (e.g. at $x=\frac12,y=1$), so they are **not independen
 (2)
 $$P_{\{X+Y\ge1\}}=\int_0^1\!\!\int_{1-x}^{2}\Bigl(x^2+\frac{xy}{3}\Bigr)dy\,dx=\int_0^1\Bigl[\frac56x^3+\frac43x^2+\frac12x\Bigr]dx=\frac{65}{72}.$$
 
-**【Note】** The intersection of the event region $x+y\ge1$ with the support gives the lower limit $y=1-x$; integrate inner first, then outer.
+**Note:** The intersection of the event region $x+y\ge1$ with the support gives the lower limit $y=1-x$; integrate inner first, then outer.
 
 ## Problem 7 (Linearly decaying density on a disk)
 
@@ -924,7 +924,7 @@ $$P_{\{X+Y\ge1\}}=\int_0^1\!\!\int_{1-x}^{2}\Bigl(x^2+\frac{xy}{3}\Bigr)dy\,dx=\
 
 (2) For $R=2$: $P_{\{X^2+Y^2\le1\}}=\int_0^{2\pi}\!\!\int_0^1\frac{3}{8\pi}(2-r)r\,dr\,d\theta=\frac34\Bigl[r^2-\frac{r^3}3\Bigr]_0^1=\frac34\cdot\frac23=\frac12.$
 
-**【Note】** A disk plus a density containing $\sqrt{x^2+y^2}$ → polar coordinates (area element $r\,dr\,d\theta$); the probability is the integral over the small disk, using the same method as (1).
+**Note:** A disk plus a density containing $\sqrt{x^2+y^2}$ → polar coordinates (area element $r\,dr\,d\theta$); the probability is the integral over the small disk, using the same method as (1).
 
 ## Problem 8 (Exponential-type joint density)
 
@@ -936,7 +936,7 @@ $$P_{\{X+Y\ge1\}}=\int_0^1\!\!\int_{1-x}^{2}\Bigl(x^2+\frac{xy}{3}\Bigr)dy\,dx=\
 
 (3) $f_X(x)=2e^{-2x}\ (x>0)$, $f_Y(y)=e^{-y}\ (y>0)$; since $f=f_Xf_Y$, $X,Y$ are independent.
 
-**【Note】** $e^{-(2x+y)}=e^{-2x}e^{-y}$ is separable ⇒ the constant, the probability, and the marginals all factorize; this is the fastest way to test independence.
+**Note:** $e^{-(2x+y)}=e^{-2x}e^{-y}$ is separable ⇒ the constant, the probability, and the marginals all factorize; this is the fastest way to test independence.
 
 ## Problem 9 (Exponential type: distribution function and region probability)
 
@@ -947,7 +947,7 @@ $$P_{\{X+Y\ge1\}}=\int_0^1\!\!\int_{1-x}^{2}\Bigl(x^2+\frac{xy}{3}\Bigr)dy\,dx=\
 (3) The line $y=2-2x$ passes through $(0,2)$ and $(1,0)$:
 $$P_{\{(X,Y)\in G\}}=\int_0^1\!\!\int_0^{2-2x}e^{-x-y}\,dy\,dx=\int_0^1 e^{-x}\bigl(1-e^{-(2-2x)}\bigr)dx=1-2e^{-1}+e^{-2}=1+e^{-2}-2e^{-1}.$$
 
-**【Note】** In (3), one could compute $F$ first and take a rectangle difference, but for a slanted triangular region a direct double integral is more straightforward.
+**Note:** In (3), one could compute $F$ first and take a rectangle difference, but for a slanted triangular region a direct double integral is more straightforward.
 
 ## Problem 10 (Density on a triangular domain)
 
@@ -959,7 +959,7 @@ $$P_{\{(X,Y)\in G\}}=\int_0^1\!\!\int_0^{2-2x}e^{-x-y}\,dy\,dx=\int_0^1 e^{-x}\b
 
 (3) **Not independent** (the support is a triangle, not a rectangle; $f\ne f_Xf_Y$).
 
-**【Note】** The shape of the support ($|x|<y$) determines the integration limits; “non-rectangular support ⇒ certainly not independent” is a quick test.
+**Note:** The shape of the support ($|x|<y$) determines the integration limits; “non-rectangular support ⇒ certainly not independent” is a quick test.
 
 ## Problem 11 (2×2 contingency table)
 
@@ -969,7 +969,7 @@ $$P_{\{(X,Y)\in G\}}=\int_0^1\!\!\int_0^{2-2x}e^{-x-y}\,dy\,dx=\int_0^1 e^{-x}\b
 
 $$2a+\frac a2=\frac12\Rightarrow a=0.2,\quad b=0.2,\quad c=0.1.$$
 
-**【Note】** A conditional probability on a table is “cell / row sum (column sum)”; three equations (two conditions + normalization) solve three unknowns.
+**Note:** A conditional probability on a table is “cell / row sum (column sum)”; three equations (two conditions + normalization) solve three unknowns.
 
 ## Problem 12 (Conditional uniform distribution)
 
@@ -981,7 +981,7 @@ $$2a+\frac a2=\frac12\Rightarrow a=0.2,\quad b=0.2,\quad c=0.1.$$
 
 (3) $P_{\{X>Y\}}=\displaystyle\int_0^1\!\!\int_0^x x\,dy\,dx=\int_0^1x^2dx=\frac13.$
 
-**【Note】** “The distribution of $Y$ given $X=x$” is the conditional density — the continuous version of the multiplication rule $f=f_X\cdot f_{Y|X}$; in (2), the support boundary $y=\frac1x$ determines the upper integration limit.
+**Note:** “The distribution of $Y$ given $X=x$” is the conditional density — the continuous version of the multiplication rule $f=f_X\cdot f_{Y|X}$; in (2), the support boundary $y=\frac1x$ determines the upper integration limit.
 
 ## Problem 13 (Exponential conditional distribution)
 
@@ -995,7 +995,7 @@ $$2a+\frac a2=\frac12\Rightarrow a=0.2,\quad b=0.2,\quad c=0.1.$$
 
 $$P_{\{X>2|Y<4\}}=\frac{e^{-2}-3e^{-4}}{1-5e^{-4}}=\frac{e^2-3}{e^4-5}\approx0.0885.$$
 
-**【Note】** The conditional distribution Uniform$(0,y)$ is the structural highlight of this problem; (3) directly uses the definition $P_{A|B}=P_{AB}/P_{B}$.
+**Note:** The conditional distribution Uniform$(0,y)$ is the structural highlight of this problem; (3) directly uses the definition $P_{A|B}=P_{AB}/P_{B}$.
 
 ## Problem 14 (Conditional density and convolution combined)
 
@@ -1013,7 +1013,7 @@ $$P_{\{X>2|Y<4\}}=\frac{e^{-2}-3e^{-4}}{1-5e^{-4}}=\frac{e^2-3}{e^4-5}\approx0.0
 
 (6) $z-x\in[0,x]\Rightarrow x\in[\frac z2,z]$, and $x\le1$: $f_Z(z)=\displaystyle\int_{z/2}^{\min(z,1)}3x\,dx=\begin{cases}\dfrac98z^2,&0<z<1\\[4pt] \dfrac38(4-z^2),&1\le z<2\\[4pt] 0,&\text{otherwise}\end{cases}$
 
-**【Note】** (6) Convolution limits: solve all constraints $0\le z-x\le x\le1$ simultaneously for the range of $x$; the breakpoints $z=1,2$ come from the vertices of the support. Compare (4) and (5): given a **value** of $Y$, use the conditional density; given an **event** involving $X$, use the definition of conditional probability — reading the question carefully is the key.
+**Note:** (6) Convolution limits: solve all constraints $0\le z-x\le x\le1$ simultaneously for the range of $x$; the breakpoints $z=1,2$ come from the vertices of the support. Compare (4) and (5): given a **value** of $Y$, use the conditional density; given an **event** involving $X$, use the definition of conditional probability — reading the question carefully is the key.
 
 ## Problem 15 (Sum of geometric distributions)
 
@@ -1023,7 +1023,7 @@ $$P_{\{X>2|Y<4\}}=\frac{e^{-2}-3e^{-4}}{1-5e^{-4}}=\frac{e^2-3}{e^4-5}\approx0.0
 
 (2) $P_{\{Y=j|Z=k\}}=\dfrac{P_{\{X=k-j\}}P_{\{Y=j\}}}{P_{\{Z=k\}}}=\dfrac{q^{k-j-1}p\cdot q^{j-1}p}{(k-1)p^2q^{k-2}}=\dfrac1{k-1},\quad j=1,\dots,k-1.$
 
-**【Note】** In the numerator the exponents of $q$ add to exactly $q^{k-2}$, independent of $j$ ⇒ the conditional distribution is uniform. “Negative binomial (Pascal)” and “uniform conditional distribution” are famous properties of the geometric distribution.
+**Note:** In the numerator the exponents of $q$ add to exactly $q^{k-2}$, independent of $j$ ⇒ the conditional distribution is uniform. “Negative binomial (Pascal)” and “uniform conditional distribution” are famous properties of the geometric distribution.
 
 ## Problem 16 (Normal + uniform convolution)
 
@@ -1031,7 +1031,7 @@ $$P_{\{X>2|Y<4\}}=\frac{e^{-2}-3e^{-4}}{1-5e^{-4}}=\frac{e^2-3}{e^4-5}\approx0.0
 
 **Solution**: $f_Z(z)=\displaystyle\int_{-b}^{b}\frac1{2b}\cdot\frac1\sigma\varphi\Bigl(\frac{z-y-\mu}\sigma\Bigr)dy=\frac{1}{2b}\Bigl[\Phi\Bigl(\frac{z+b-\mu}\sigma\Bigr)-\Phi\Bigl(\frac{z-b-\mu}\sigma\Bigr)\Bigr].$
 
-**【Note】** When integrating over $y$, substitute $t=\frac{z-y-\mu}{\sigma}$; the exponent integral becomes a difference of normal distribution functions — the typical case where “the convolution of a normal has a closed form”.
+**Note:** When integrating over $y$, substitute $t=\frac{z-y-\mu}{\sigma}$; the exponent integral becomes a difference of normal distribution functions — the typical case where “the convolution of a normal has a closed form”.
 
 ## Problem 17 (Distance between two points)
 
@@ -1041,7 +1041,7 @@ $$P_{\{X>2|Y<4\}}=\frac{e^{-2}-3e^{-4}}{1-5e^{-4}}=\frac{e^2-3}{e^4-5}\approx0.0
 
 $$F_X(x)=\begin{cases}0,&x<0\\[2pt] 1-\dfrac{(a-x)^2}{a^2},&0\le x<a\\[4pt] 1,&x\ge a\end{cases}\qquad f_X(x)=\frac{2(a-x)}{a^2},\ 0<x<a.$$
 
-**【Note】** Same geometric model as the slides' meeting problem; differentiate the distribution function to get the density.
+**Note:** Same geometric model as the slides' meeting problem; differentiate the distribution function to get the density.
 
 ## Problem 18 (min and max)
 
@@ -1051,7 +1051,7 @@ $$F_X(x)=\begin{cases}0,&x<0\\[2pt] 1-\dfrac{(a-x)^2}{a^2},&0\le x<a\\[4pt] 1,&x
 
 (2) $F_U(u)=P_{\{X\le u\}}P_{\{Y\le u\}}=\frac{u^2}4$ ($0\le u\le2$) $\Rightarrow f_U(u)=\dfrac u2\ (0<u<2)$.
 
-**【Note】** For $\min$ use “both greater” (survival function); for $\max$ use “both smaller” (distribution function) — do not reverse the directions.
+**Note:** For $\min$ use “both greater” (survival function); for $\max$ use “both smaller” (distribution function) — do not reverse the directions.
 
 ## Problem 19 (Difference of uniform and exponential)
 
@@ -1063,7 +1063,7 @@ For $z<0$: $F_Z=e^{z}(1-e^{-1})\Rightarrow f_Z=e^{z}(1-e^{-1})$;
 for $0\le z<1$: $F_Z=z+1-e^{z-1}\Rightarrow f_Z=1-e^{z-1}$;
 for $z\ge1$: $F_Z=1\Rightarrow f_Z=0$.
 
-**【Note】** The distribution of a “difference” can also be found by convolution $f_Z(z)=\int f_X(x)f_Y(x-z)dx$; the integration limits agree with both methods; the breakpoints $z=0,1$ come from the support of $X$.
+**Note:** The distribution of a “difference” can also be found by convolution $f_Z(z)=\int f_X(x)f_Y(x-z)dx$; the integration limits agree with both methods; the breakpoints $z=0,1$ come from the support of $X$.
 
 ## Problem 20 (Discrete + continuous)
 
@@ -1076,7 +1076,7 @@ $$f_Z(z)=\sum_{i=-1}^{1}\frac13 f_Y(z-i)=\begin{cases}\dfrac13,&-1<z<2\ (z\ne0,1
 
 because for any $z$, at most one of the three shifted intervals $(i,i+1)$ contains $z$, each contributing $\frac13$.
 
-**【Note】** The convolution of a discrete and a continuous variable = weight and shift the density by the discrete values; $Z$ is uniform on an interval of length 3 — the discreteness of $X$ has been “continuous-ized”.
+**Note:** The convolution of a discrete and a continuous variable = weight and shift the density by the discrete values; $Z$ is uniform on an interval of length 3 — the discreteness of $X$ has been “continuous-ized”.
 
 # Chapter 4 Numerical Characteristics of Random Variables
 
@@ -1091,7 +1091,7 @@ because for any $z$, at most one of the three shifted intervals $(i,i+1)$ contai
 $$E(X)=\sum_{k=1}^\infty kq^{k-1}p=p\Bigl(\sum q^k\Bigr)'_q\Big|_{q=1-p}=\frac{p}{(1-q)^2}=\frac1p,$$
 $$E(X^2)=\sum k^2q^{k-1}p=\frac{p(1+q)}{(1-q)^3}=\frac{2-p}{p^2},\qquad D(X)=\frac{2-p}{p^2}-\frac1{p^2}=\frac{1-p}{p^2}.$$
 
-**【Note】** Differentiating under the sum is the standard technique for geometric/exponential-type series; one can also use the recursion $E(X)=p+(1-p)(1+E(X))$.
+**Note:** Differentiating under the sum is the standard technique for geometric/exponential-type series; one can also use the recursion $E(X)=p+(1-p)(1+E(X))$.
 
 ## Problem 2 (Expectation of a sine)
 
@@ -1102,7 +1102,7 @@ $$E(X^2)=\sum k^2q^{k-1}p=\frac{p(1+q)}{(1-q)^3}=\frac{2-p}{p^2},\qquad D(X)=\fr
 (2) $\sin\frac{\pi k}{2}$ takes $1,0,-1,0,\dots$ as $k=1,2,3,4,\dots$:
 $$E=\sum_{j\ge0}\frac{1}{2^{4j+1}}-\sum_{j\ge0}\frac{1}{2^{4j+3}}=\frac{1/2}{1-1/16}-\frac{1/8}{1-1/16}=\frac{3/8}{15/16}=\frac25.$$
 
-**【Note】** $E[g(X)]$ does not require the distribution of $g(X)$; weight directly over the PMF of $X$ — that is the meaning of the “expectation of a function” formula.
+**Note:** $E[g(X)]$ does not require the distribution of $g(X)$; weight directly over the PMF of $X$ — that is the meaning of the “expectation of a function” formula.
 
 ## Problem 3 (Difference of two numbers)
 
@@ -1114,7 +1114,7 @@ $$=\,(n+1)\frac{n(n+1)}{2}-\frac{n(n+1)(2n+1)}{6}=\frac{n(n+1)(n+2)}{6},$$
 
 $$E(X)=\frac{n(n+1)(n+2)/6}{n(n+1)/2}=\frac{n+2}{3}.$$
 
-**【Note】** Counting by “difference $d$” (changing the order of summation) is much faster than enumerating pairs.
+**Note:** Counting by “difference $d$” (changing the order of summation) is much faster than enumerating pairs.
 
 ## Problem 4 (Sum of balls drawn with replacement)
 
@@ -1124,7 +1124,7 @@ $$E(X)=\frac{n(n+1)(n+2)/6}{n(n+1)/2}=\frac{n+2}{3}.$$
 
 $$E(X)=4\times5=20.$$
 
-**【Note】** Linearity of expectation does not require independence — “the expectation of a sum = the sum of expectations” is always the first step.
+**Note:** Linearity of expectation does not require independence — “the expectation of a sum = the sum of expectations” is always the first step.
 
 ## Problem 5 (Power-type PMF)
 
@@ -1134,7 +1134,7 @@ $$E(X)=4\times5=20.$$
 
 $$E(X)=\frac{q}{p}=a,\qquad D(X)=\frac{q}{p^2}=a(1+a)=a^2+a.$$
 
-**【Note】** Recognizing the distribution and applying known results is faster than summing the series; the geometric $D=\frac{1-p}{p^2}$ was derived in Problem 1.
+**Note:** Recognizing the distribution and applying known results is faster than summing the series; the geometric $D=\frac{1-p}{p^2}$ was derived in Problem 1.
 
 ## Problem 6 (Upper bound on the variance of a 0–1 distribution)
 
@@ -1142,7 +1142,7 @@ $$E(X)=\frac{q}{p}=a,\qquad D(X)=\frac{q}{p^2}=a(1+a)=a^2+a.$$
 
 **Proof**: The count is $X\sim b(1,p)$, so $D(X)=p(1-p)\le\left(\frac{p+1-p}{2}\right)^2=\frac14$ (mean inequality; equality at $p=\frac12$). ∎
 
-**【Note】** A direct application of $ab\le\left(\frac{a+b}2\right)^2$ from the slides' “Properties of probability”.
+**Note:** A direct application of $ab\le\left(\frac{a+b}2\right)^2$ from the slides' “Properties of probability”.
 
 ## Problem 7 (Determining parameters for a sine density)
 
@@ -1153,7 +1153,7 @@ Expectation: $\int_0^{\pi/2}x(a\sin x+b)dx=a\underbrace{\left[-x\cos x+\sin x\ri
 
 Eliminate $a$: $1+\frac{b}8(\pi^2-4\pi)=\frac{\pi+4}8\Rightarrow b\cdot\frac{\pi(\pi-4)}8=\frac{\pi-4}8\Rightarrow b=\frac1\pi$, $a=1-\frac12=\frac12$.
 
-**【Note】** “Normalization + expectation” gives exactly two equations for two unknowns; $\int x\sin x\,dx$ uses integration by parts.
+**Note:** “Normalization + expectation” gives exactly two equations for two unknowns; $\int x\sin x\,dx$ uses integration by parts.
 
 ## Problem 8 (Determining parameters for a piecewise density)
 
@@ -1167,7 +1167,7 @@ $$P_{\{1<X<3\}}=\int_1^2ax\,dx+\int_2^3(cx+b)dx=\frac{3a}2+\frac{5c}2+b=\frac34.
 
 From the first equation $a=\frac12-3c-b$; substituting into the other two gives $16c+5b=1$ and $b=-4c$, so $c=-\frac14$, $b=1$, $a=\frac14$.
 
-**【Note】** The density only needs to be nonnegative and piecewise continuous. A common slip: $\int_2^4x(cx+b)dx$ has an $x^2$ term $\frac{4^3-2^3}3=\frac{56}3$, not $18$ (self-check: the answer makes the density equal to 0.5 on both sides of $x=2$).
+**Note:** The density only needs to be nonnegative and piecewise continuous. A common slip: $\int_2^4x(cx+b)dx$ has an $x^2$ term $\frac{4^3-2^3}3=\frac{56}3$, not $18$ (self-check: the answer makes the density equal to 0.5 on both sides of $x=2$).
 
 ## Problem 9 (Expectations of max and min)
 
@@ -1177,7 +1177,7 @@ From the first equation $a=\frac12-3c-b$; substituting into the other two gives 
 
 $$E(\max)=\frac34,\qquad E(\min)=\frac14.$$
 
-**【Note】** For two-valued variables, first find the probability of “takes 1”; symmetry self-check: $E(\max)+E(\min)=E(X)+E(Y)=1$ ✓.
+**Note:** For two-valued variables, first find the probability of “takes 1”; symmetry self-check: $E(\max)+E(\min)=E(X)+E(Y)=1$ ✓.
 
 ## Problem 10 (Variance of $\sqrt{X}$)
 
@@ -1187,7 +1187,7 @@ $$E(\max)=\frac34,\qquad E(\min)=\frac14.$$
 
 $$D(\sqrt X)=E(X)-\bigl[E(\sqrt X)\bigr]^2=\frac1\lambda-\frac{\pi}{4\lambda}=\frac{4-\pi}{4\lambda}.$$
 
-**【Note】** $\int_0^\infty x^{s-1}e^{-\lambda x}dx=\frac{\Gamma(s)}{\lambda^s}$, $\Gamma(\frac32)=\frac{\sqrt\pi}2$; “$E(\sqrt X)^2\ne E(X)$” is exactly why this must be computed.
+**Note:** $\int_0^\infty x^{s-1}e^{-\lambda x}dx=\frac{\Gamma(s)}{\lambda^s}$, $\Gamma(\frac32)=\frac{\sqrt\pi}2$; “$E(\sqrt X)^2\ne E(X)$” is exactly why this must be computed.
 
 ## Problem 11 (Linear distribution function)
 
@@ -1199,7 +1199,7 @@ $$D(\sqrt X)=E(X)-\bigl[E(\sqrt X)\bigr]^2=\frac1\lambda-\frac{\pi}{4\lambda}=\f
 
 (3) $E(Y)=\int_0^\pi\sin x\cdot\frac1\pi dx=\frac2\pi$.
 
-**【Note】** First recognize the distribution from $F$, then apply formulas; $E[g(X)]$ weights directly with the density.
+**Note:** First recognize the distribution from $F$, then apply formulas; $E[g(X)]$ weights directly with the density.
 
 ## Problem 12 (Covariance under conditional selection)
 
@@ -1213,7 +1213,7 @@ $$D(\sqrt X)=E(X)-\bigl[E(\sqrt X)\bigr]^2=\frac1\lambda-\frac{\pi}{4\lambda}=\f
 
 $$cov(X,Y)=\frac{35}{4}-\frac52\cdot\frac{13}{4}=\frac{5}{8}.$$
 
-**【Note】** The conditional distribution $Y|X=i$ is uniform on $\{i,\dots,4\}$ — write the joint first, then everything follows; (3) can use the stratified formula $E(XY)=\sum_i i\,E(Y|X=i)P_{\{X=i\}}$.
+**Note:** The conditional distribution $Y|X=i$ is uniform on $\{i,\dots,4\}$ — write the joint first, then everything follows; (3) can use the stratified formula $E(XY)=\sum_i i\,E(Y|X=i)P_{\{X=i\}}$.
 
 ## Problem 13 (Full set for a symmetric density)
 
@@ -1227,7 +1227,7 @@ By symmetry in $x,y$: $EY=\frac76,\ DY=\frac{11}{36}$. $E(XY)=\displaystyle\iint
 
 $$cov=\frac43-\frac{49}{36}=-\frac1{36},\qquad \rho_{XY}=\frac{-1/36}{11/36}=-\frac1{11}.$$
 
-**【Note】** Use symmetry to compute only one variable; $E(XY)$ splits into two terms, one of which carries a symmetry factor of 2.
+**Note:** Use symmetry to compute only one variable; $E(XY)$ splits into two terms, one of which carries a symmetry factor of 2.
 
 ## Problem 14 ($X$ and $|X-1|$ are uncorrelated)
 
@@ -1237,7 +1237,7 @@ $$cov=\frac43-\frac{49}{36}=-\frac1{36},\qquad \rho_{XY}=\frac{-1/36}{11/36}=-\f
 
 $cov=0\Rightarrow\rho=0$.
 
-**【Note】** Integrate the absolute-value function piecewise; “uncorrelated” means zero covariance and is different from independence (here they are clearly not independent).
+**Note:** Integrate the absolute-value function piecewise; “uncorrelated” means zero covariance and is different from independence (here they are clearly not independent).
 
 ## Problem 15 (Expectation of a Rayleigh variable)
 
@@ -1249,7 +1249,7 @@ $$E(Z)=\iint\sqrt{x^2+y^2}\cdot\frac{1}{2\pi\sigma^2}e^{-\frac{x^2+y^2}{2\sigma^
 
 (The last step uses $\int_0^\infty r^2e^{-r^2/2\sigma^2}dr=\frac{\sqrt\pi}{2\sqrt2}\sigma^3$, a $\Gamma$ integral.)
 
-**【Note】** Use polar coordinates for radial functions of a bivariate normal; $Z$ has a Rayleigh distribution.
+**Note:** Use polar coordinates for radial functions of a bivariate normal; $Z$ has a Rayleigh distribution.
 
 ## Problem 16 (Constructing uncorrelated standardized variables)
 
@@ -1259,7 +1259,7 @@ $$E(Z)=\iint\sqrt{x^2+y^2}\cdot\frac{1}{2\pi\sigma^2}e^{-\frac{x^2+y^2}{2\sigma^
 $cov(Z_1,Z_2)=ab+\frac{ac}2=a\bigl(b+\frac c2\bigr)=0\Rightarrow b=-\frac c2$.
 $D(Z_2)=b^2+c^2+bc=\frac{c^2}4+c^2-\frac{c^2}2=\frac{3c^2}4=1\Rightarrow c=\pm\frac2{\sqrt3},\ b=\mp\frac1{\sqrt3}$.
 
-**【Note】** Reduce everything to covariance algebra: $\rho=\frac12\Rightarrow cov(X,Y)=\frac12$ (already standardized); “uncorrelated” gives a linear equation, and the variance gives a quadratic equation.
+**Note:** Reduce everything to covariance algebra: $\rho=\frac12\Rightarrow cov(X,Y)=\frac12$ (already standardized); “uncorrelated” gives a linear equation, and the variance gives a quadratic equation.
 
 ## Problem 17 (Correlation coefficient of linear combinations)
 
@@ -1270,7 +1270,7 @@ $D(U)=1+4\times4=17$, $D(V)=4\times1+4=8$:
 
 $$\rho_{UV}=\frac{10}{\sqrt{17\times8}}=\frac{5}{\sqrt{34}}.$$
 
-**【Note】** Expand bilinearly and multiply coefficients term by term; do not forget that cross terms in $cov$ multiply their coefficients.
+**Note:** Expand bilinearly and multiply coefficients term by term; do not forget that cross terms in $cov$ multiply their coefficients.
 
 ## Problem 18 (Expectation of $F(X)$)
 
@@ -1280,7 +1280,7 @@ $$\rho_{UV}=\frac{10}{\sqrt{17\times8}}=\frac{5}{\sqrt{34}}.$$
 
 (Check: $E(F(X))=\int_0^4\frac x4\cdot\frac14dx=\frac12$.)
 
-**【Note】** “The distribution function applied to its own variable” has expectation $\frac12$ for a continuous variable, a direct consequence of the probability integral transform.
+**Note:** “The distribution function applied to its own variable” has expectation $\frac12$ for a continuous variable, a direct consequence of the probability integral transform.
 
 ## Problem 19 (Minimum mean-square coefficient)
 
@@ -1292,7 +1292,7 @@ $$E(W)=4a^2-24a+144=4(a-3)^2+108.$$
 
 The minimum occurs at $a=3$, $E(W)_{\min}=108$.
 
-**【Note】** $E(Z^2)=D(Z)+E^2(Z)$; when the mean is 0, the expectation of the square equals the variance; complete the square for the minimum.
+**Note:** $E(Z^2)=D(Z)+E^2(Z)$; when the mean is 0, the expectation of the square equals the variance; complete the square for the minimum.
 
 ## Problem 20 (The fixed point that makes them uncorrelated)
 
@@ -1304,7 +1304,7 @@ $$cov=\frac{a^3}3+\frac13-\frac a2-\frac{2a^2-2a+1}4=0\ \Longleftrightarrow\ 4a^
 
 The only root in $(0,1)$ is $a=\dfrac12$.
 
-**【Note】** Integrate the piecewise absolute value; for the cubic, first try the special root $a=\frac12$ (the symmetric position), then factor to eliminate the other roots.
+**Note:** Integrate the piecewise absolute value; for the cubic, first try the special root $a=\frac12$ (the symmetric position), then factor to eliminate the other roots.
 
 # Chapter 5 Laws of Large Numbers and the Central Limit Theorem
 
@@ -1318,7 +1318,7 @@ The only root in $(0,1)$ is $a=\dfrac12$.
 
 $$P_{\{0<Y<4n\}}=P_{\{|Y-2n|<2n\}}\ge1-\frac{D(Y)}{(2n)^2}=1-\frac{2n}{4n^2}=\frac{2n-1}{2n}.\ \blacksquare$$
 
-**【Note】** Three-step routine: compute $E,D$ → write the event as $|Y-EY|<\varepsilon$ → apply Chebyshev.
+**Note:** Three-step routine: compute $E,D$ → write the event as $|Y-EY|<\varepsilon$ → apply Chebyshev.
 
 ## Problem 2 (A Chebyshev estimate)
 
@@ -1328,7 +1328,7 @@ $$P_{\{0<Y<4n\}}=P_{\{|Y-2n|<2n\}}\ge1-\frac{D(Y)}{(2n)^2}=1-\frac{2n}{4n^2}=\fr
 
 $$P_{\{|X-EX|<\frac13\}}\ge1-\frac{D(X)}{(1/3)^2}=1-\frac{9}{25}=\frac{16}{25}.$$
 
-**【Note】** The words “at least” signal a Chebyshev lower bound; the denominator is $\varepsilon^2$, not $\varepsilon$.
+**Note:** The words “at least” signal a Chebyshev lower bound; the denominator is $\varepsilon^2$, not $\varepsilon$.
 
 ## Problem 3 (Sample size)
 
@@ -1336,7 +1336,7 @@ $$P_{\{|X-EX|<\frac13\}}\ge1-\frac{D(X)}{(1/3)^2}=1-\frac{9}{25}=\frac{16}{25}.$
 
 **Solution**: $E(\bar X)=m$, $D(\bar X)=\frac{\sigma^2}n$. $1-\dfrac{\sigma^2/n}{0.01\sigma^2}\ge0.95\Rightarrow1-\dfrac{100}{n}\ge0.95\Rightarrow n\ge\mathbf{2000}$.
 
-**【Note】** Solve Chebyshev backward for $n$; improving the precision by a factor of 10 at the same confidence → $n$ grows quadratically.
+**Note:** Solve Chebyshev backward for $n$; improving the precision by a factor of 10 at the same confidence → $n$ grows quadratically.
 
 ## Problem 4 (Tossing a coin 1000 times)
 
@@ -1344,7 +1344,7 @@ $$P_{\{|X-EX|<\frac13\}}\ge1-\frac{D(X)}{(1/3)^2}=1-\frac{9}{25}=\frac{16}{25}.$
 
 **Solution**: $X\sim b(1000,\tfrac12)$: $E=500$, $D=250$. $P_{\{400<X<600\}}=P_{\{|X-500|<100\}}\ge1-\dfrac{250}{100^2}=0.975$.
 
-**【Note】** If only “at least” is asked → Chebyshev; if an approximate value is asked, use the normal approximation (here $0.975$ is a lower bound; the true value is $\approx0.9986$).
+**Note:** If only “at least” is asked → Chebyshev; if an approximate value is asked, use the normal approximation (here $0.975$ is a lower bound; the true value is $\approx0.9986$).
 
 ## Problem 5 (Sum of dice)
 
@@ -1352,7 +1352,7 @@ $$P_{\{|X-EX|<\frac13\}}\ge1-\frac{D(X)}{(1/3)^2}=1-\frac{9}{25}=\frac{16}{25}.$
 
 **Solution**: For one roll $E=\frac72$, $D=\frac{35}{12}$; $E(X)=14$, $D(X)=\frac{35}{3}$. $P_{\{10<X<18\}}=P_{\{|X-14|<4\}}\ge1-\dfrac{35/3}{16}=\dfrac{13}{48}$.
 
-**【Note】** The endpoints 10 and 18 are symmetric about $E=14$, so apply directly.
+**Note:** The endpoints 10 and 18 are symmetric about $E=14$, so apply directly.
 
 ## Problem 6 (Convergence in probability of a weighted average)
 
@@ -1363,7 +1363,7 @@ $$D(Y_n)=\frac{4\sigma^2}{n^2(n+1)^2}\sum_{i=1}^ni^2=\frac{4\sigma^2}{n^2(n+1)^2
 
 By Chebyshev's inequality, for any $\varepsilon>0$: $P_{\{|Y_n-\mu|\ge\varepsilon\}}\le\dfrac{D(Y_n)}{\varepsilon^2}\to0$. ∎
 
-**【Note】** The routine for proving convergence in probability: compute the expectation (the limit should be $\mu$) + compute the variance (tends to 0) → finish with Chebyshev.
+**Note:** The routine for proving convergence in probability: compute the expectation (the limit should be $\mu$) + compute the variance (tends to 0) → finish with Chebyshev.
 
 ## Problem 7 (100 artillery shots)
 
@@ -1373,7 +1373,7 @@ By Chebyshev's inequality, for any $\varepsilon>0$: $P_{\{|Y_n-\mu|\ge\varepsilo
 
 $$P_{\{380\le\textstyle\sum\le420\}}\approx\Phi\Bigl(\frac{20}{15}\Bigr)-\Phi\Bigl(-\frac{20}{15}\Bigr)=2\Phi(1.33)-1\approx0.8164.$$
 
-**【Note】** The standard Lévy–Lindeberg CLT format: center, divide by $\sqrt n\,\sigma$, and use the table.
+**Note:** The standard Lévy–Lindeberg CLT format: center, divide by $\sqrt n\,\sigma$, and use the table.
 
 ## Problem 8 (Sum of Poissons)
 
@@ -1383,7 +1383,7 @@ $$P_{\{380\le\textstyle\sum\le420\}}\approx\Phi\Bigl(\frac{20}{15}\Bigr)-\Phi\Bi
 
 $$P_{\{110<\sum X_k<130\}}\approx\Phi\Bigl(\frac{30}{10}\Bigr)-\Phi\Bigl(\frac{10}{10}\Bigr)=\Phi(3)-\Phi(1)=0.9987-0.8413\approx0.1574.$$
 
-**【Note】** For a Poisson distribution $E=D=\lambda$; a sum of independent Poissons still follows the CLT; note that the interval is open, but this makes no difference in a continuous approximation.
+**Note:** For a Poisson distribution $E=D=\lambda$; a sum of independent Poissons still follows the CLT; note that the interval is open, but this makes no difference in a continuous approximation.
 
 ## Problem 9 (Solving backward for N)
 
@@ -1395,7 +1395,7 @@ $$\frac{N-200}{15}\le z_{0.2}=-0.84\ \Rightarrow\ N\le200-15\times0.84=187.4.$$
 
 Take $N=\mathbf{187}$.
 
-**【Note】** “Probability at least” → solve backward for the quantile; $z_{0.2}=-z_{0.8}=-0.84$ (symmetry).
+**Note:** “Probability at least” → solve backward for the quantile; $z_{0.2}=-z_{0.8}=-0.84$ (symmetry).
 
 ## Problem 10 (Theater seating)
 
@@ -1407,7 +1407,7 @@ $$\frac{N-500}{15.81}\ge z_{0.99}=2.33\ \Rightarrow\ N\ge500+2.33\times15.81\app
 
 Take $N=\mathbf{537}$.
 
-**【Note】** “Short of seats” $=$ arrivals exceed the number of seats; this is an application model for the law of large numbers explaining “frequency settles at probability”.
+**Note:** “Short of seats” $=$ arrivals exceed the number of seats; this is an application model for the law of large numbers explaining “frequency settles at probability”.
 
 ## Problem 11 (Number of terminals in use)
 
@@ -1419,7 +1419,7 @@ $$P_{\{10\le X\le20\}}\approx\Phi\Bigl(\frac{20-6}{2.39}\Bigr)-\Phi\Bigl(\frac{1
 
 (The answer key gives $0.0475$, a table difference.)
 
-**【Note】** De Moivre–Laplace theorem: for $b(n,p)$ with large $n$, use the normal approximation.
+**Note:** De Moivre–Laplace theorem: for $b(n,p)$ with large $n$, use the normal approximation.
 
 ## Problem 12 (Machine failures)
 
@@ -1429,7 +1429,7 @@ $$P_{\{10\le X\le20\}}\approx\Phi\Bigl(\frac{20-6}{2.39}\Bigr)-\Phi\Bigl(\frac{1
 
 $$P_{\{X>2\}}=1-P_{\{X\le2\}}\approx1-\Phi\Bigl(\frac{2-8}{2.8}\Bigr)=1-\Phi(-2.14)\approx0.9838.$$
 
-**【Note】** The complement of “more than 2” is “at most 2”; then standardize. $\Phi(-2.14)=1-\Phi(2.14)$.
+**Note:** The complement of “more than 2” is “at most 2”; then standardize. $\Phi(-2.14)=1-\Phi(2.14)$.
 
 ## Problem 13 (Range of the number of defectives)
 
@@ -1439,7 +1439,7 @@ $$P_{\{X>2\}}=1-P_{\{X\le2\}}\approx1-\Phi\Bigl(\frac{2-8}{2.8}\Bigr)=1-\Phi(-2.
 
 $$P_{\{40\le X\le60\}}\approx2\Phi\Bigl(\frac{10}{6.46}\Bigr)-1\approx2\Phi(1.55)-1\approx0.8788.$$
 
-**【Note】** The interval is symmetric about $E=50$ → $2\Phi-1$.
+**Note:** The interval is symmetric about $E=50$ → $2\Phi-1$.
 
 ## Problem 14 (Proportion of good seeds)
 
@@ -1449,7 +1449,7 @@ $$P_{\{40\le X\le60\}}\approx2\Phi\Bigl(\frac{10}{6.46}\Bigr)-1\approx2\Phi(1.55
 
 $$P_{\{|X-1000|<60\}}\approx2\Phi\Bigl(\frac{60}{28.87}\Bigr)-1=2\Phi(2.08)-1\approx0.9624.$$
 
-**【Note】** A “1% proportional deviation” multiplied by $n$ becomes a deviation of 60 items; this quantifies how fast a frequency converges to a probability.
+**Note:** A “1% proportional deviation” multiplied by $n$ becomes a deviation of 60 items; this quantifies how fast a frequency converges to a probability.
 
 ## Problem 15 (Interval of shell hits)
 
@@ -1459,7 +1459,7 @@ $$P_{\{|X-1000|<60\}}\approx2\Phi\Bigl(\frac{60}{28.87}\Bigr)-1=2\Phi(2.08)-1\ap
 
 $$P_{\{18\le\textstyle\sum\le220\}}\approx\Phi\Bigl(\frac{220-200}{15}\Bigr)-\Phi\Bigl(\frac{18-200}{15}\Bigr)=\Phi(1.33)-\Phi(-12.1)\approx0.9082.$$
 
-**【Note】** The lower endpoint 18 is more than 12 standard deviations from the mean, so $\Phi(-12.1)\approx0$; the actual probability is determined by the upper bound 220.
+**Note:** The lower endpoint 18 is more than 12 standard deviations from the mean, so $\Phi(-12.1)\approx0$; the actual probability is determined by the upper bound 220.
 
 ## Problem 16 (Probability that a system works)
 
@@ -1471,7 +1471,7 @@ $$P_{\{X\ge85\}}=1-P_{\{X<85\}}\approx1-\Phi\Bigl(\frac{85-90}3\Bigr)=\Phi(1.67)
 
 (The answer key gives $0.9490$, a difference in table versions; the method is the same, and the approximate value is about $0.95$.)
 
-**【Note】** One can also compute $P_{\{Y\le15\}}$ for the number of failures $Y\sim b(100,0.1)$; the result is the same. Large-$n$ binomial → normal.
+**Note:** One can also compute $P_{\{Y\le15\}}$ for the number of failures $Y\sim b(100,0.1)$; the result is the same. Large-$n$ binomial → normal.
 
 ## Problem 17 (Insurance losing money)
 
@@ -1481,7 +1481,7 @@ $$P_{\{X\ge85\}}=1-P_{\{X<85\}}\approx1-\Phi\Bigl(\frac{85-90}3\Bigr)=\Phi(1.67)
 
 $$P_{\{X>200\}}\approx1-\Phi\Bigl(\frac{200-170}{12.93}\Bigr)=1-\Phi(2.32)\approx0.0101.$$
 
-**【Note】** First translate “losing money” into the death-count threshold $400000/2000=200$, then apply De Moivre–Laplace.
+**Note:** First translate “losing money” into the death-count threshold $400000/2000=200$, then apply De Moivre–Laplace.
 
 ## Problem 18 (Packing screws)
 
@@ -1493,7 +1493,7 @@ $$\frac{0.99n-100}{\sqrt{0.0099n}}\ge1.645.$$
 
 Let $t=\sqrt n$: $0.99t^2-1.645\times0.0995\,t-100\ge0$, giving $t\ge10.13$, $n\ge102.7$, so take $n=\mathbf{103}$.
 
-**【Note】** A normal-approximation inequality for “at least 100 good”; solve the quadratic and round up.
+**Note:** A normal-approximation inequality for “at least 100 good”; solve the quadratic and round up.
 
 ## Problem 19 (Estimating the defective rate from a frequency)
 
@@ -1505,7 +1505,7 @@ $$2\Phi\Bigl(\frac{\varepsilon}{\sqrt{1/(4n)}}\Bigr)-1\ge0.95\ \Rightarrow\ \var
 
 (2) The range of $p$ $=$ estimate $\pm$ maximum error: $\hat p=0.1$, $0.1\pm0.05$, i.e. $\mathbf{0.05<p<0.15}$.
 
-**【Note】** When $p$ is unknown, use $p(1-p)\le\frac14$ to enlarge the variance; this is a conservative (safest) estimate.
+**Note:** When $p$ is unknown, use $p(1-p)\le\frac14$ to enlarge the variance; this is a conservative (safest) estimate.
 
 ## Problem 20 (Device budget)
 
@@ -1517,7 +1517,7 @@ $$\frac{2448-10n}{10\sqrt n}\le-1.645\ \Longrightarrow\ 10n-16.45\sqrt n-2448\ge
 
 Let $t=\sqrt n$: $t\ge\frac{16.45+\sqrt{16.45^2+4\times10\times2448}}{20}\approx16.48$, $n\ge271.6$, so take $n=272$. Cost $=\mathbf{272a}$ yuan.
 
-**【Note】** A sum of exponential lifetimes is approximated by a normal via the CLT; “sufficient with 95% probability” means the total lifetime exceeds the required time, so mind the sign of the quantile (left-tail probability 0.05).
+**Note:** A sum of exponential lifetimes is approximated by a normal via the CLT; “sufficient with 95% probability” means the total lifetime exceeds the required time, so mind the sign of the quantile (left-tail probability 0.05).
 
 # Chapter 6 Basic Concepts of Mathematical Statistics
 
@@ -1532,7 +1532,7 @@ Let $t=\sqrt n$: $t\ge\frac{16.45+\sqrt{16.45^2+4\times10\times2448}}{20}\approx
 Joint sample distribution (independence):
 $$P_{\{X_1=x_1,\dots,X_n=x_n\}}=\prod_{i=1}^np^{x_i}(1-p)^{1-x_i}=p^{\sum x_i}(1-p)^{n-\sum x_i},\quad x_i\in\{0,1\}.$$
 
-**【Note】** The sample distribution = the joint distribution; for i.i.d. variables it is the product of the marginals — the prototype of the likelihood function.
+**Note:** The sample distribution = the joint distribution; for i.i.d. variables it is the product of the marginals — the prototype of the likelihood function.
 
 ## Problem 2 (Uniform population)
 
@@ -1544,7 +1544,7 @@ $$P_{\{X_1=x_1,\dots,X_n=x_n\}}=\prod_{i=1}^np^{x_i}(1-p)^{1-x_i}=p^{\sum x_i}(1
 
 (3) $F_Z(z)=1-\Bigl(\dfrac{b-z}{b-a}\Bigr)^{\!n}$, $f_Z(z)=\dfrac{n(b-z)^{n-1}}{(b-a)^n}$ ($a<z<b$).
 
-**【Note】** For max use “all $\le y$”; for min use “all $>z$” — opposite directions, then differentiate by the chain rule.
+**Note:** For max use “all $\le y$”; for min use “all $>z$” — opposite directions, then differentiate by the chain rule.
 
 ## Problem 3 (Probability of the sample mean)
 
@@ -1554,7 +1554,7 @@ $$P_{\{X_1=x_1,\dots,X_n=x_n\}}=\prod_{i=1}^np^{x_i}(1-p)^{1-x_i}=p^{\sum x_i}(1
 
 $$P_{\{50.8\le\bar X\le53.8\}}=\Phi\Bigl(\frac{53.8-52}{1.05}\Bigr)-\Phi\Bigl(\frac{50.8-52}{1.05}\Bigr)=\Phi(1.71)-\Phi(-1.14)\approx0.8293.$$
 
-**【Note】** The key is the standard deviation of the mean $\sigma/\sqrt n$; do not mistakenly use $\sigma$.
+**Note:** The key is the standard deviation of the mean $\sigma/\sqrt n$; do not mistakenly use $\sigma$.
 
 ## Problem 4 (Difference of two sample means)
 
@@ -1564,7 +1564,7 @@ $$P_{\{50.8\le\bar X\le53.8\}}=\Phi\Bigl(\frac{53.8-52}{1.05}\Bigr)-\Phi\Bigl(\f
 
 $$P_{\{\bar X-\bar Y\ge-11\}}=1-\Phi\Bigl(\frac{-11+10}{1.095}\Bigr)=\Phi(0.91)\approx0.8186.$$
 
-**【Note】** When independent, variances add (not standard deviations).
+**Note:** When independent, variances add (not standard deviations).
 
 ## Problem 5 (Sample mean and maximum)
 
@@ -1576,7 +1576,7 @@ $$P_{\{|\bar X-12|>1\}}=2\Bigl[1-\Phi\Bigl(\frac{1}{0.894}\Bigr)\Bigr]=2[1-\Phi(
 (2) $P_{\{\max\le15\}}=\Bigl[\Phi\Bigl(\frac{15-12}2\Bigr)\Bigr]^5=0.9332^5$:
 $$P_{\{\max>15\}}=1-0.9332^5\approx0.2923.$$
 
-**【Note】** (2) uses the complement of “all do not exceed”; the sample size here is 5 (matching the answers 0.2628 and 0.2923).
+**Note:** (2) uses the complement of “all do not exceed”; the sample size here is 5 (matching the answers 0.2628 and 0.2923).
 
 ## Problem 6 (Sample size: precision of the mean)
 
@@ -1584,7 +1584,7 @@ $$P_{\{\max>15\}}=1-0.9332^5\approx0.2923.$$
 
 **Solution**: $\dfrac{2}{2/\sqrt n}=\sqrt n\ge z_{0.975}=1.96\Rightarrow n\ge3.84$, so take $n=\mathbf4$.
 
-**【Note】** Symmetric interval → $2\Phi(\cdot)-1\ge0.95$ → quantile 1.96.
+**Note:** Symmetric interval → $2\Phi(\cdot)-1\ge0.95$ → quantile 1.96.
 
 ## Problem 7 (Sample size: 99.7% guarantee)
 
@@ -1592,7 +1592,7 @@ $$P_{\{\max>15\}}=1-0.9332^5\approx0.2923.$$
 
 **Solution**: $2\Phi\Bigl(\dfrac{0.1}{\sqrt{0.5/n}}\Bigr)-1=0.997\Rightarrow\dfrac{0.1\sqrt{2n}}{1}=2.97\Rightarrow n=\dfrac{29.7^2}2\approx441.1$, so take $n=\mathbf{442}$.
 
-**【Note】** Solve backward for $n$ and round up; $z_{0.9985}=2.97$.
+**Note:** Solve backward for $n$ and round up; $z_{0.9985}=2.97$.
 
 ## Problem 8 (Independence of $\bar X$ and $S^2$)
 
@@ -1602,7 +1602,7 @@ $$P_{\{\max>15\}}=1-0.9332^5\approx0.2923.$$
 
 $$E(\bar X D_n^2)=\mu(n-1)\sigma^2.$$
 
-**【Note】** “Independent ⇒ the expectation factors” is the entire content; $E\bigl[\sum(X_i-\bar X)^2\bigr]=(n-1)\sigma^2$ is the source of the sample variance's degrees of freedom.
+**Note:** “Independent ⇒ the expectation factors” is the entire content; $E\bigl[\sum(X_i-\bar X)^2\bigr]=(n-1)\sigma^2$ is the source of the sample variance's degrees of freedom.
 
 ## Problem 9 (Matching χ²(2))
 
@@ -1610,7 +1610,7 @@ $$E(\bar X D_n^2)=\mu(n-1)\sigma^2.$$
 
 **Solution**: $X_1-2X_2+X_3\sim N(0,6)$, so $a=\dfrac16$; $X_4-X_5+X_6-X_7\sim N(0,4)$, so $b=\dfrac14$. (The two squared terms use disjoint samples and are independent; their sum is $\chi^2(1)+\chi^2(1)=\chi^2(2)$.)
 
-**【Note】** The linear combination $N(0,\sum c_i^2)$ divided by its own standard deviation is $N(0,1)$; squaring gives $\chi^2(1)$ — the coefficient is the reciprocal of the variance.
+**Note:** The linear combination $N(0,\sum c_i^2)$ divided by its own standard deviation is $N(0,1)$; squaring gives $\chi^2(1)$ — the coefficient is the reciprocal of the variance.
 
 ## Problem 10 (Matching χ²(20) and χ²(4))
 
@@ -1618,7 +1618,7 @@ $$E(\bar X D_n^2)=\mu(n-1)\sigma^2.$$
 
 **Solution**: $\dfrac{(n-1)S^2}{\sigma^2}\sim\chi^2(n-1)$: $\dfrac{20S_1^2}4\sim\chi^2(20)\Rightarrow a=\dfrac{20}{4}=5$; $\dfrac{4S_2^2}{1}\sim\chi^2(4)\Rightarrow a+b=4\Rightarrow b=-1$.
 
-**【Note】** Match the target $Z=cS^2$ against $\frac{(n-1)S^2}{\sigma^2}$ to determine the coefficients.
+**Note:** Match the target $Z=cS^2$ against $\frac{(n-1)S^2}{\sigma^2}$ to determine the coefficients.
 
 ## Problem 11 (χ² quantile)
 
@@ -1626,7 +1626,7 @@ $$E(\bar X D_n^2)=\mu(n-1)\sigma^2.$$
 
 **Solution**: $b=\chi^2_{0.05}(5)=\mathbf{1.145}$ (the lower 5% quantile, from the table).
 
-**【Note】** For a “lower quantile”, note that the subscript is 0.05 (left-tail probability).
+**Note:** For a “lower quantile”, note that the subscript is 0.05 (left-tail probability).
 
 ## Problem 12 (Sample variance inequality)
 
@@ -1634,7 +1634,7 @@ $$E(\bar X D_n^2)=\mu(n-1)\sigma^2.$$
 
 **Solution**: $\dfrac{(n-1)S^2}{\sigma^2}\sim\chi^2(n-1)$; the condition becomes $P_{\{\chi^2(n-1)\le1.5(n-1)\}}\ge0.95$, i.e. $1.5(n-1)\ge\chi^2_{0.95}(n-1)$. Try values: $n-1=25$: $37.5<37.652$ ✗; $n-1=26$: $39>38.885$ ✓. Hence the minimum is $n=\mathbf{27}$.
 
-**【Note】** Convert both sides of the inequality to the $\chi^2(n-1)$ scale, then probe the table.
+**Note:** Convert both sides of the inequality to the $\chi^2(n-1)$ scale, then probe the table.
 
 ## Problem 13 (Constructing a t distribution)
 
@@ -1644,7 +1644,7 @@ $$E(\bar X D_n^2)=\mu(n-1)\sigma^2.$$
 
 $$Y=\frac{\sqrt{2}a\,Z}{\sqrt{\chi^2_3}}=\frac{a\sqrt{2/3}\,Z}{\sqrt{\chi^2_3/3}}\sim t(3)\iff a\sqrt{\tfrac23}=1\Rightarrow a=\pm\sqrt{\tfrac32}.$$
 
-**【Note】** Construction of a t distribution: $\dfrac{N(0,1)}{\sqrt{\chi^2_k/k}}$; standardize the numerator coefficient, divide the denominator by its degrees of freedom, and match term by term.
+**Note:** Construction of a t distribution: $\dfrac{N(0,1)}{\sqrt{\chi^2_k/k}}$; standardize the numerator coefficient, divide the denominator by its degrees of freedom, and match term by term.
 
 ## Problem 14 (Constructing an F distribution)
 
@@ -1654,7 +1654,7 @@ $$Y=\frac{\sqrt{2}a\,Z}{\sqrt{\chi^2_3}}=\frac{a\sqrt{2/3}\,Z}{\sqrt{\chi^2_3/3}
 
 $$Y=\frac{\chi^2(5)/5}{\chi^2(n-5)/(n-5)}\sim F(5,\ n-5).$$
 
-**【Note】** An F distribution is the ratio of two independent χ² variables, each divided by its own degrees of freedom; the coefficient $(n-5)/5$ exists precisely to match the degrees of freedom (if the problem prints $(n-1)/5$, that is a typo).
+**Note:** An F distribution is the ratio of two independent χ² variables, each divided by its own degrees of freedom; the coefficient $(n-5)/5$ exists precisely to match the degrees of freedom (if the problem prints $(n-1)/5$, that is a typo).
 
 ## Problem 15 (Square of a sample difference)
 
@@ -1664,7 +1664,7 @@ $$Y=\frac{\chi^2(5)/5}{\chi^2(n-5)/(n-5)}\sim F(5,\ n-5).$$
 
 $$P_{\{\chi^2(1)\le\frac{0.408}{4}=0.102\}}=2\Phi(\sqrt{0.102})-1=2\Phi(0.32)-1\approx0.25.$$
 
-**【Note】** $\chi^2(1)$ is the square of a normal; $P_{\{|Z|\le c\}}=2\Phi(c)-1$, $c=\sqrt{0.102}\approx0.319$.
+**Note:** $\chi^2(1)$ is the square of a normal; $P_{\{|Z|\le c\}}=2\Phi(c)-1$, $c=\sqrt{0.102}\approx0.319$.
 
 ## Problem 16 (Matching t to find a probability)
 
@@ -1676,7 +1676,7 @@ $$\frac{(X-5)/\sqrt{15}}{\sqrt{Y/5}}=\frac{X-5}{\sqrt{3Y}}\sim t(5).$$
 
 The event $X-5>3.5\sqrt Y\iff\dfrac{X-5}{\sqrt{3Y}}>2.02$, so $P_{\{X-5>3.5\sqrt Y\}}\approx P_{\{t(5)>2.015\}}=0.05$.
 
-**【Note】** Divide both sides of the event inequality by the same positive quantity to assemble the statistic with a known distribution.
+**Note:** Divide both sides of the event inequality by the same positive quantity to assemble the statistic with a known distribution.
 
 ## Problem 17 (t distribution and quantiles)
 
@@ -1688,7 +1688,7 @@ $$T=\frac{4(X-2)}{2\sqrt{\chi^2_4}}=\frac{X-2}{\sqrt{\chi^2_4/4}}\sim t(4).$$
 
 $P_{\{|T|>t_0\}}=0.01\Rightarrow t_0=t_{0.005}(4)=4.6041$.
 
-**【Note】** A two-sided 0.01 → 0.005 per side; $\sqrt{4\chi^2}=2\sqrt{\chi^2}$ factors out and cancels with the 4 in the numerator.
+**Note:** A two-sided 0.01 → 0.005 per side; $\sqrt{4\chi^2}=2\sqrt{\chi^2}$ factors out and cancels with the 4 in the numerator.
 
 ## Problem 18 (The contrast with unknown μ)
 
@@ -1698,7 +1698,7 @@ $P_{\{|T|>t_0\}}=0.01\Rightarrow t_0=t_{0.005}(4)=4.6041$.
 
 (2) $\dfrac{\sum(X_i-\bar X)^2}{0.5^2}\sim\chi^2(9)$: $P_{\{\sum(X_i-\bar X)^2\ge2.85\}}=1-F_{\chi^2(9)}(11.4)\approx0.2493$.
 
-**【Note】** With μ known, use $\sum(X_i-\mu)^2\sim\sigma^2\chi^2(n)$ (df $n$); with μ unknown, use the sum of squared deviations (df $n-1$) — the one-degree difference is the most important detail in this chapter.
+**Note:** With μ known, use $\sum(X_i-\mu)^2\sim\sigma^2\chi^2(n)$ (df $n$); with μ unknown, use the sum of squared deviations (df $n-1$) — the one-degree difference is the most important detail in this chapter.
 
 ## Problem 19 (Probability and variance of the sample variance)
 
@@ -1710,7 +1710,7 @@ $P_{\{|T|>t_0\}}=0.01\Rightarrow t_0=t_{0.005}(4)=4.6041$.
 
 $$D(S^2)=\frac{\sigma^4}{225}\times30=\frac{2\sigma^4}{15}.$$
 
-**【Note】** $S^2$ is a linear function of a χ² variable, so the variance scales directly; $E(\chi^2)=k,D(\chi^2)=2k$.
+**Note:** $S^2$ is a linear function of a χ² variable, so the variance scales directly; $E(\chi^2)=k,D(\chi^2)=2k$.
 
 ## Problem 20 (Orthogonal transformation of normal samples)
 
@@ -1726,7 +1726,7 @@ $$\frac{(X_1-X_2)^2}{(X_1+X_2)^2}=\frac{\chi^2(1)/1}{\chi^2(1)/1}\sim F(1,1).$$
 
 $$k=\frac{c}{1+c}=\frac{39.86}{40.86}\approx0.9756.$$
 
-**【Note】** Orthogonal transformations preserve independence (bivariate normal + zero covariance); both degrees of freedom of $F(1,1)$ are 1, so it has the same distribution as $t^2(1)$ — $t^2=F(1,k)$ is a commonly used relation.
+**Note:** Orthogonal transformations preserve independence (bivariate normal + zero covariance); both degrees of freedom of $F(1,1)$ are 1, so it has the same distribution as $t^2(1)$ — $t^2=F(1,k)$ is a commonly used relation.
 
 # Chapter 7 Parameter Estimation
 
@@ -1741,7 +1741,7 @@ $$k=\frac{c}{1+c}=\frac{39.86}{40.86}\approx0.9756.$$
 MLE: $L(p)=\Bigl(\prod_i C_m^{x_i}\Bigr)p^{\sum x_i}(1-p)^{mn-\sum x_i}$,
 $$\ln L=\text{const}+n\bar X\ln p+(mn-n\bar X)\ln(1-p),\quad \frac{d\ln L}{dp}=\frac{n\bar X}p-\frac{mn-n\bar X}{1-p}=0\ \Rightarrow\ \hat p=\frac{\bar X}{m}.$$
 
-**【Note】** The two methods agree — the binomial distribution is a typical exponential family where “method of moments = MLE”.
+**Note:** The two methods agree — the binomial distribution is a typical exponential family where “method of moments = MLE”.
 
 ## Problem 2 (b(m,p), both m and p unknown)
 
@@ -1751,7 +1751,7 @@ $$\ln L=\text{const}+n\bar X\ln p+(mn-n\bar X)\ln(1-p),\quad \frac{d\ln L}{dp}=\
 
 $$\hat p=1-\frac{S_n^2}{\bar X},\qquad \hat m=\frac{\bar X}{\hat p}=\frac{\bar X^2}{\bar X-S_n^2}.$$
 
-**【Note】** “$k$ parameters need the first $k$ moments”; when solving the system, dividing first to eliminate $m$ is the easiest route.
+**Note:** “$k$ parameters need the first $k$ moments”; when solving the system, dividing first to eliminate $m$ is the easiest route.
 
 ## Problem 3 (Discrete uniform: estimating N)
 
@@ -1761,7 +1761,7 @@ $$\hat p=1-\frac{S_n^2}{\bar X},\qquad \hat m=\frac{\bar X}{\hat p}=\frac{\bar X
 
 Set $\dfrac{2N+12}8=\dfrac{N+1}2$: $N+6=2N+2\Rightarrow\hat N=\mathbf4$ (then $\bar X=2.5$, and $2\times2.5-1=4$ checks ✓).
 
-**【Note】** When a sample value contains $N$, treat $N$ as an unknown and solve the resulting equation.
+**Note:** When a sample value contains $N$, treat $N$ as an unknown and solve the resulting equation.
 
 ## Problem 4 (θ for a three-point distribution)
 
@@ -1772,7 +1772,7 @@ Set $\dfrac{2N+12}8=\dfrac{N+1}2$: $N+6=2N+2\Rightarrow\hat N=\mathbf4$ (then $\
 MLE: $L(\theta)=\theta^2\cdot2\theta(1-\theta)\cdot\theta^2=2\theta^5(1-\theta)$,
 $$\frac{d\ln L}{d\theta}=\frac5\theta-\frac1{1-\theta}=0\ \Rightarrow\ 5(1-\theta)=\theta\ \Rightarrow\ \hat\theta=\frac56.$$
 
-**【Note】** The essence of MLE: the probability of $x=3$ is $(1-\theta)^2$ and of $x=1$ is $\theta^2$ — the combination of two “1”s and one “2” is most likely at $\theta=\frac56$.
+**Note:** The essence of MLE: the probability of $x=3$ is $(1-\theta)^2$ and of $x=1$ is $\theta^2$ — the combination of two “1”s and one “2” is most likely at $\theta=\frac56$.
 
 ## Problem 5 (Piecewise distribution function)
 
@@ -1785,7 +1785,7 @@ Method of moments: $E(X)=\theta+2\theta+3(1-2\theta)=3-3\theta=\bar X=2\ \Righta
 MLE: counts $n_1=3,n_2=2,n_3=3$: $L=\theta^5(1-2\theta)^3$,
 $$\frac{d\ln L}{d\theta}=\frac5\theta-\frac6{1-2\theta}=0\ \Rightarrow\ 5(1-2\theta)=6\theta\ \Rightarrow\ \hat\theta=\frac5{16}.$$
 
-**【Note】** First read the PMF from $F$, then follow the standard procedure; the denominator $1-2\theta$ in the likelihood equation comes from the constrained last category.
+**Note:** First read the PMF from $F$, then follow the standard procedure; the denominator $1-2\theta$ in the likelihood equation comes from the constrained last category.
 
 ## Problem 6 (Method of moments for a Laplace distribution)
 
@@ -1795,7 +1795,7 @@ $$\frac{d\ln L}{d\theta}=\frac5\theta-\frac6{1-2\theta}=0\ \Rightarrow\ 5(1-2\th
 
 $$\hat\theta=\sqrt{\frac{1}{2n}\sum_{i=1}^nX_i^2}.$$
 
-**【Note】** When the first moment does not contain the parameter, go one order higher; check the units: $\sqrt{\text{sample second moment}/2}$ has the same units as $\theta$ ✓.
+**Note:** When the first moment does not contain the parameter, go one order higher; check the units: $\sqrt{\text{sample second moment}/2}$ has the same units as $\theta$ ✓.
 
 ## Problem 7 (Power-function density)
 
@@ -1806,7 +1806,7 @@ $$\hat\theta=\sqrt{\frac{1}{2n}\sum_{i=1}^nX_i^2}.$$
 MLE: $L=\alpha^n\bigl(\prod x_i\bigr)^{\alpha-1}$, $\ln L=n\ln\alpha+(\alpha-1)\sum\ln x_i$:
 $$\frac{n}\alpha+\sum\ln x_i=0\ \Rightarrow\ \hat\alpha=-\frac{n}{\sum\ln X_i}.$$
 
-**【Note】** The likelihood equation contains $\sum\ln X_i$; note that $x_i\in(0,1)$ makes $\ln x_i<0$, which ensures $\hat\alpha>0$.
+**Note:** The likelihood equation contains $\sum\ln X_i$; note that $x_i\in(0,1)$ makes $\ln x_i<0$, which ensures $\hat\alpha>0$.
 
 ## Problem 8 (A variant of the power-function density)
 
@@ -1816,7 +1816,7 @@ $$\frac{n}\alpha+\sum\ln x_i=0\ \Rightarrow\ \hat\alpha=-\frac{n}{\sum\ln X_i}.$
 
 MLE: $L=(\alpha+1)^n\bigl(\prod x_i\bigr)^{\alpha}$: $\dfrac{n}{\alpha+1}+\sum\ln x_i=0\ \Rightarrow\ \hat\alpha=-1-\dfrac{n}{\sum\ln X_i}$.
 
-**【Note】** This differs from Problem 7 only by the normalizing constant: the method-of-moments solution becomes a shifted fraction, and the MLE differs by a constant term — be careful to distinguish them.
+**Note:** This differs from Problem 7 only by the normalizing constant: the method-of-moments solution becomes a shifted fraction, and the MLE differs by a constant term — be careful to distinguish them.
 
 ## Problem 9 (Uniform distribution U(θ−1/2, θ+1/2))
 
@@ -1828,7 +1828,7 @@ MLE: $L=1$ (when $\theta-\frac12\le x_{(1)}\le\cdots\le x_{(n)}\le\theta+\frac12
 
 $$\hat\theta\ \text{can be any value in that interval, e.g.}\ \hat\theta=\frac{x_{(1)}+x_{(n)}}2.$$
 
-**【Note】** When the support of a uniform distribution contains the parameter, $L$ is not continuously differentiable and the likelihood-equation method fails — analyze the maximum of $L$ directly.
+**Note:** When the support of a uniform distribution contains the parameter, $L$ is not continuously differentiable and the likelihood-equation method fails — analyze the maximum of $L$ directly.
 
 ## Problem 10 (Pareto-type density)
 
@@ -1840,7 +1840,7 @@ MLE: $\ln L=n\ln\theta+n\theta\ln c-(\theta+1)\sum\ln x_i$: $\dfrac n\theta+n\ln
 
 $$\hat\theta=\frac{n}{\sum\ln X_i-n\ln c}.$$
 
-**【Note】** The denominator $=\sum\ln(X_i/c)>0$ (since $x_i>c$), ensuring $\hat\theta>0$; the method of moments automatically requires $\bar X>c$.
+**Note:** The denominator $=\sum\ln(X_i/c)>0$ (since $x_i>c$), ensuring $\hat\theta>0$; the method of moments automatically requires $\bar X>c$.
 
 ## Problem 11 (Beta-type density)
 
@@ -1852,7 +1852,7 @@ $$\hat\theta=\frac{n}{\sum\ln X_i-n\ln c}.$$
 
 $$D(\hat\theta)=D(2\bar X)=\frac{4D(X)}{n}=\frac{\theta^2}{5n}.$$
 
-**【Note】** The general three steps for “find $D(\hat\theta)$”: $E(X^2)\to D(X)\to$ scale the variance of the sample mean by $1/n$.
+**Note:** The general three steps for “find $D(\hat\theta)$”: $E(X^2)\to D(X)\to$ scale the variance of the sample mean by $1/n$.
 
 ## Problem 12 (MLE of a function of the Poisson parameter)
 
@@ -1862,7 +1862,7 @@ $$D(\hat\theta)=D(2\bar X)=\frac{4D(X)}{n}=\frac{\theta^2}{5n}.$$
 
 $$\widehat{P_{\{X=0\}}}=e^{-\bar X}.$$
 
-**【Note】** The MLE of a function $g(\theta)$ is simply $g(\hat\theta)$ — there is no need to write a separate likelihood for $e^{-\lambda}$.
+**Note:** The MLE of a function $g(\theta)$ is simply $g(\hat\theta)$ — there is no need to write a separate likelihood for $e^{-\lambda}$.
 
 ## Problem 13 (Two unbiased estimators for U[θ, θ+1])
 
@@ -1876,7 +1876,7 @@ $$\frac{D(\hat\theta_2)}{D(\hat\theta_1)}=\frac{12n^2}{(n+1)^2(n+2)}\xrightarrow
 
 For moderately large samples ($n\ge8$), $\hat\theta_2$ is more efficient than $\hat\theta_1$ (the answer key adopts this conclusion; for small samples $\hat\theta_1$ is better).
 
-**【Note】** Unbiased + compare variances is the definition of “efficiency”; the mean and variance of the order statistic $X_{(1)}$ come from the standard $U[0,1]$ results by shifting.
+**Note:** Unbiased + compare variances is the definition of “efficiency”; the mean and variance of the order statistic $X_{(1)}$ come from the standard $U[0,1]$ results by shifting.
 
 ## Problem 14 (Unbiasedness coefficients for U[0, θ])
 
@@ -1888,7 +1888,7 @@ $$D(\hat\theta_1)=\frac{4\theta^2}{12n}=\frac{\theta^2}{3n},\qquad D(\hat\theta_
 
 So $\hat\theta_2$ is more efficient.
 
-**【Note】** The density of the maximum $n y^{n-1}/\theta^n$ gives $E=\frac{n}{n+1}\theta,\ D=\frac{n\theta^2}{(n+1)^2(n+2)}$ — the two most commonly used order-statistic results.
+**Note:** The density of the maximum $n y^{n-1}/\theta^n$ gives $E=\frac{n}{n+1}\theta,\ D=\frac{n\theta^2}{(n+1)^2(n+2)}$ — the two most commonly used order-statistic results.
 
 ## Problem 15 (Unbiasedness of the minimum)
 
@@ -1898,7 +1898,7 @@ So $\hat\theta_2$ is more efficient.
 
 $$E(nZ)=n\cdot\frac{\theta}{n}=\theta.\ \blacksquare$$
 
-**【Note】** “The minimum of exponentials is still exponential, with parameters added” — the series-system model in reliability.
+**Note:** “The minimum of exponentials is still exponential, with parameters added” — the series-system model in reliability.
 
 ## Problem 16 (Unbiased coefficient for a sum of squared differences)
 
@@ -1908,7 +1908,7 @@ $$E(nZ)=n\cdot\frac{\theta}{n}=\theta.\ \blacksquare$$
 
 $$E(Q)=C(n-1)\cdot2\sigma^2=\sigma^2\ \Rightarrow\ C=\frac{1}{2(n-1)}.$$
 
-**【Note】** Adjacent differences construct a variance estimator that does not need $\bar X$; each difference contributes $2\sigma^2$.
+**Note:** Adjacent differences construct a variance estimator that does not need $\bar X$; each difference contributes $2\sigma^2$.
 
 ## Problem 17 (Optimal weighted average)
 
@@ -1918,7 +1918,7 @@ $$E(Q)=C(n-1)\cdot2\sigma^2=\sigma^2\ \Rightarrow\ C=\frac{1}{2(n-1)}.$$
 
 $$\frac a{n_1}=\frac{1-a}{n_2}\ \Rightarrow\ a=\frac{n_1}{n_1+n_2},\quad b=\frac{n_2}{n_1+n_2}.$$
 
-**【Note】** “Weight by the reciprocal of the variance” (higher precision gets more weight); with equal sample sizes this reduces to $a=b=\frac12$.
+**Note:** “Weight by the reciprocal of the variance” (higher precision gets more weight); with equal sample sizes this reduces to $a=b=\frac12$.
 
 ## Problem 18 (Confidence interval with σ known)
 
@@ -1928,7 +1928,7 @@ $$\frac a{n_1}=\frac{1-a}{n_2}\ \Rightarrow\ a=\frac{n_1}{n_1+n_2},\quad b=\frac
 
 $$\bar x\pm z_{0.005}\frac{\sigma}{\sqrt n}=13\pm2.575\times\frac{0.3}{2}=\bigl(12.614,\ 13.386\bigr).$$
 
-**【Note】** σ known → use $z$, not $t$; a 99% confidence level corresponds to the two-sided quantile $z_{0.005}$.
+**Note:** σ known → use $z$, not $t$; a 99% confidence level corresponds to the two-sided quantile $z_{0.005}$.
 
 ## Problem 19 (Confidence interval with σ unknown)
 
@@ -1938,7 +1938,7 @@ $$\bar x\pm z_{0.005}\frac{\sigma}{\sqrt n}=13\pm2.575\times\frac{0.3}{2}=\bigl(
 
 $$504.75\pm2.492\times\frac{6.2}{\sqrt{25}}=504.75\pm3.090=\bigl(501.660,\ 507.840\bigr).$$
 
-**【Note】** Unknown σ → replace by $S$ and use $t_{\alpha/2}(n-1)$ — this and Problem 18 form a “known vs. unknown” pair.
+**Note:** Unknown σ → replace by $S$ and use $t_{\alpha/2}(n-1)$ — this and Problem 18 form a “known vs. unknown” pair.
 
 ## Problem 20 (Solving backward for n from the interval length)
 
@@ -1948,7 +1948,7 @@ $$504.75\pm2.492\times\frac{6.2}{\sqrt{25}}=504.75\pm3.090=\bigl(501.660,\ 507.8
 
 $$n\ge\frac{(2\times1.96)^2\sigma^2}{L^2}=\frac{15.3664\,\sigma^2}{L^2}.$$
 
-**【Note】** Doubling the precision requirement (halving $L$) → quadruple $n$; “length $\le L$” problems follow a fixed routine.
+**Note:** Doubling the precision requirement (halving $L$) → quadruple $n$; “length $\le L$” problems follow a fixed routine.
 
 # Chapter 8 Hypothesis Testing
 
@@ -1965,7 +1965,7 @@ $$Z=\frac{\bar x-\mu_0}{\sigma/\sqrt n}=\frac{1637-1600}{150/\sqrt{26}}=\frac{37
 
 $|Z|=1.258<z_{0.025}=1.96$, so it does not fall in the rejection region: **cannot rule out that the index is 1600**.
 
-**【Note】** “Can we consider / is it” defaults to two-sided; known σ is the signal to choose the Z test.
+**Note:** “Can we consider / is it” defaults to two-sided; known σ is the signal to choose the Z test.
 
 ## Problem 2 (Canned food net weight)
 
@@ -1977,7 +1977,7 @@ $$Z=\frac{251-250}{3/\sqrt{100}}=\frac{10}{3}\approx3.33>1.96.$$
 
 Reject $H_0$: the net weight differs significantly from the standard, **so it does not meet the export standard**.
 
-**【Note】** With a large sample, $\sigma/\sqrt n=0.3$ is small, so a 1 g deviation is already highly significant — the sensitivity of a test increases with $n$.
+**Note:** With a large sample, $\sigma/\sqrt n=0.3$ is small, so a 1 g deviation is already highly significant — the sensitivity of a test increases with $n$.
 
 ## Problem 3 (Carbon content of molten iron)
 
@@ -1989,7 +1989,7 @@ $$Z=\frac{4.364-4.55}{0.108/\sqrt5}=\frac{-0.186}{0.0483}\approx-3.85,\qquad |Z|
 
 Reject $H_0$: the mean carbon content has dropped significantly, **so production is abnormal**.
 
-**【Note】** “The variance has not changed” is the prerequisite for using the Z test; the small sample $n=5$ is no obstacle (normal + known variance).
+**Note:** “The variance has not changed” is the prerequisite for using the Z test; the small sample $n=5$ is no obstacle (normal + known variance).
 
 ## Problem 4 (Packing machine)
 
@@ -2001,7 +2001,7 @@ $$Z=\frac{100.656-100}{0.9/3}=\frac{0.656}{0.3}\approx2.19>1.96.$$
 
 Reject $H_0$: **the packing machine is not working normally** (significantly too heavy).
 
-**【Note】** Same type as Problem 3: a two-sided Z test with known σ; compute $\bar x$ accurately before substituting.
+**Note:** Same type as Problem 3: a two-sided Z test with known σ; compute $\bar x$ accurately before substituting.
 
 ## Problem 5 (Octane rating, one-sided)
 
@@ -2013,7 +2013,7 @@ $$Z=\frac{97.7-98}{0.8/\sqrt{25}}=-1.875<-\ z_{0.05}=-1.645.$$
 
 Reject $H_0$: **the new fuel's mean octane rating is lower**.
 
-**【Note】** The question asks “is it lower” → left one-sided; the one-sided critical value $z_\alpha=1.645$ (smaller than the two-sided 1.96, so rejection is easier).
+**Note:** The question asks “is it lower” → left one-sided; the one-sided critical value $z_\alpha=1.645$ (smaller than the two-sided 1.96, so rejection is easier).
 
 ## Problem 6 (Are the components up to standard?)
 
@@ -2025,7 +2025,7 @@ $$Z=\frac{950-1000}{100/\sqrt{25}}=-2.5<-1.645.$$
 
 Reject $H_0$: **this batch of components is not up to standard**.
 
-**【Note】** “Not lower than” is placed in $H_0$; only by rejecting it can we judge the batch as nonconforming — the direction of a one-sided test is determined by $H_1$.
+**Note:** “Not lower than” is placed in $H_0$; only by rejecting it can we judge the batch as nonconforming — the direction of a one-sided test is determined by $H_1$.
 
 ## Problem 7 (Is the hardness tester low? t test)
 
@@ -2037,7 +2037,7 @@ $$t=\frac{175.2-179}{1.924/\sqrt5}=\frac{-3.8}{0.860}\approx-4.42<-\ t_{0.05}(4)
 
 Reject $H_0$: **the hardness measured by this instrument is significantly low**.
 
-**【Note】** “σ unknown + small sample” necessitates $t$; $s^2$ divides by $n-1=4$, and each squared deviation should be checked by hand.
+**Note:** “σ unknown + small sample” necessitates $t$; $s^2$ divides by $n-1=4$, and each squared deviation should be checked by hand.
 
 ## Problem 8 (Does the new system reduce time?)
 
@@ -2049,7 +2049,7 @@ $$t=\frac{40-45}{6.04/\sqrt9}=\frac{-5}{2.014}\approx-2.48<-\ t_{0.025}(8)=-2.30
 
 Reject $H_0$: **we can assert that the new system reduces the average time**.
 
-**【Note】** A one-sided $\alpha=0.025$ ↔ a two-sided $\alpha=0.05$; look up the critical value $t_{0.025}(8)$. The data mean is exactly 40, convenient for hand calculation.
+**Note:** A one-sided $\alpha=0.025$ ↔ a two-sided $\alpha=0.05$; look up the critical value $t_{0.025}(8)$. The data mean is exactly 40, convenient for hand calculation.
 
 ## Problem 9 (Battery lifetime lower bound)
 
@@ -2061,7 +2061,7 @@ $$t=\frac{20-21.5}{3.162/\sqrt6}=\frac{-1.5}{1.291}\approx-1.16>-\ t_{0.05}(5)=-
 
 Fail to reject $H_0$: **there is no reason to believe the battery lifetime is below the claimed 21.5 h**.
 
-**【Note】** Failure to reject ≠ acceptance — it only means the sample evidence is insufficient; the sum of squared deviations $1+4+4+0+16+25=50$ is easy to check by hand.
+**Note:** Failure to reject ≠ acceptance — it only means the sample evidence is insufficient; the sum of squared deviations $1+4+4+0+16+25=50$ is easy to check by hand.
 
 ## Problem 10 (Log diameter, large sample)
 
@@ -2073,7 +2073,7 @@ $$t=\frac{11.6-12}{2.4/10}=\frac{-0.4}{0.24}\approx-1.67<-1.645.$$
 
 Reject $H_0$: **the mean can be considered less than 12.00 cm**.
 
-**【Note】** For large samples, use the normal critical value 1.645 with the t statistic; the sample variance's square root is $\sqrt{5.76}=2.4$.
+**Note:** For large samples, use the normal critical value 1.645 with the t statistic; the sample variance's square root is $\sqrt{5.76}=2.4$.
 
 ## Problem 11 (Bulb lifetime)
 
@@ -2085,7 +2085,7 @@ $$t=\frac{1700-2000}{490/\sqrt{20}}=\frac{-300}{109.6}\approx-2.74<-\ t_{0.05}(1
 
 Reject $H_0$: **we can assert that this batch of bulbs has a mean lifetime less than 2000 h**.
 
-**【Note】** The t statistic and the critical value both use $n-1=19$ degrees of freedom.
+**Note:** The t statistic and the critical value both use $n-1=19$ degrees of freedom.
 
 ## Problem 12 (Harmful substances in wastewater)
 
@@ -2097,7 +2097,7 @@ $$t=\frac{0.5184-0.5}{0.01817/\sqrt5}=\frac{0.0184}{0.008128}\approx2.26>t_{0.05
 
 Reject $H_0$: **we can conclude that the harmful substance content exceeds the regulation**.
 
-**【Note】** Common pitfall: the deviations for $s^2$ must be taken about $\bar x=0.5184$ (not 0.5); the difference between the two calculations can change the conclusion, so compute carefully.
+**Note:** Common pitfall: the deviations for $s^2$ must be taken about $\bar x=0.5184$ (not 0.5); the difference between the two calculations can change the conclusion, so compute carefully.
 
 ## Problem 13 (Two-sided χ² test for a variance)
 
@@ -2109,7 +2109,7 @@ $$\chi^2=\frac{(n-1)s^2}{\sigma_0^2}=\frac{\sum(x_i-\bar x)^2}{\sigma_0^2}=\frac
 
 Rejection region: $\chi^2\le\chi^2_{0.05}(4)=0.711$ or $\chi^2\ge\chi^2_{0.95}(4)=9.488$. Since $0.711<3.98<9.488$, fail to reject: **the lifetime variance meets the requirement**.
 
-**【Note】** The numerator of the χ² statistic is exactly the sum of squared deviations $\sum(x_i-\bar x)^2$ (because of $(n-1)s^2$); the two-sided rejection region has $\alpha/2$ probability in each tail.
+**Note:** The numerator of the χ² statistic is exactly the sum of squared deviations $\sum(x_i-\bar x)^2$ (because of $(n-1)s^2$); the two-sided rejection region has $\alpha/2$ probability in each tail.
 
 ## Problem 14 (Change in battery variance)
 
@@ -2121,7 +2121,7 @@ $$\chi^2=\frac{25\times9200}{5000}=46>\chi^2_{0.01}(25)=44.314.$$
 
 It falls in the right-tail rejection region: **there is a significant change** (volatility increased).
 
-**【Note】** A two-sided test uses $n-1=25$; the null is rejected when the χ² value exceeds the upper $\alpha/2=0.01$ quantile.
+**Note:** A two-sided test uses $n-1=25$; the null is rejected when the χ² value exceeds the upper $\alpha/2=0.01$ quantile.
 
 ## Problem 15 (Ovality variance)
 
@@ -2133,7 +2133,7 @@ $$\chi^2=\frac{14\times0.025}{0.04}=8.75,\qquad \chi^2_{0.025}(14)=5.629,\ \chi^
 
 Since $5.629<8.75<26.119$: fail to reject — **no significant difference**.
 
-**【Note】** The observed value 8.75 is closer to the lower side but does not cross it; a two-sided χ² test must give both the upper and lower critical values.
+**Note:** The observed value 8.75 is closer to the lower side but does not cross it; a two-sided χ² test must give both the upper and lower critical values.
 
 ## Problem 16 (Has the storage battery variance increased?)
 
@@ -2145,7 +2145,7 @@ $$\chi^2=\frac{12\times0.92^2}{0.64}=\frac{12\times0.8464}{0.64}=15.87<\chi^2_{0
 
 Fail to reject $H_0$: **no significant increase in variance**.
 
-**【Note】** The problem gives a standard deviation but tests a variance — square it before substituting; a one-sided test uses only the upper quantile.
+**Note:** The problem gives a standard deviation but tests a variance — square it before substituting; a one-sided test uses only the upper quantile.
 
 ## Problem 17 (Variance of wire breaking strength)
 
@@ -2157,7 +2157,7 @@ $$\chi^2=\frac{681.6}{64}=10.65<\chi^2_{0.05}(9)\text{'s upper quantile }16.919.
 
 Fail to reject $H_0$: **the breaking-strength variance has not increased**.
 
-**【Note】** Although $s^2=75.7>64$, it is not significant at $\alpha=0.05$ — the sample is small, and a few large values (596) inflate $s^2$.
+**Note:** Although $s^2=75.7>64$, it is not significant at $\alpha=0.05$ — the sample is small, and a few large values (596) inflate $s^2$.
 
 ## Problem 18 (Fineness variance)
 
@@ -2169,7 +2169,7 @@ $$\chi^2=\frac{0.03112}{0.002304}\approx13.51,\qquad \chi^2_{0.005}(4)=0.207,\ \
 
 Since $0.207<13.51<14.860$: fail to reject — **no significant change in variance**.
 
-**【Note】** The two-sided rejection region at $\alpha=0.01$ is $[0,\ 0.207]\cup[14.860,\infty)$; 13.51 is close to the upper boundary but does not enter it.
+**Note:** The two-sided rejection region at $\alpha=0.01$ is $[0,\ 0.207]\cup[14.860,\infty)$; 13.51 is close to the upper boundary but does not enter it.
 
 ## Problem 19 (Upper limit for fuse variance)
 
@@ -2181,7 +2181,7 @@ $$\chi^2=\frac{24\times388.58}{400}=23.31<\chi^2_{0.05}(24)\text{'s upper quanti
 
 Fail to reject $H_0$: **this batch's variance meets the requirement**.
 
-**【Note】** “Must not exceed 400” is the null hypothesis; the data provide no evidence to reject it.
+**Note:** “Must not exceed 400” is the null hypothesis; the data provide no evidence to reject it.
 
 ## Problem 20 (Three questions about the significance level)
 
@@ -2195,4 +2195,4 @@ Fail to reject $H_0$: **this batch's variance meets the requirement**.
 
 (3) $\alpha=P_{\{|\bar X|\ge1.15\}}=2\Bigl[1-\Phi\bigl(1.15/0.3162\bigr)\Bigr]=2[1-\Phi(3.64)]\approx\mathbf{0.0003}$.
 
-**【Note】** (1) determines the critical value from the significance level; (3) reverses the process to find the actual significance level from the rejection region — the two are inverse applications of the same normal probability calculation; $P_{\{|Z|\ge3.64\}}=2(1-0.99986)=0.00028$.
+**Note:** (1) determines the critical value from the significance level; (3) reverses the process to find the actual significance level from the rejection region — the two are inverse applications of the same normal probability calculation; $P_{\{|Z|\ge3.64\}}=2(1-0.99986)=0.00028$.

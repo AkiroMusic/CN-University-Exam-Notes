@@ -92,6 +92,7 @@ Two prerequisites: the outcomes are **finite** and **equally likely**.
 
 - **Without replacement**: first $3/10$ → second $2/9$ → third $1/8$, multiplied:
 $$P=\frac{3}{10}\cdot\frac{2}{9}\cdot\frac{1}{8}=\frac{1}{120}$$
+
 - **With replacement**: note the color and put it back, so every draw has identical conditions:
 $$P=\left(\frac{3}{10}\right)^3=0.027$$
 
@@ -102,6 +103,7 @@ $$P=\left(\frac{3}{10}\right)^3=0.027$$
 **Pattern 1: “at least” → immediately use the complement** ($1-$ none)
 - Practice Problem 9: among 500 people, what is the probability that at least one has a birthday on August 1?
 $$P=1-\left(\frac{364}{365}\right)^{500}\approx 0.746$$
+
 - Practice Problem 8: 12 balls (8 white, 4 black), draw 3; “at least one black” $=1-\dfrac{C_8^3}{C_{12}^3}=\dfrac{41}{55}$.
 - Practice Problem 14: 3 people draw lots with replacement; “at least one lot is not drawn” $=1-\dfrac{3!}{3^3}=\dfrac79$.
 
@@ -144,9 +146,10 @@ $$P_{\text{white}_1\text{red}_2}=\frac27\times\frac56=\frac{5}{21}$$
 
 **Practice Problem 21 (mine alarm system), worked**: system $A$ works with probability 0.92, system $B$ with probability 0.93, and $B$ works with probability 0.85 when $A$ fails.
 
-- (1) At least one works: split into “$A$ works” and “$A$ fails but $B$ works” (mutually exclusive!), then add:
+- **(1)** At least one works: split into “$A$ works” and “$A$ fails but $B$ works” (mutually exclusive!), then add:
 $$P_{A\cup B}=P_A+P_{\bar A}P_{B|\bar A}=0.92+0.08\times0.85=0.988$$
-- (2) $A$ works given that $B$ fails: note $A\bar B=(A\cup B)-B$, so
+
+- **(2)** $A$ works given that $B$ fails: note $A\bar B=(A\cup B)-B$, so
 $$P_{A|\bar B}=\frac{0.988-0.93}{1-0.93}\approx 0.8286$$
 
 > ⚠️ Trap: the denominator of a conditional probability is **always the probability of the conditioning event**. Do not confuse $P_{B|A}$ with $P_{AB}$ — the former is a share in the shrunken world, the latter is a share of the whole world.
@@ -176,9 +179,10 @@ $$P_{B_i|A}=\frac{P_{B_i}P_{A|B_i}}{P_{B_1}P_{A|B_1}+\cdots+P_{B_n}P_{A|B_n}}$$
 
 **Practice Problem 23 (glassware inspection), worked**: each box contains 0, 1, or 2 defective items with probabilities 0.8, 0.15, and 0.05. Four items are drawn at random; the box passes inspection if all four are good.
 
-- (1) Probability of passing (total probability):
+- **(1)** Probability of passing (total probability):
 $$P_{\text{pass}}=0.8\times1+0.15\times\frac56+0.05\times\frac{95}{138}=\frac{331}{345}$$
-- (2) **Given that it passed**, the probability that it really was the “0-defect good box” (Bayes):
+
+- **(2)** **Given that it passed**, the probability that it really was the “0-defect good box” (Bayes):
 $$P_{A_0|\text{pass}}=\frac{0.8\times1}{331/345}=\frac{276}{331}$$
 
 The “boy who cried wolf” example from the slides is exactly this: after one lie, trust drops from 0.8 to 2/7; after another lie, to 1/26. — **Bayes = trust revised by evidence, again and again.**
@@ -212,7 +216,7 @@ Mnemonic: **series multiplies, parallel takes the complement** ($1-$ everything 
 | 3 | “At least” problems | immediately use the complement: $1-$ none | 8, 9, 13, 14 |
 | 4 | Addition/inclusion–exclusion | do not forget to subtract the overlap | 3, 11, 16 |
 | 5 | Geometric probability | draw the region and compare areas; broken segment/three circle points = 1/4, meeting = 5/9 | 17, 18, 19, 20 |
-| 6 | Conditional probability | $P_{B|A}=P_{AB}/P_A$; the denominator is the conditioning event | 4, 15, 21, 34 |
+| 6 | Conditional probability | $P_{B\mid A}=P_{AB}/P_A$; the denominator is the conditioning event | 4, 15, 21, 34 |
 | 7 | Total probability | classify, split into steps, add | 22, 23, 24, 27, 29–31, 33, 35, 36 |
 | 8 | Bayes | total probability + reverse the cause (fixed denominator, swap the numerator) | 23(2), 24(2), 25, 26, 28, 36 |
 | 9 | Independence | $P_{AB}=P_AP_B$; pairwise ≠ mutual; series multiplies, parallel complements | 25, 38 |
@@ -291,9 +295,9 @@ $$P_{\{a\le X\le b\}}=P_{\{a<X<b\}}=F(b)-F(a)$$
 3. **To find a parameter $A$, always use normalization $\int=1$**.
 
 **Practice Problem 10, worked**: $f(x)=A\sin x$ ($0\le x\le\pi$, zero elsewhere).
-- (1) Normalize: $\int_0^\pi A\sin x\,dx=2A=1 \Rightarrow A=\frac12$.
-- (2) Integrate piecewise: $F(x)=\dfrac{1-\cos x}{2}$ ($0<x<\pi$), with 0 and 1 appended at the two ends.
-- (3) $P_{\{\frac\pi2\le X\le\frac{3\pi}4\}}=F\!\left(\frac{3\pi}4\right)-F\!\left(\frac\pi2\right)=\dfrac{\sqrt2}4$.
+- **(1)** Normalize: $\int_0^\pi A\sin x\,dx=2A=1 \Rightarrow A=\frac12$.
+- **(2)** Integrate piecewise: $F(x)=\dfrac{1-\cos x}{2}$ ($0<x<\pi$), with 0 and 1 appended at the two ends.
+- **(3)** $P_{\{\frac\pi2\le X\le\frac{3\pi}4\}}=F\!\left(\frac{3\pi}4\right)-F\!\left(\frac\pi2\right)=\dfrac{\sqrt2}4$.
 
 ## 2.5 Three common continuous distributions (the normal is the top priority)
 
@@ -308,6 +312,7 @@ $$P_{\{a\le X\le b\}}=P_{\{a<X<b\}}=F(b)-F(a)$$
 $$Z=\frac{X-\mu}{\sigma}\sim N(0,1)$$
 and then **every probability becomes a table lookup**:
 $$P_{\{a<X<b\}}=\Phi\!\left(\frac{b-\mu}{\sigma}\right)-\Phi\!\left(\frac{a-\mu}{\sigma}\right)$$
+
 - Two table skills: $\Phi(-x)=1-\Phi(x)$ (turn negatives positive), and the 3σ rule (68.26% / 95.45% / 99.73%).
 
 **Practice Problem 13, worked**: $X\sim N(5,4)$ (note that 4 is **$\sigma^2$**, so $\sigma=2$!). Find $a$ such that $P_{\{X<a\}}=0.903$.
@@ -328,6 +333,7 @@ $$F_Y(y)=P_{\{Y\le y\}}=P_{\{g(X)\le y\}}\;\xrightarrow{\text{solve for }X}\;P_{
 The core idea: **translate $\{g(X)\le y\}$ into an inequality for $X$**, then apply what you already know.
 
 Practice Problem 20 ($Y=\min(X,2)$, $X\sim E(3)$):
+
 - $y<0$: impossible → 0;
 - $0\le y<2$: $\{\min(X,2)\le y\}$ is equivalent to $\{X\le y\}$ → $1-e^{-3y}$;
 - $y\ge2$: the minimum is always $\le2$, so the event is certain → 1.
@@ -356,7 +362,7 @@ where $h(y)$ is the inverse function. In plain words: **the density follows the 
 | 7 | Normal standardization | $Z=\frac{X-\mu}\sigma$ + table + $\Phi(-x)=1-\Phi(x)$; do not divide by the variance | 13, 14, 15 |
 | 8 | Poisson approximation | large n, small p → $\lambda=np$ | 15 |
 | 9 | Function distribution (discrete) | change values, merge probabilities | 16 |
-| 10 | Function distribution (continuous) | monotone → formula $f(h(y))|h'|$; non-monotone/mixed → distribution-function method | 17, 18, 19, 20 |
+| 10 | Function distribution (continuous) | monotone → formula $f(h(y))\,\lvert h'(y)\rvert$; non-monotone/mixed → distribution-function method | 17, 18, 19, 20 |
 
 > 🗣️ Chapter summary: **for discrete variables grab the PMF (a table), for continuous variables grab the density (a curve), and for both grab $F$ (a master key). To find parameters, use normalization or the two ends of $F$; to compute probabilities, use $F$ or the normal table; when changing variables, first think “flip the inequality”.**
 
@@ -381,6 +387,7 @@ The joint PMF of a discrete pair $(X,Y)$ is a table: each cell contains $P_{\{X=
 
 - **(1) With replacement**: the draws do not affect each other (independent), so multiply cell by cell:
 $$P_{\{X=1,Y=1\}}=\frac{2}{12}\times\frac{2}{12}=\frac{1}{36}$$
+
 - **(2) Without replacement**: the second draw's probability depends on the first result; use the multiplication rule:
 $$P_{\{X=1,Y=1\}}=\frac{2}{12}\times\frac{1}{11}=\frac{1}{66}$$
 
@@ -481,6 +488,7 @@ $$\boxed{\;F_{\max}(z)=F_X(z)\,F_Y(z)\;} \qquad \boxed{\;F_{\min}(z)=1-[1-F_X(z)
 > For $n$ independent identically distributed variables: $F_{\max}=[F(z)]^n$, $F_{\min}=1-[1-F(z)]^n$.
 
 Practice Problem 18, worked ($X,Y$ i.i.d. $U(0,2)$):
+
 - max: $F_{\max}(z)=\left(\frac z2\right)^2$, derivative $f_{\max}=\frac z2$; check at $z=1$: max ≤ 1 = “both ≤ 1” = $\frac14$ ✓.
 - min: $F_{\min}(z)=1-\left(1-\frac z2\right)^2$, derivative $f_{\min}=\frac{2-z}{2}$.
 
@@ -502,7 +510,7 @@ Add the three shifted density pieces — treat each discrete value as a separate
 |---|---|---|---|
 | 1 | Joint PMF | independent = multiply cells; dependent = fill with the multiplication rule; multi-category = multinomial/hypergeometric extension | 1, 2, 4, 5 |
 | 2 | Marginal distributions | row/column sums; integrate out the other variable in the continuous case | 1, 5, 6, 10, 13 |
-| 3 | Conditional distributions | cell ÷ row sum (column sum); $f_{Y|X}=f/f_X$ | 5(4), 11, 12, 13, 14 |
+| 3 | Conditional distributions | cell ÷ row sum (column sum); $f_{Y\mid X}=f/f_X$ | 5(4), 11, 12, 13, 14 |
 | 4 | Testing independence | ① zero cell → instant; ② non-rectangular support → instant; ③ verify $p_{ij}=$ row × column | 1, 2, 5, 6, 8, 10, 13, 14 |
 | 5 | Parameters from a density | normalize over the support; polar coordinates on a disk (include r) | 7, 10 |
 | 6 | Region probabilities | draw, set limits, double integral | 6, 7, 9, 12 |
@@ -746,7 +754,7 @@ $$P_{\{X>N\}}<0.01\;\Rightarrow\;\Phi\!\left(\frac{N-500}{15.81}\right)>0.99\;\R
 | # | Topic | One-line pattern | Practice problems |
 |---|---|---|---|
 | 1 | Chebyshev's inequality | compute E, D → center the event $\lvert X-EX\rvert<\varepsilon$ → apply $1-\dfrac D{\varepsilon^2}$ | 1, 2, 4, 5 |
-| 2 | Convergence in probability | $P_{\{|X_n-a|<\varepsilon\}}\to1$; proof = E unchanged + D→0 + Chebyshev | 6 |
+| 2 | Convergence in probability | $P_{\{\lvert X_n-a\rvert<\varepsilon\}}\to1$; proof = E unchanged + D→0 + Chebyshev | 6 |
 | 3 | The three laws of large numbers | frequency→probability, $\bar X\to\mu$; Khinchin needs only expectation, Chebyshev needs variance | concept questions |
 | 4 | Two CLT formulas | $\Sigma\approx N(n\mu,\ n\sigma^2)$; binomial $\approx N(np,\ np(1-p))$ | 7, 8, 11–16 |
 | 5 | Forward table lookup | standardize → difference of Φ; symmetric interval uses $2\Phi(z)-1$ | 7, 8, 13, 14 |
@@ -954,6 +962,7 @@ For a Poisson, $P_{\{X=0\}}=e^{-\lambda}$: $\hat\lambda=\bar X$ → write $\wide
 **① Unbiasedness**: $E(\hat\theta)=\theta$ (“hits the bullseye on average, no systematic bias”).
 
 Must-memorize results:
+
 - $\bar X$ is an **unbiased** estimator of μ ✓.
 - $S^2=\frac{1}{n-1}\sum(X_i-\bar X)^2$ is an **unbiased** estimator of σ² ✓ (**this is why the denominator is n−1**: dividing by n would be systematically too small).
 - The second central moment $\frac1n\sum(X_i-\bar X)^2$ is a **biased** estimator of σ² (off by the factor $\frac{n-1}n$).
@@ -962,7 +971,7 @@ Must-memorize results:
 - Memorize the extreme-value expectations: $E(X_{(n)})=\dfrac{n}{n+1}\theta$ (maximum of $U(0,\theta)$), $E(X_{(1)})=\theta+\dfrac{1}{n+1}$ (minimum of $U(\theta,\theta+1)$).
 - Practice Problem 14: $U(0,\theta)$, $\hat\theta_1=a\bar X$ is unbiased: $E(\bar X)=\theta/2\Rightarrow$ **a=2**; $E(X_{(n)})=\frac n{n+1}\theta\Rightarrow$ **b=(n+1)/n**.
 - Practice Problem 15: the minimum of exponentials is still exponential (parameters add; Chapter 3 result), $Z\sim E(n/\theta)$, $E(Z)=\theta/n\Rightarrow$ **E(nZ)=θ, so nZ is unbiased**.
-- Practice Problem 16: differences $X_{i+1}-X_i\sim N(0,2\sigma^2)$ (Chapter 6's difference of means), so $E[(\text{difference})^2]=2\sigma^2$; sum the $n-1$ differences and adjust the coefficient: **C=1/(2(n−1))**。
+- Practice Problem 16: differences $X_{i+1}-X_i\sim N(0,2\sigma^2)$ (Chapter 6's difference of means), so $E[(\text{difference})^2]=2\sigma^2$; sum the $n-1$ differences and adjust the coefficient: **C=1/(2(n−1))**.
 
 **② Efficiency**: both unbiased → **the smaller variance wins**.
 Practice Problem 13: compare the variances of $\hat\theta_1=\bar X-\frac12$ and $\hat\theta_2=X_{(1)}-\frac{1}{n+1}$; $\dfrac{D(\hat\theta_2)}{D(\hat\theta_1)}\to\dfrac{12}n$, so for $n\ge8$, θ̂₂ is more efficient (**for small samples θ̂₁ wins instead** — this reversal is exactly the exam point).
@@ -998,6 +1007,7 @@ Let the confidence level be $1-\alpha$ (α is usually 0.05):
 
 **Practical procedure (Practice Problems 18 and 19 are straightforward bookkeeping)**:
 ① Identify the condition (is σ known?) → choose the row; ② look up quantiles ($z_{0.025}=1.96$, $z_{0.005}=2.575$; t tables such as $t_{0.01}(24)=2.492$); ③ substitute $\bar x$, s, n and compute both ends.
+
 - Practice Problem 18: σ=0.3 known, x̄=13, n=4: $13\pm2.575\times\frac{0.3}{2}=(12.614,\ 13.386)$.
 - Practice Problem 19: σ unknown, x̄=504.75, s=6.2, n=25: $504.75\pm2.492\times\frac{6.2}5=(501.660,\ 507.840)$.
 

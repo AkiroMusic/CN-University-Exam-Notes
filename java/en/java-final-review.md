@@ -123,7 +123,7 @@
 |---|---|---|---|
 | S71 | Statement about abstract methods | **C. A method without a body** | 18, 100 |
 | S72 | Statement about inheritance | **A. A class allows only single inheritance** | 20 |
-| S73 | Two methods with the same name but different parameters: this feature is | **C. Overloading** | 23, 79, 123 |
+| S73 | Two methods with the same name but different parameters: this feature is | **Overloading** (original Q23/Q123 chose C, Q79 chose D — the option order differed between copies) | 23, 79, 123 |
 | S74 | Statement about inheritance | **B. Non-private attributes and methods are inherited** | 27, 101 |
 | S75 | Only modifier allowed when declaring an interface | **D. public** | 40 |
 | S76 | Basic features of object orientation | **A. Inheritance, encapsulation, abstraction, polymorphism** | 50 |
