@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/site-akiromusic.github.io-6D82FF)](https://akiromusic.github.io/CN-University-Exam-Notes/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Exam review notes for Chinese university courses, collected in one repository: **Advanced Mathematics (Part 1 & 2)**, **Linear Algebra**, **Data Structures**, **University Physics**, and **Military Theory**. Five of the subfolders were merged from their own standalone repositories (full commit history preserved); University Physics was added directly.
+Exam review notes for Chinese university courses, collected in one repository: **Advanced Mathematics (Part 1 & 2)**, **Linear Algebra**, **Data Structures**, **University Physics**, **Military Theory**, **Java Programming**, and **Probability Theory and Mathematical Statistics**. Five of the subfolders were merged from their own standalone repositories (full commit history preserved); University Physics, Java, and Probability and Statistics were added directly.
 
 | Folder | Course | Contents |
 | :--- | :--- | :--- |
@@ -13,6 +13,8 @@ Exam review notes for Chinese university courses, collected in one repository: *
 | [`data-structures/`](data-structures/) | Data Structures | Two final-review handouts refactored with Modern C++11 (MD/PDF), a past final exam with a question-by-question walkthrough, a C++ linked-list deletion deep-dive |
 | [`university-physics/`](university-physics/) | University Physics | 14-chapter knowledge-point handbook, formula overview, 16 selected problems with step-by-step solutions (MD/PDF) |
 | [`military-theory/`](military-theory/) | Military Theory | Integrated exam scope, ready for RAG vector knowledge bases or direct AI import |
+| [`java/`](java/) | Java Programming | Deduplicated 157-question final-exam bank (137 distinct questions), grouped by topic, with errata for flawed original items (MD/PDF) |
+| [`probability-statistics/`](probability-statistics/) | Probability Theory and Mathematical Statistics | Chapters 1–7 exam key-point handbook, plus all 178 workbook problems with detailed and brief solutions (MD/PDF) |
 
 > **License note:** Everything is MIT-licensed — see the root [`LICENSE`](LICENSE); each folder carries its own copy.
 
@@ -36,7 +38,7 @@ Exam review notes for Chinese university courses, collected in one repository: *
 [![Website](https://img.shields.io/badge/site-akiromusic.github.io-6D82FF)](https://akiromusic.github.io/CN-University-Exam-Notes/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-中国高校课程考试复习笔记合集：**高等数学（上/下）**、**线性代数**、**数据结构**、**大学物理**、**军事理论**。其中五个子文件夹由各自的独立仓库合并而来（完整提交历史已保留），大学物理为直接新增。
+中国高校课程考试复习笔记合集：**高等数学（上/下）**、**线性代数**、**数据结构**、**大学物理**、**军事理论**、**Java 程序设计**、**概率论与数理统计**。其中五个子文件夹由各自的独立仓库合并而来（完整提交历史已保留），大学物理、Java、概率论与数理统计为直接新增。
 
 | 文件夹 | 课程 | 内容 |
 | :--- | :--- | :--- |
@@ -46,6 +48,8 @@ Exam review notes for Chinese university courses, collected in one repository: *
 | [`data-structures/`](data-structures/) | 数据结构 | 两份以 Modern C++11 重构的期末复习讲义（MD/PDF）、一份期末真题与逐题解析、C++ 单链表删除专题 |
 | [`university-physics/`](university-physics/) | 大学物理 | 14 章知识点手册、公式总览、16 道精选大题与分步解析（MD/PDF） |
 | [`military-theory/`](military-theory/) | 军事理论 | 精编整合考试范围，可直接构建 RAG 向量知识库或导入 AI |
+| [`java/`](java/) | Java 程序设计 | 157 题期末题库去重整理（137 道不同题目），按主题归类，附原卷勘误（MD/PDF） |
+| [`probability-statistics/`](probability-statistics/) | 概率论与数理统计 | 第 1–7 章考点精讲，练习册 178 题详细解析与简要解析（MD/PDF） |
 
 > **许可说明：** 全部内容均采用 MIT 许可——见根目录 [`LICENSE`](LICENSE)，各文件夹内附相同副本。
 
