@@ -45,20 +45,9 @@ Track events as time advances. At each decision point ask three questions:
 
 ## Gantt Chart
 
-```
-Time/ms   0    20         50   60   70   80    90   100       120       140
-        +----+----------+----+----+----+-----+----+---------+---------+
-CPU     | A  |    B     | A  | B  | C  | idle| B  |  idle   |    C    |
-        +----+----------+----+----+----+-----+----+---------+---------+
-                  A done at 60        ^B done at 100      ^C done at 140
-                                 (t=50 A preempts B)
+![HW1 Q1 CPU and I/O Gantt chart](../figures/hw1-q1-gantt.svg)
 
-Device    0     20              50        70           90              120    140
-              +---------------+        +------------+ +---------------+
-I/O           |   A's I/O     |        |  B's I/O   | |   C's I/O     |
-              |    (30ms)     |        |   (20ms)   | |    (30ms)     |
-              +---------------+        +------------+ +---------------+
-```
+> A preempts B at t=50; the CPU is idle during 80-90 and 100-120.
 
 Interval-by-interval table (can be copied directly as a table equivalent to the Gantt chart):
 
@@ -316,19 +305,8 @@ Edges at the deadlock moment:
 - Assignment edges: R1 -> P1 (instance 1), R1 -> P2 (instance 2), R2 -> P1 (the only instance)
 - Request edges: P1 -> R1 (requesting the 2nd R1, blocked), P2 -> R2 (blocked)
 
-```
-+---------------- allocation edge: R1 instance 1 -> P1 ----------------+
-|                                                                      v
-+----------+  <---- request edge: P1 requests 2nd R1 (blocked) ----  +----------+
-| R1 (x2)  |                                                        |    P1    |
-+----------+                                                        +----------+
-     |                                                                  ^
-     | allocation edge: R1 instance 2 -> P2             allocation edge: R2 -> P1
-     v                                                                  |
-+----------+  request edge: P2 requests R2 (blocked) --------------> +----------+
-|    P2    |                                                        | R2 (x1)  |
-+----------+                                                        +----------+
-```
+![HW1 Q4 Process-resource allocation graph at the deadlock point](../figures/hw1-q4-resource-graph.svg)
+
 
 **Deadlock check**: on the cycle P1 -> R1 -> P2 -> R2 -> P1, both R1 instances are held by P1 and P2, and the only R2 instance is held by P1; no free instance outside the cycle can break it, and all four necessary conditions hold -> this point is a deadlock point.
 
@@ -366,7 +344,7 @@ Current system state: **Available = (1, 1, 2)**
 
 - **Banker's Algorithm (Dijkstra, 1965)**: the classic deadlock-avoidance algorithm. The name comes from a banker lending money: lend only when "even after lending this money, all customers can still receive what they need in turn and finish".
 - **Need = Maximum - Allocation** (resources still needed).
-- **Safe state**: there exists a process sequence <P...> (**safe sequence**) such that each process's remaining need <= "current Available + resources returned by all processes before it after they finish". Safe state => definitely no deadlock; **unsafe => only "possibly" deadlock, not already deadlocked**.
+- **Safe state**: there exists a process sequence ⟨P...⟩ (**safe sequence**) such that each process's remaining need <= "current Available + resources returned by all processes before it after they finish". Safe state => definitely no deadlock; **unsafe => only "possibly" deadlock, not already deadlocked**.
 - **Three steps for a request**:
   1. Request <= Need? (otherwise error: exceeds the declared maximum)
   2. Request <= Available? (otherwise the process waits, insufficient resources)
@@ -393,7 +371,7 @@ Start with Work = Available = (1,1,2), find a process with Need <= Work one at a
 | 4 | **P3** | (1,0,3) | (7,2,3) | Yes | (7,2,3)+(2,1,1) = **(9,3,4)** |
 | 5 | **P4** | (4,2,0) | (9,3,4) | Yes | (9,3,4)+(0,0,2) = **(9,3,6)** |
 
-A sequence covering all 4 processes is found: **<P2, P1, P3, P4>** (<P2, P3, P1, P4> and others also work).
+A sequence covering all 4 processes is found: **⟨P2, P1, P3, P4⟩** (⟨P2, P3, P1, P4⟩ and others also work).
 **Conclusion: the system is in a safe state.**
 
 ## (3) P2 Requests Request2 = (1, 0, 1)
@@ -418,7 +396,7 @@ Available' = (1,1,2) - (1,0,1) = **(0, 1, 1)**
 | 4 | **P3** | (1,0,3) | (7,2,3) | Yes | (8,3,4) |
 | 5 | **P4** | (4,2,0) | (8,3,4) | Yes | (8,3,6) |
 
-A safe sequence **<P2, P1, P3, P4>** exists.
+A safe sequence **⟨P2, P1, P3, P4⟩** exists.
 **Conclusion: the request can be granted.** After allocation Available = (0,1,1), P2's Alloc = (6,1,2), Need = (0,0,1).
 
 ## (4) On Top of (3), P1 Requests Request1 = (1, 0, 1)
@@ -453,8 +431,8 @@ Current Available = (0, 1, 1).
 ## Summary of Final Answers
 
 1. Need: P1 (2,2,2), P2 (1,0,2), P3 (1,0,3), P4 (4,2,0).
-2. **Safe**, with a safe sequence such as <P2, P1, P3, P4>.
-3. **Can be granted** (after tentative allocation a safe sequence <P2,P1,P3,P4> still exists).
+2. **Safe**, with a safe sequence such as ⟨P2, P1, P3, P4⟩.
+3. **Can be granted** (after tentative allocation a safe sequence ⟨P2,P1,P3,P4⟩ still exists).
 4. **Cannot be granted**: the requested R1 exceeds the 0 available in current Available (0,1,1); P1 waits.
 5. **Cannot be granted**: after tentative allocation Work=(0,1,0) and none of the four processes' Needs can be satisfied; unsafe; P3 waits and the state is rolled back.
 
@@ -549,31 +527,8 @@ process conductor() {
 
 A restaurant has one cashier and allows at most 30 customers to dine at the same time. Customers and the cashier are two kinds of processes; the workflow (Figure 3.1) is as follows, with three semaphores **S1 = 0, S2 = 0, Sn = 30**:
 
-```
-Customer process i (i = 1, 2, ..., 30)        Cashier process
-    enter                                      +--------+
-     |                                    +--->| P(S1)  |
-     v                                    |    +---+----+
-  +--------+                              |        v
-  |  (1)   |                              |    +--------+
-  +---+----+                              |    | charge |
-      v                                   |    +---+----+
-  +--------+                              |        v
-  |  dine  |                              |    +--------+
-  +---+----+                              +--->|  (4)   |
-   pay v                                        +--------+
-  +--------+
-  |  (2)   |
-  +--------+
-  |  (3)   |
-  +---+----+
-      v
-  +--------+
-  | V(Sn)  |
-  +--------+
-  | leave  |
-  +--------+
-```
+![HW1 Q7 Customer-cashier flowchart (fill in the blanks)](../figures/hw1-q7-flowchart.svg)
+
 
 (1) Complete the flowchart by filling in the relevant statements at (1)~(4); (2) explain the role of S1, S2, Sn and the physical meaning of their initial values.
 
@@ -641,13 +596,8 @@ process cashier() {
 
 Precedence graph as follows; implement these precedence relations with semaphores and P, V operations:
 
-```
-        +--> S2 --> S4 --+
-        |                v
-  S1 ---+---------------- S5
-        |                ^
-        +--> S3 --------+
-```
+![HW1 Q8 Precedence graph](../figures/hw1-q8-precedence.svg)
+
 
 That is, the precedence relations: **S1->S2, S1->S3, S1->S5, S2->S4, S4->S5, S3->S5**.
 
@@ -666,30 +616,30 @@ That is, the precedence relations: **S1->S2, S1->S3, S1->S5, S2->S4, S4->S5, S3-
 | Semaphore | Corresponding precedence edge |
 |---|---|
 | a | S1 -> S2 |
-| b | S1 -> S3 |
-| c | S1 -> S5 |
+| b | S1 -> S5 |
+| c | S1 -> S3 |
 | d | S2 -> S4 |
-| e | S4 -> S5 |
-| f | S3 -> S5 |
+| e | S3 -> S5 |
+| f | S4 -> S5 |
 
 ```c
 semaphore a = 0, b = 0, c = 0, d = 0, e = 0, f = 0;
 
-process P1() { S1; V(a); V(b); V(c); }        // after S1, notify S2, S3, S5
+process P1() { S1; V(a); V(b); V(c); }        // after S1, notify S2, S5, S3
 process P2() { P(a); S2; V(d); }              // wait for S1, then notify S4
-process P3() { P(b); S3; V(f); }              // wait for S1, then notify S5
-process P4() { P(d); S4; V(e); }              // wait for S2, then notify S5
-process P5() { P(c); P(e); P(f); S5; }        // wait for all three predecessors S1, S4, S3 before S5
+process P3() { P(c); S3; V(e); }              // wait for S1, then notify S5
+process P4() { P(d); S4; V(f); }              // wait for S2, then notify S5
+process P5() { P(b); P(e); P(f); S5; }        // wait for all three predecessors S1, S3, S4 before S5
 ```
 
 **Key points**:
 - Number of P operations per node = **in-degree**, number of V operations = **out-degree**: S1 has 3 outgoing (3 V); S5 has 3 incoming (3 P); S2, S3, S4 each have 1 in and 1 out.
-- The 6 semaphores correspond exactly to the 6 edges. Among them **the direct edge S1->S5 is logically redundant**: even without it, S5 still waits for S4 (S4 waits for S2, S2 waits for S1) and S3 (S3 waits for S1); the indirect paths already guarantee S1 before S5 and prevent early execution. But the standard method requires **one semaphore per directed edge**, faithful to the original graph, so P(c)/V(c) are still kept. What really causes a successor to execute early is omitting a **non-redundant edge** (such as S4->S5, S1->S3).
+- The 6 semaphores correspond exactly to the 6 edges. Among them **the direct edge S1->S5 is logically redundant**: even without it, S5 still waits for S4 (S4 waits for S2, S2 waits for S1) and S3 (S3 waits for S1); the indirect paths already guarantee S1 before S5 and prevent early execution. But the standard method requires **one semaphore per directed edge**, faithful to the original graph, so P(b)/V(b) are still kept. What really causes a successor to execute early is omitting a **non-redundant edge** (such as S4->S5, S1->S3).
 - When the five processes run concurrently, the precedence constraints hold regardless of scheduling order, and no deadlock occurs (each edge's message is one-way and delivered in order).
 
 ## Common Pitfalls
 
-1. **Missing the direct edge S1 -> S5** (the long arrow from S1 straight to S5): under the standard "one semaphore per edge" method P(c)/V(c) should still be written, matching the original graph one-to-one; note this edge is logically redundant (indirect paths also guarantee S1 before S5), so omitting it does not make S5 run early, but omitting non-redundant edges such as S4->S5 or S1->S3 really does.
+1. **Missing the direct edge S1 -> S5** (the long arrow from S1 straight to S5): under the standard "one semaphore per edge" method P(b)/V(b) should still be written, matching the original graph one-to-one; note this edge is logically redundant (indirect paths also guarantee S1 before S5), so omitting it does not make S5 run early, but omitting non-redundant edges such as S4->S5 or S1->S3 really does.
 2. Writing semaphore initial values as 1 -- precedence edge messages do not exist initially, so all must be 0.
 3. Reversing the direction of P and V: P goes at the **successor's** start, V at the **predecessor's** completion.
 4. Before S5 starts, wait for the messages of all three incoming edges (**three consecutive P operations**).

@@ -54,6 +54,8 @@ Free partitions in address order: W1(10K), W2(4K), W3(20K), W4(18K), W5(7K), W6(
 - **Worst Fit (WF)**: pick the **largest** partition (sorted by decreasing size).
 - All three leave the remainder as a new free partition (splitting).
 
+![HW2 Q2 FF / BF / WF allocation results compared](../figures/hw2-q2-memory-fit.svg)
+
 ## Detailed Steps and Allocation Process
 
 ### FF (find the first large enough partition in address order)
@@ -115,10 +117,7 @@ Paging: each process has a 32-page logical space, each page 2KB; physical space 
 
 Format (high bits on the left):
 
-```
-| 31 ~ 11  | 10 ~ 0 |
-| page number 5 bits | page offset 11 bits |
-```
+![HW2 Q3 Logical address format under paging](../figures/hw2-q3-address.svg)
 
 **(2) Page table**:
 
@@ -366,6 +365,8 @@ Physical memory 2^36 bytes; logical space 32 segments, each segment at most 2^12
 **(5) Frame number bits** = physical address bits - offset bits = 36 - 10 = **26 bits**.
 **(6) Total frames** = 2^36 / 2^10 = **2^26**.
 **(7) Page table entries** = max pages per segment = 2^12 = **4096 entries** (each process has one page table per segment, and a page table entry corresponds to each page in the segment).
+
+![HW2 Q7 Segmented-paged address structure](../figures/hw2-q7-segment-page.svg)
 
 ## Final Answer
 
