@@ -1,4 +1,4 @@
-# Homework 4 Reference Answers
+# Operating System Homework 4
 
 ## Problem 1: Maximum File Size with Multi-Level Inode Indexing
 
@@ -12,6 +12,8 @@ The inode contains 12 direct address entries and one each of single-, double-, a
 - **Triple indirect**: three levels of index blocks: 128 x 128 x 128 data blocks.
 - The data is self-consistent: 512B / 128 addresses = 4B per address, exactly the size of one block number.
 
+![HW4 Q1 Multi-level inode indexing structure](../figures/hw4-q1-inode.svg)
+
 ### Approach
 Add the number of data blocks covered by each index type, then multiply by the block size.
 
@@ -23,11 +25,11 @@ Add the number of data blocks covered by each index type, then multiply by the b
 
 Total data blocks = 12 + 128 + 16384 + 2097152 = **2113676 blocks**.
 
-Maximum file size = 2113676 x 512B = **1082202112B**.
+Maximum file size = $2\,113\,676 \times 512\text{B} = 1\,082\,202\,112\text{B}$.
 Convert: = 1056838KB approx. 1032.07MB approx. **1.008GB**, i.e., about **1GB**.
 
 ### Final Answer
-Maximum file size = (12 + 128 + 128^2 + 128^3) x 512B = 2113676 x 512B = 1082202112B approx. **1GB**.
+Maximum file size = $(12 + 128 + 128^2 + 128^3) \times 512\text{B} = 1\,082\,202\,112\text{B} \approx 1\text{GB}$.
 
 ### Common Pitfalls
 1. Missing the 12 direct blocks.
@@ -93,6 +95,8 @@ Cluster size 4KB; a directory entry = file name + first cluster number; the rema
 - **FAT** (File Allocation Table): one table for the whole disk; entry i records the next cluster number of cluster i; a file's first cluster number is in its directory entry, and following the FAT chain traverses the whole file.
 - Reading a byte of a file: byte offset / cluster size = logical cluster index (from 0), remainder = offset within cluster; then follow the chain to find the corresponding physical cluster.
 
+![HW4 Q3 Directory tree and FAT chain](../figures/hw4-q3-fat.svg)
+
 ### Approach
 (1) Write directory entries layer by layer following the directory tree. (2) Cluster number field 2B -> cluster number range 0~65535 -> 65536 FAT entries. (3) The link relationship is the FAT entry content. (4) Distinguish "what information is already in memory" -- the FAT being in memory means walking the chain costs no data-cluster reads.
 
@@ -149,44 +153,45 @@ Total: access **2 clusters: cluster 48 (directory file) and cluster 106 (file da
 The directory file is on disk, disk block 512B. FCB 64B (file name takes 8B). It is split into two parts: part one 10B (file name + internal number), part two 56B (internal number + other descriptive information). (1) The directory file contains 254 FCBs; find the average number of disk accesses to look up one FCB before and after decomposition; (2) in general, before decomposition the directory occupies n blocks and after decomposition the name part occupies m blocks; give the condition for the number of disk accesses to decrease.
 
 ### Background
-- Looking up a directory = reading disk blocks sequentially until the target is found: on average half the blocks are read, i.e., (blocks+1)/2 accesses.
-- **Decomposition method**: split the directory into a small "name part" directory and a large "description part" file. First look up the internal number by name in the small directory (average (m+1)/2 accesses), then read the description part once by internal number (+1 access).
+- Looking up a directory = reading disk blocks sequentially until the target is found. Following the standard answer's (textbook) convention, average disk accesses = number of entries ÷ entries per block ÷ 2 (treat the directory as a continuous stream of entries and find the target halfway on average). Another convention rounds the block count up first and then uses (blocks+1)/2, which gives larger numbers; in the exam, follow the standard answer's convention.
+- **Decomposition method**: split the directory into a small "name part" directory and a large "description part" file. First look up the internal number by name in the small directory (average m/2 accesses), then read the description part once by internal number (+1 access).
 - A smaller name part -> more entries per block -> the block count m shrinks greatly; but there is one extra disk access for the description part.
 
 ### Approach
-Compute "entries per block -> blocks occupied -> average accesses" for both cases, then compare.
+For each case, compute "entries per block -> average accesses to find the target halfway", then compare.
 
 ### Detailed Steps
 
 **(1) 254 FCBs**
 
-Before decomposition: 512/64 = 8 FCBs per block -> 254/8 = 31.75 -> **32 blocks** -> average disk accesses (32+1)/2 = **16.5**.
+Before decomposition: 512/64 = 8 FCBs per block -> average accesses 254 ÷ 8 ÷ 2 = **15.875**.
 
-After decomposition: name part 512/10 = 51.2 -> **51 entries** per block (entries cannot span blocks) -> 254/51 = 4.98 -> **5 blocks**:
-- Looking up the name part averages (5+1)/2 = 3 accesses;
-- Then reading the description part once adds +1 access;
-- Total average **4 accesses**.
+After decomposition: the name part holds floor(512/10) = 51 entries per block (entries cannot span blocks):
+- Looking up the name part averages 254 ÷ 51 ÷ 2 ≈ **2.49 accesses**;
+- Reading the description part once adds +1;
+- Total average **3.49 accesses**.
 
-16.5 -> 4, a search speedup of about 4x.
+15.875 -> 3.49, a search speedup of about 4.5x.
 
 **(2) Condition for a decrease**
 
-Before decomposition average (n+1)/2 accesses; after decomposition average (m+1)/2 + 1 accesses. Require:
+Before decomposition average n/2 accesses; after decomposition average m/2 + 1 accesses. Require:
 
 ```
-(m+1)/2 + 1 < (n+1)/2
-<=> m + 3 < n + 1
-<=> m + 2 < n (i.e., n > m + 2)
+m/2 + 1 < n/2
+<=> n > m + 2
 ```
+
+Substituting this problem's parameters: x/16 > x/102 + 1 <=> x > 1632/86 ≈ 18.97 -> **x >= 19**, i.e. the number of disk accesses decreases when the directory holds at least 19 FCBs.
 
 ### Final Answer
-- (1) Average 16.5 accesses before decomposition, average 4 accesses after.
-- (2) The condition is m + 2 < n.
+- (1) Average 15.875 accesses before decomposition, 3.49 after.
+- (2) The condition is m + 2 < n (x >= 19 with this problem's parameters).
 
 ### Common Pitfalls
-1. Forgetting the +1 after decomposition (the access to read the description part), wrongly answering 3.
+1. Forgetting the +1 after decomposition (the access to read the description part), wrongly answering 2.49.
 2. Rounding 51.2 entries per block up to 52 -- entries cannot span blocks, so it must be rounded down to 51.
-3. Remembering the average access formula as n/2 -- the boundary case "target is in the last block" must be counted, so it is (n+1)/2.
+3. Using the convention that rounds whole blocks up and then applies (blocks+1)/2 (getting 16.5 and 4) -- a convention mismatch; follow the standard answer's 15.875 and 3.49 in the exam.
 
 ---
 
@@ -200,6 +205,8 @@ Disk block 4KB; the free block number stack holds at most 6 free block numbers, 
 - **Allocation**: take numbers from the top of the stack. When only 1 block number remains in the stack, that block is a group block -- first copy its contents (the next group's count and block numbers) into the stack, then allocate the block itself. In particular, if that block number is 0, it means free blocks are exhausted (0 is the end-of-chain marker, not a real block number).
 - **Reclamation**: push each block number onto the stack; if the stack becomes full (all 6 slots occupied), write all block numbers in the stack and the count into the newly reclaimed disk block, making that block the new group block, and leave only its number in the stack (count 1).
 - The count only counts **real free blocks**; the 0 marker is not counted.
+
+![HW4 Q5 Free-block stack and group block in grouped linking](../figures/hw4-q5-grouped.svg)
 
 ### Approach
 (1) Add the counts of the three groups. (2) 43KB = 10.75 -> 11 blocks needed; simulate the allocation (triggering two "copy group block into stack" events). (3) Simulate reclamation (when the stack is full, rewrite the new group block).
@@ -260,7 +267,7 @@ Implicit linked allocation: the tail of each disk block stores the block number 
 ### Background
 - The block number must be able to represent all blocks on the disk: block count = disk capacity / block size.
 - Cost of implicit linking: each block sacrifices a few bytes for the link pointer; actual data space = block size - pointer bytes.
-- Reading byte X: logical block number = X div block size, offset within block = X mod block size; then follow the chain to the physical block corresponding to that logical block.
+- Reading byte X: data per block = block size - pointer bytes = 1024 - 3 = 1021B; logical block number = X div 1021, offset within block = X mod 1021; then follow the chain to the physical block corresponding to that logical block.
 
 ### Approach
 (1) Compute the total block count to determine the pointer width. (2) Use "block count x (1024 - pointer bytes)" for the maximum file. (3) Division decomposition + chain lookup.
@@ -276,20 +283,21 @@ Total blocks = 16GB / 1KB = 16M = 2^24 blocks, block numbers 0 ~ 2^24-1.
 
 Data space left per block = 1024 - 3 = **1021B** (including the end-marker field of the last block).
 A file can use all 2^24 blocks at most:
-Maximum file size = 2^24 x 1021B = 16777216 x 1021 = **17129537536B approx. 15.95GB** (about 16GB).
+Maximum file size = 2^24 x 1021B = 16777216 x 1021 = **17129537536B = 16336MB approx. 15.95GB** (about 16GB).
 
 **(3) Locating offset 2000**
 
-Logical block number = 2000 div 1024 = **1** (the file's 2nd block), offset within block = 2000 mod 1024 = **976**.
+Logical block number = 2000 div 1021 = **1** (the file's 2nd block), offset within block = 2000 mod 1021 = **979** (block 1 holds bytes 0-1020, block 2 starts at byte 1021, and 2000 - 1021 = 979).
 File A's block chain: 67 -> 32 -> 90 -> 100. The 2nd block is **disk block 32**.
-So the physical disk block number is **32**, offset within block **976**.
+So the physical disk block number is **32**, offset within block **979**.
 
 ### Final Answer
 - (1) At least 3 bytes.
-- (2) 2^24 x 1021B = 17129537536B approx. 15.95GB.
-- (3) Physical disk block number 32, offset within block 976.
+- (2) 2^24 x 1021B = 17129537536B = 16336MB approx. 15.95GB.
+- (3) Physical disk block number 32, offset within block 979.
 
 ### Common Pitfalls
 1. Using 2 bytes to make the answer fit -- 2^16 = 65536 is far less than 16M, cannot address the whole disk.
 2. Forgetting that the block-tail pointer takes 3B and computing data per block as 1024B (that gives a wrong upper limit of 16GB).
-3. Logical block numbers count from 0: offset 2000 falls in the 2nd block (logical block 1); taking the first block number 67 from the chain is wrong.
+3. Dividing the offset by 1024 -- the last 3B of each block hold the link pointer, so each block actually stores 1021B of data; dividing by 1024 gives the wrong offset 976.
+4. Logical block numbers count from 0: offset 2000 falls in the 2nd block (logical block 1); taking the first block number 67 from the chain is wrong.

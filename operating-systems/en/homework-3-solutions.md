@@ -1,4 +1,4 @@
-# Homework 3 Reference Answers
+# Operating System Homework 3
 
 ## Problem 1: Double Buffering for 4 Data Blocks
 
@@ -91,6 +91,8 @@ Disk rotation speed 20ms/revolution, 10 sectors per track, 10 logical records A~
 - "Reading" must completely span the 2ms interval during which that sector passes the head; if processing ends when the head is already in the middle of the sector, this pass is void and the next revolution must be waited for.
 - Optimized layout idea: arrange the sectors of records so that when "read + process" ends, the next record's sector has just reached (or quickly reaches) the head. Read 2ms + process 1ms = 3ms cycle, while the sector interval is a multiple of 2ms, so spacing adjacent records 2 sectors apart (4ms) wastes only 1ms.
 
+![HW3 Q3 Sequential vs optimized sector layout](../figures/hw3-q3-disk-layout.svg)
+
 ### Approach
 (1) Trace the timeline sector by sector and find the pattern (each record is 22ms later than the previous). (2) Enumerate/construct a placement order: prefer letting each record reach the head "within 1ms after the previous record's processing ends", i.e., leave one sector gap.
 
@@ -136,7 +138,7 @@ Reading one record takes 2ms and processing takes 1ms, 3ms total; we want the ne
 | J (10) | 48 ~ 50 | 50 ~ 51 | 4 |
 
 The only imperfection is E->F: processing E ends at 29ms, while sector 10 (28~30) is occupied by J and the head is mid-sector; F can only wait for sector 2 on the second revolution (from 32ms), 2ms extra.
-Total time = 10 (locate) + 2 + 1 + gap cost of 9 records = 10 + 30 + 11 = **51ms** (verified optimal by exhaustive search).
+Total time = 10 (locate) + 2 (read A) + 1 (process A) + gap total of 9 records = 38 (8x4 + 6) = **51ms** (verified optimal by exhaustive search).
 
 ### Final Answer
 - (1) Sequential layout takes **211ms**.
@@ -162,6 +164,8 @@ Total time = 10 (locate) + 2 + 1 + gap cost of 9 records = 10 + 30 + 11 = **51ms
 
 ### Approach
 SSTF is locally optimal at each step; the elevator first sweeps requests above 143 (147, 150, 175, 177), then reverses and sweeps the rest (130, 102, 94, 91, 86).
+
+![HW3 Q4 Head movement under SSTF and elevator scheduling](../figures/hw3-q4-disk-schedule.svg)
 
 ### Detailed Steps
 
