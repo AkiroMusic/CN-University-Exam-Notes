@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="1400" height="900" fill="#0b1220"/>
+<text x="50" y="60" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">集线器 Hub：一个端口进来，其他所有端口都收到</text>
+<text x="50" y="98" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">工作在物理层，不看 MAC 地址；所有端口共用一个冲突域和一个广播域</text>
+<rect x="110" y="140" width="1180" height="640" rx="36" fill="none" stroke="#fb923c" stroke-width="3" stroke-dasharray="12 10"/>
+<text x="135" y="180" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#fdba74">一个冲突域 = 一个广播域</text>
+<rect x="180" y="385" width="140" height="110" rx="14" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+<circle cx="250" cy="422" r="18" fill="#60a5fa" opacity="0.15"/>
+<text x="250" y="442" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#60a5fa">PC</text>
+<text x="250" y="472" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="600" fill="#f8fafc">1</text>
+<rect x="630" y="150" width="140" height="110" rx="14" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+<circle cx="700" cy="187" r="18" fill="#60a5fa" opacity="0.15"/>
+<text x="700" y="207" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#60a5fa">PC</text>
+<text x="700" y="237" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="600" fill="#f8fafc">2</text>
+<rect x="1080" y="385" width="140" height="110" rx="14" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+<circle cx="1150" cy="422" r="18" fill="#60a5fa" opacity="0.15"/>
+<text x="1150" y="442" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#60a5fa">PC</text>
+<text x="1150" y="472" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="600" fill="#f8fafc">3</text>
+<rect x="630" y="675" width="140" height="110" rx="14" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+<circle cx="700" cy="712" r="18" fill="#60a5fa" opacity="0.15"/>
+<text x="700" y="732" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#60a5fa">PC</text>
+<text x="700" y="762" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="600" fill="#f8fafc">4</text>
+<rect x="550" y="355" width="300" height="170" rx="22" fill="#1e293b" stroke="#93c5fd" stroke-width="4"/>
+<text x="700" y="430" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#93c5fd">集线器 Hub</text>
+<text x="700" y="468" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#93c5fd">物理层 · 多端口中继器</text>
+<text x="700" y="498" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">不看 MAC 地址</text>
+<defs><marker id="ah5087" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#60a5fa"/></marker></defs>
+<line x1="320" y1="440" x2="550" y2="440" stroke="#60a5fa" stroke-width="6" marker-end="url(#ah5087)"/>
+<text x="350" y="410" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="600" fill="#60a5fa">① 数据从端口 1 进来</text>
+<defs><marker id="ah70034" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#34d399"/></marker></defs>
+<line x1="700" y1="355" x2="700" y2="260" stroke="#34d399" stroke-width="6" marker-end="url(#ah70034)"/>
+<text x="720" y="300" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="600" fill="#34d399">② 向其他所有端口广播</text>
+<defs><marker id="ah93954" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#34d399"/></marker></defs>
+<line x1="850" y1="440" x2="1080" y2="440" stroke="#34d399" stroke-width="6" marker-end="url(#ah93954)"/>
+<text x="890" y="415" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="600" fill="#34d399">② 广播</text>
+<defs><marker id="ah14884" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#34d399"/></marker></defs>
+<line x1="700" y1="525" x2="700" y2="675" stroke="#34d399" stroke-width="6" marker-end="url(#ah14884)"/>
+<text x="720" y="610" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="600" fill="#34d399">② 广播</text>
+<text x="50" y="835" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">同一时刻只能有一个端口发送，所有端口共享带宽，所以是一个冲突域；广播帧会被转发到所有端口，所以是一个广播域。</text>
+<text x="50" y="870" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">对比：交换机每个端口一个冲突域，默认仍是一个广播域（可以再用 VLAN 隔离）。</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">CSMA/CD：争用期 2t 与最短帧长</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">先听后发，边发边听，冲突停止，随机重发</text>
+<line x1="200" y1="200" x2="1400" y2="200" stroke="#94a3b8" stroke-width="6"/>
+<text x="200" y="170" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#60a5fa">A</text>
+<text x="1400" y="170" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#34d399">B</text>
+<text x="800" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">总线，单程传播时延 t</text>
+<line x1="200" y1="300" x2="1400" y2="300" stroke="#475569" stroke-width="2"/>
+<line x1="200" y1="290" x2="200" y2="310" stroke="#94a3b8" stroke-width="2"/>
+<text x="200" y="338" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">0</text>
+<line x1="500" y1="290" x2="500" y2="310" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="338" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">t</text>
+<line x1="800" y1="290" x2="800" y2="310" stroke="#94a3b8" stroke-width="2"/>
+<text x="800" y="338" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">2t</text>
+<rect x="200" y="370" width="600" height="56" rx="10" fill="#60a5fa"/>
+<text x="500" y="406" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" font-weight="700" fill="#0b1220">A 开始发送</text>
+<rect x="500" y="450" width="300" height="56" rx="10" fill="#34d399"/>
+<text x="650" y="486" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" font-weight="700" fill="#0b1220">B 在 t 时刻也发送</text>
+<line x1="500" y1="360" x2="500" y2="520" stroke="#fb923c" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="520" y="555" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#fdba74">t 时刻：B 在 A 的信号到达前抢发，发生碰撞</text>
+<line x1="800" y1="600" x2="800" y2="690" stroke="#fb923c" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="820" y="630" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#fdba74">2t 时刻：碰撞信号传回 A，A 才检测到碰撞</text>
+<rect x="150" y="720" width="1300" height="130" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="180" y="765" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#fbbf24">10 Mb/s 以太网：争用期 2t = 51.2 μs = 512 比特时间 = 64 B</text>
+<text x="180" y="803" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#e5e7eb">最短帧长 = 2t × 带宽 = 51.2 μs × 10 Mb/s = 64 B；小于 64 B 的帧是冲突碎片，丢弃。</text>
+<text x="180" y="835" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">如果帧比 2t 还短，发送方在碰撞信号回来前就发完了，会误以为发送成功，所以帧不能太短。</text>
+</svg>

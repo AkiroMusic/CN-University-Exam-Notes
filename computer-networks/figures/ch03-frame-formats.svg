@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">以太网 V2 帧与 PPP 帧格式</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">帧 = 帧头 + 数据 + 帧尾；FCS 在帧尾，用来检错</text>
+<text x="50" y="202" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">以太网帧</text>
+<rect x="200" y="150" width="120" height="100" rx="10" fill="#fb923c"/>
+<text x="260.0" y="192" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">前同步码</text>
+<text x="260.0" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">7 B</text>
+<rect x="320" y="150" width="80" height="100" rx="10" fill="#fb923c"/>
+<text x="360.0" y="192" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">SFD</text>
+<text x="360.0" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">1 B</text>
+<rect x="400" y="150" width="170" height="100" rx="10" fill="#60a5fa"/>
+<text x="485.0" y="192" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">目的地址</text>
+<text x="485.0" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">6 B</text>
+<rect x="570" y="150" width="170" height="100" rx="10" fill="#60a5fa"/>
+<text x="655.0" y="192" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">源地址</text>
+<text x="655.0" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">6 B</text>
+<rect x="740" y="150" width="120" height="100" rx="10" fill="#34d399"/>
+<text x="800.0" y="192" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">类型</text>
+<text x="800.0" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">2 B</text>
+<rect x="860" y="150" width="520" height="100" rx="10" fill="#a78bfa"/>
+<text x="1120.0" y="192" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">数据</text>
+<text x="1120.0" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">46～1500 B</text>
+<rect x="1380" y="150" width="140" height="100" rx="10" fill="#fbbf24"/>
+<text x="1450.0" y="192" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">FCS</text>
+<text x="1450.0" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">4 B</text>
+<text x="50" y="282" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">橙色的前同步码 + SFD 共 8 B 由物理层插入，不计入 MAC 帧长度。MAC 帧最小 64 B，最大 1518 B；数据不足 46 B 要填充。</text>
+<text x="50" y="502" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">PPP 帧</text>
+<rect x="200" y="450" width="80" height="100" rx="10" fill="#c084fc"/>
+<text x="240.0" y="492" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">标志</text>
+<text x="240.0" y="520" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">7E</text>
+<rect x="280" y="450" width="110" height="100" rx="10" fill="#34d399"/>
+<text x="335.0" y="492" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">地址</text>
+<text x="335.0" y="520" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">FF</text>
+<rect x="390" y="450" width="110" height="100" rx="10" fill="#34d399"/>
+<text x="445.0" y="492" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">控制</text>
+<text x="445.0" y="520" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">03</text>
+<rect x="500" y="450" width="180" height="100" rx="10" fill="#60a5fa"/>
+<text x="590.0" y="492" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">协议</text>
+<text x="590.0" y="520" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">2 B</text>
+<rect x="680" y="450" width="560" height="100" rx="10" fill="#a78bfa"/>
+<text x="960.0" y="492" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">信息</text>
+<text x="960.0" y="520" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">≤1500 B</text>
+<rect x="1240" y="450" width="140" height="100" rx="10" fill="#fbbf24"/>
+<text x="1310.0" y="492" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">FCS</text>
+<text x="1310.0" y="520" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">2/4 B</text>
+<rect x="1380" y="450" width="80" height="100" rx="10" fill="#c084fc"/>
+<text x="1420.0" y="492" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">标志</text>
+<text x="1420.0" y="520" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#0b1220">7E</text>
+<text x="50" y="582" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">协议字段：0x0021 = IP，0xC021 = LCP，0x8021 = NCP，0xC023 = PAP。PPP 面向字节，帧长都是整数字节。</text>
+<text x="50" y="760" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">透明传输：PPP 异步用字节填充（7E→7D5E，7D→7D5D，03→7D23），同步用零比特填充（5 个连续 1 后插 0）。</text>
+<text x="50" y="800" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">以太网不用字节填充：数据字段可以出现任意比特，帧的开始靠前同步码 + SFD，结束靠物理层载波消失和帧间间隔。</text>
+</svg>

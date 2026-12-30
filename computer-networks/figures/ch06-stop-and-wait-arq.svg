@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+<rect width="1600" height="1050" fill="#0b1220"/>
+<text x="50" y="62" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">停止等待 vs 连续 ARQ：把等待时间用起来</text>
+<text x="50" y="102" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#cbd5e1">停止等待：发一个等一个 ACK；连续 ARQ：窗口内连续发，收到 ACK 再滑窗</text>
+<rect x="60" y="145" width="700" height="810" rx="20" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
+<rect x="840" y="145" width="700" height="810" rx="20" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+<text x="410" y="195" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="27" font-weight="700" fill="#60a5fa">停止等待</text>
+<text x="1190" y="195" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="27" font-weight="700" fill="#34d399">连续 ARQ / 流水线</text>
+<text x="170" y="245" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">A</text>
+<line x1="170" y1="265" x2="170" y2="860" stroke="#475569" stroke-width="2"/>
+<text x="650" y="245" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">B</text>
+<line x1="650" y1="265" x2="650" y2="860" stroke="#475569" stroke-width="2"/>
+<line x1="170" y1="310" x2="650" y2="360" stroke="#60a5fa" stroke-width="4"/>
+<line x1="650" y1="360" x2="633.6976446733336" y2="367.631068785112" stroke="#60a5fa" stroke-width="4"/>
+<line x1="650" y1="360" x2="635.6203715016663" y2="349.1728912331172" stroke="#60a5fa" stroke-width="4"/>
+<text x="410" y="320" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#60a5fa" stroke="#0f172a" stroke-width="7" paint-order="stroke">M1</text>
+<line x1="650" y1="400" x2="170" y2="450" stroke="#fbbf24" stroke-width="4"/>
+<line x1="170" y1="450" x2="184.37962849833363" y2="439.1728912331172" stroke="#fbbf24" stroke-width="4"/>
+<line x1="170" y1="450" x2="186.30235532666643" y2="457.631068785112" stroke="#fbbf24" stroke-width="4"/>
+<text x="410" y="425" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#fbbf24" stroke="#0f172a" stroke-width="7" paint-order="stroke">ACK1</text>
+<line x1="170" y1="520" x2="650" y2="570" stroke="#60a5fa" stroke-width="4"/>
+<line x1="650" y1="570" x2="633.6976446733336" y2="577.631068785112" stroke="#60a5fa" stroke-width="4"/>
+<line x1="650" y1="570" x2="635.6203715016663" y2="559.1728912331172" stroke="#60a5fa" stroke-width="4"/>
+<text x="410" y="530" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#60a5fa" stroke="#0f172a" stroke-width="7" paint-order="stroke">M2</text>
+<line x1="650" y1="610" x2="170" y2="660" stroke="#fbbf24" stroke-width="4"/>
+<line x1="170" y1="660" x2="184.37962849833363" y2="649.1728912331172" stroke="#fbbf24" stroke-width="4"/>
+<line x1="170" y1="660" x2="186.30235532666643" y2="667.631068785112" stroke="#fbbf24" stroke-width="4"/>
+<text x="410" y="635" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#fbbf24" stroke="#0f172a" stroke-width="7" paint-order="stroke">ACK2</text>
+<text x="410" y="760" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">发一个，停一下，等 ACK 再发下一个</text>
+<text x="410" y="810" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#fbbf24">U = T_D / (T_D + RTT + T_A)</text>
+<text x="410" y="850" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">RTT 越大，信道利用率越低</text>
+<text x="930" y="245" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">A</text>
+<line x1="930" y1="265" x2="930" y2="860" stroke="#475569" stroke-width="2"/>
+<text x="1450" y="245" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">B</text>
+<line x1="1450" y1="265" x2="1450" y2="860" stroke="#475569" stroke-width="2"/>
+<rect x="1000" y="300" width="360" height="32" rx="8" fill="#11304a" stroke="#60a5fa" stroke-width="2"/>
+<text x="1180" y="323" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#e2e8f0">M1</text>
+<rect x="1000" y="358" width="360" height="32" rx="8" fill="#11304a" stroke="#60a5fa" stroke-width="2"/>
+<text x="1180" y="381" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#e2e8f0">M2</text>
+<rect x="1000" y="416" width="360" height="32" rx="8" fill="#11304a" stroke="#60a5fa" stroke-width="2"/>
+<text x="1180" y="439" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#e2e8f0">M3</text>
+<rect x="1000" y="474" width="360" height="32" rx="8" fill="#11304a" stroke="#60a5fa" stroke-width="2"/>
+<text x="1180" y="497" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#e2e8f0">M4</text>
+<rect x="1000" y="532" width="360" height="32" rx="8" fill="#11304a" stroke="#60a5fa" stroke-width="2"/>
+<text x="1180" y="555" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#e2e8f0">M5</text>
+<rect x="1060" y="280" width="250" height="320" rx="14" fill="none" stroke="#34d399" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="1185" y="235" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#34d399">发送窗口内的分组可连续发出</text>
+<line x1="1450" y1="650" x2="930" y2="700" stroke="#fbbf24" stroke-width="4"/>
+<line x1="930" y1="700" x2="944.4650686520248" y2="689.2873071129519" stroke="#fbbf24" stroke-width="4"/>
+<line x1="930" y1="700" x2="946.2413042213409" y2="707.7601570338398" stroke="#fbbf24" stroke-width="4"/>
+<text x="1190" y="730" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#fbbf24" stroke="#0f172a" stroke-width="7" paint-order="stroke">ACK2（累积确认）</text>
+<text x="1190" y="760" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">收到 ACK 后，发送窗口向前滑动</text>
+<text x="1190" y="840" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#34d399">ACK2 表示 M2 及之前的 M1 都收到了</text>
+<text x="1190" y="880" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">Go-back-N：超时后回退重传未确认的分组</text>
+</svg>

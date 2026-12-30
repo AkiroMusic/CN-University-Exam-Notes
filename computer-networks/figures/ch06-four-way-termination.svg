@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080">
+<rect width="1600" height="1080" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">TCP 四次挥手：全双工连接要两个方向分别关</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">主动关闭方 A 发 FIN；被动关闭方 B 先 ACK，等自己数据发完再发 FIN；A 最后 ACK 并等 2MSL</text>
+<text x="330" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="28" font-weight="700" fill="#60a5fa">主动关闭 A</text>
+<line x1="330" y1="205" x2="330" y2="900" stroke="#475569" stroke-width="3"/>
+<text x="1270" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="28" font-weight="700" fill="#34d399">被动关闭 B</text>
+<line x1="1270" y1="205" x2="1270" y2="900" stroke="#475569" stroke-width="3"/>
+<rect x="190" y="255" width="280" height="48" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="330" y="287" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#f8fafc">ESTABLISHED</text>
+<rect x="190" y="390" width="280" height="48" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="330" y="422" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#f8fafc">FIN-WAIT-1</text>
+<rect x="190" y="575" width="280" height="48" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="330" y="607" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#f8fafc">FIN-WAIT-2</text>
+<rect x="190" y="690" width="280" height="48" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="330" y="722" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#f8fafc">TIME-WAIT</text>
+<rect x="190" y="850" width="280" height="48" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="330" y="882" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#f8fafc">CLOSED</text>
+<rect x="1130" y="255" width="280" height="48" rx="12" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="1270" y="287" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#f8fafc">ESTABLISHED</text>
+<rect x="1130" y="430" width="280" height="48" rx="12" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="1270" y="462" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#f8fafc">CLOSE-WAIT</text>
+<rect x="1130" y="650" width="280" height="48" rx="12" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="1270" y="682" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#f8fafc">LAST-ACK</text>
+<rect x="1130" y="850" width="280" height="48" rx="12" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="1270" y="882" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#f8fafc">CLOSED</text>
+<line x1="330" y1="360" x2="1270" y2="410" stroke="#60a5fa" stroke-width="5"/>
+<line x1="1270" y1="410" x2="1252.3387863112848" y2="419.38517613268607" stroke="#60a5fa" stroke-width="5"/>
+<line x1="1270" y1="410" x2="1253.4340494022633" y2="398.7942300222899" stroke="#60a5fa" stroke-width="5"/>
+<text x="800" y="330" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#60a5fa">① FIN = 1, seq = u</text>
+<text x="800" y="358" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">A 没有数据要发了</text>
+<line x1="1270" y1="500" x2="330" y2="550" stroke="#34d399" stroke-width="5"/>
+<line x1="330" y1="550" x2="346.5659505977367" y2="538.7942300222899" stroke="#34d399" stroke-width="5"/>
+<line x1="330" y1="550" x2="347.6612136887152" y2="559.3851761326861" stroke="#34d399" stroke-width="5"/>
+<text x="800" y="470" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#34d399">② ACK = 1, seq = v, ack = u + 1</text>
+<text x="800" y="498" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">A→B 方向关闭，进入半关闭</text>
+<line x1="1270" y1="700" x2="330" y2="750" stroke="#34d399" stroke-width="5"/>
+<line x1="330" y1="750" x2="346.5659505977367" y2="738.7942300222899" stroke="#34d399" stroke-width="5"/>
+<line x1="330" y1="750" x2="347.6612136887152" y2="759.3851761326861" stroke="#34d399" stroke-width="5"/>
+<text x="800" y="670" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#34d399">③ FIN = 1, ACK = 1, seq = w, ack = u + 1</text>
+<text x="800" y="698" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">B 也没有数据要发了</text>
+<line x1="330" y1="800" x2="1270" y2="850" stroke="#60a5fa" stroke-width="5"/>
+<line x1="1270" y1="850" x2="1252.3387863112848" y2="859.3851761326861" stroke="#60a5fa" stroke-width="5"/>
+<line x1="1270" y1="850" x2="1253.4340494022633" y2="838.7942300222899" stroke="#60a5fa" stroke-width="5"/>
+<text x="800" y="770" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#60a5fa">④ ACK = 1, seq = u + 1, ack = w + 1</text>
+<text x="800" y="798" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">A 进入 TIME-WAIT，等 2MSL</text>
+<text x="50" y="1010" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">2MSL 的两个作用：保证最后一个 ACK 能到达 B；让本连接中旧的报文段在网络中消失。</text>
+<text x="50" y="1045" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">FIN 即使不携带数据也消耗一个序号；半关闭期间 B 仍可以向 A 发送数据，A 仍要接收。</text>
+</svg>

@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei", "Noto Sans SC",
+    "Noto Sans CJK SC", "Source Han Sans SC", "WenQuanYi Micro Hei", "WenQuanYi Zen Hei", system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Mono", Menlo, Consolas, "PingFang SC",
+    "Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Zen Hei", monospace;
+
+  /* 深色主题：paper 为页面底色，card 为卡片面，field 为输入框 / 按钮等抬升面 */
+  --color-paper: #0f1113;
+  --color-card: #16191c;
+  --color-field: #1e2226;
+  --color-line: #2b3036;
+  --color-line2: #3a4048;
+  --color-ink: #e9ebed;
+  --color-ink2: #b9c0c8;
+  --color-ink3: #8a929b;
+
+  --color-test: #8fabff;
+  --color-test-soft: #1a2340;
+  --color-hw: #f09a66;
+  --color-hw-soft: #35211a;
+
+  --color-ok: #5fcf97;
+  --color-ok-soft: #11271c;
+  --color-bad: #ff8a80;
+  --color-bad-soft: #2d1614;
+  --color-warn: #e9bd5b;
+  --color-warn-soft: #2a2110;
+}
+
+@theme inline {
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+}
+
+:root {
+  color-scheme: dark;
+  --accent: #8fabff;
+  --accent-soft: #1a2340;
+}
+.theme-test {
+  --accent: #8fabff;
+  --accent-soft: #1a2340;
+}
+.theme-hw {
+  --accent: #f09a66;
+  --accent-soft: #35211a;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 4.5rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* 长串二进制、IP 地址在窄屏也能换行 */
+article {
+  overflow-wrap: anywhere;
+}
+
+/* 解析正文里的数字、地址更易读 */
+.md {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+/* 细滚动条 */
+.thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line2) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

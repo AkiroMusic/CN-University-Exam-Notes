@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1020" viewBox="0 0 1600 1020">
+<rect width="1600" height="1020" fill="#0b1220"/>
+<text x="50" y="62" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">NRZ、曼彻斯特与差分曼彻斯特：01100111</text>
+<text x="50" y="100" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#cbd5e1">课件约定：曼彻斯特位中心低→高 = 0，高→低 = 1；差分曼彻斯特位中心必跳变，位起始有跳变 = 0，无跳变 = 1</text>
+<line x1="300" y1="130" x2="300" y2="930" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="440" y1="130" x2="440" y2="930" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="580" y1="130" x2="580" y2="930" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="720" y1="130" x2="720" y2="930" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="860" y1="130" x2="860" y2="930" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="1000" y1="130" x2="1000" y2="930" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="1140" y1="130" x2="1140" y2="930" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="1280" y1="130" x2="1280" y2="930" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="1420" y1="130" x2="1420" y2="930" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="370.0" y="168" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">0</text>
+<text x="510.0" y="168" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">1</text>
+<text x="650.0" y="168" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">1</text>
+<text x="790.0" y="168" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">0</text>
+<text x="930.0" y="168" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">0</text>
+<text x="1070.0" y="168" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">1</text>
+<text x="1210.0" y="168" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">1</text>
+<text x="1350.0" y="168" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">1</text>
+<text x="50" y="241" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">NRZ（不归零）</text>
+<text x="50" y="273" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">高电平 = 1，低电平 = 0</text>
+<line x1="300" y1="245" x2="1420" y2="245" stroke="#334155" stroke-width="1"/>
+<line x1="300" y1="345" x2="1420" y2="345" stroke="#334155" stroke-width="1"/>
+<path d="M 300.0 345.0 L 440.0 345.0 L 440.0 245.0 L 580.0 245.0 L 720.0 245.0 L 720.0 345.0 L 860.0 345.0 L 1000.0 345.0 L 1000.0 245.0 L 1140.0 245.0 L 1280.0 245.0 L 1420.0 245.0" fill="none" stroke="#f8fafc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="456" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">曼彻斯特</text>
+<text x="50" y="488" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">位中心一定跳变（橙点）</text>
+<line x1="300" y1="460" x2="1420" y2="460" stroke="#334155" stroke-width="1"/>
+<line x1="300" y1="560" x2="1420" y2="560" stroke="#334155" stroke-width="1"/>
+<path d="M 300.0 560.0 L 370.0 560.0 L 370.0 460.0 L 440.0 460.0 L 510.0 460.0 L 510.0 560.0 L 580.0 560.0 L 580.0 460.0 L 650.0 460.0 L 650.0 560.0 L 720.0 560.0 L 790.0 560.0 L 790.0 460.0 L 860.0 460.0 L 860.0 560.0 L 930.0 560.0 L 930.0 460.0 L 1000.0 460.0 L 1070.0 460.0 L 1070.0 560.0 L 1140.0 560.0 L 1140.0 460.0 L 1210.0 460.0 L 1210.0 560.0 L 1280.0 560.0 L 1280.0 460.0 L 1350.0 460.0 L 1350.0 560.0 L 1420.0 560.0" fill="none" stroke="#60a5fa" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="370.0" cy="510.0" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="510.0" cy="510.0" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="650.0" cy="510.0" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="790.0" cy="510.0" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="930.0" cy="510.0" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="1070.0" cy="510.0" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="1210.0" cy="510.0" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="1350.0" cy="510.0" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<text x="50" y="671" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">差分曼彻斯特</text>
+<text x="50" y="703" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">位中心必跳变，位起始看跳变</text>
+<line x1="300" y1="675" x2="1420" y2="675" stroke="#334155" stroke-width="1"/>
+<line x1="300" y1="775" x2="1420" y2="775" stroke="#334155" stroke-width="1"/>
+<path d="M 300.0 675.0 L 370.0 675.0 L 370.0 775.0 L 440.0 775.0 L 510.0 775.0 L 510.0 675.0 L 580.0 675.0 L 650.0 675.0 L 650.0 775.0 L 720.0 775.0 L 720.0 675.0 L 790.0 675.0 L 790.0 775.0 L 860.0 775.0 L 860.0 675.0 L 930.0 675.0 L 930.0 775.0 L 1000.0 775.0 L 1070.0 775.0 L 1070.0 675.0 L 1140.0 675.0 L 1210.0 675.0 L 1210.0 775.0 L 1280.0 775.0 L 1350.0 775.0 L 1350.0 675.0 L 1420.0 675.0" fill="none" stroke="#34d399" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370.0" y1="585" x2="370.0" y2="605" stroke="#fb923c" stroke-width="2"/>
+<text x="370.0" y="630" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#fdba74">0：低→高</text>
+<line x1="510.0" y1="585" x2="510.0" y2="605" stroke="#fb923c" stroke-width="2"/>
+<text x="510.0" y="630" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#fdba74">1：高→低</text>
+<text x="50" y="900" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">画法：每个位周期中心画跳变；相邻位之间如果前一位右半位与后一位左半位电平不同，就在位边界补一个跳变。差分曼彻斯特：位起始有跳变 = 0，无跳变 = 1。</text>
+<text x="50" y="940" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">对应作业第 2 次 Q2；测试第 2 次 Q20 的波形按同样规则读。</text>
+</svg>

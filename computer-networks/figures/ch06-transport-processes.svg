@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#0b1220"/>
+<text x="50" y="62" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">传输层：IP 送到主机，TCP/UDP 送到进程</text>
+<text x="50" y="102" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#cbd5e1">网络层负责主机到主机；传输层用端口把数据交给正确的应用进程</text>
+<rect x="110" y="190" width="410" height="650" rx="24" fill="#111c2e" stroke="#60a5fa" stroke-width="3"/>
+<text x="315" y="238" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="26" font-weight="700" fill="#60a5fa">主机 A</text>
+<rect x="165" y="270" width="88" height="70" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
+<text x="209" y="313" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">P1</text>
+<rect x="270" y="270" width="88" height="70" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
+<text x="314" y="313" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">P2</text>
+<rect x="375" y="270" width="88" height="70" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
+<text x="419" y="313" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">P3</text>
+<text x="138" y="405" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#94a3b8">应用层进程</text>
+<rect x="145" y="430" width="340" height="150" rx="18" fill="#0f172a" stroke="#fbbf24" stroke-width="3"/>
+<text x="315" y="475" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#fbbf24">传输层 TCP / UDP</text>
+<text x="315" y="515" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#e2e8f0">端口 1 / 2 / 3</text>
+<text x="315" y="548" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">复用 / 分用</text>
+<rect x="145" y="650" width="340" height="115" rx="18" fill="#0f172a" stroke="#a78bfa" stroke-width="3"/>
+<text x="315" y="700" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#c4b5fd">网络层 IP</text>
+<text x="315" y="735" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">主机到主机</text>
+<rect x="1080" y="190" width="410" height="650" rx="24" fill="#111c2e" stroke="#34d399" stroke-width="3"/>
+<text x="1285" y="238" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="26" font-weight="700" fill="#34d399">主机 B</text>
+<rect x="1135" y="270" width="88" height="70" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+<text x="1179" y="313" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">P4</text>
+<rect x="1240" y="270" width="88" height="70" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+<text x="1284" y="313" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">P5</text>
+<rect x="1345" y="270" width="88" height="70" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+<text x="1389" y="313" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">P6</text>
+<text x="1108" y="405" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#94a3b8">应用层进程</text>
+<rect x="1115" y="430" width="340" height="150" rx="18" fill="#0f172a" stroke="#fbbf24" stroke-width="3"/>
+<text x="1285" y="475" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#fbbf24">传输层 TCP / UDP</text>
+<text x="1285" y="515" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#e2e8f0">端口 1 / 2 / 3</text>
+<text x="1285" y="548" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">复用 / 分用</text>
+<rect x="1115" y="650" width="340" height="115" rx="18" fill="#0f172a" stroke="#a78bfa" stroke-width="3"/>
+<text x="1285" y="700" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#c4b5fd">网络层 IP</text>
+<text x="1285" y="735" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">主机到主机</text>
+<ellipse cx="800" cy="710" rx="190" ry="90" fill="#0f172a" stroke="#60a5fa" stroke-width="3"/>
+<text x="800" y="705" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">互联网</text>
+<text x="800" y="740" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">IP 网络</text>
+<path d="M 560 707 L 610 707" stroke="#a78bfa" stroke-width="5"/>
+<path d="M 990 707 L 1040 707" stroke="#a78bfa" stroke-width="5"/>
+<text x="800" y="850" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#c4b5fd">网络层：主机 A → 主机 B（只管送到主机）</text>
+<path d="M 560 505 C 700 360, 900 360, 1040 505" fill="none" stroke="#34d399" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="800" y="385" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#34d399">传输层：进程 P1 → 进程 P4（端到端）</text>
+<text x="50" y="945" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#94a3b8">传输层屏蔽底层网络细节：应用进程看到的是两个传输层实体之间的端到端逻辑通信信道。</text>
+</svg>

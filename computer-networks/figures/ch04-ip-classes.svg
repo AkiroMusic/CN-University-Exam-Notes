@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">IP 地址分类：看开头几位</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">A/B/C 是单播地址；D 是组播；E 保留。网络号 + 主机号，共 32 位</text>
+<text x="50" y="202" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">A 类</text>
+<text x="50" y="232" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">1～126</text>
+<rect x="360" y="150" width="26" height="70" rx="8" fill="#fb923c"/>
+<text x="373.0" y="194" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">0</text>
+<rect x="386" y="150" width="182" height="70" rx="8" fill="#60a5fa"/>
+<text x="477.0" y="194" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" font-weight="700" fill="#0b1220">网络号 7 位</text>
+<rect x="568" y="150" width="624" height="70" rx="8" fill="#a78bfa"/>
+<text x="880.0" y="194" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">主机号 24 位</text>
+<text x="1210" y="194" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">最大主机数 16,777,214</text>
+<text x="50" y="322" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">B 类</text>
+<text x="50" y="352" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">128.1～191.255</text>
+<rect x="360" y="270" width="52" height="70" rx="8" fill="#34d399"/>
+<text x="386.0" y="314" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">10</text>
+<rect x="412" y="270" width="364" height="70" rx="8" fill="#60a5fa"/>
+<text x="594.0" y="314" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" font-weight="700" fill="#0b1220">网络号 14 位</text>
+<rect x="776" y="270" width="416" height="70" rx="8" fill="#a78bfa"/>
+<text x="984.0" y="314" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">主机号 16 位</text>
+<text x="1210" y="314" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">最大主机数 65,534</text>
+<text x="50" y="442" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">C 类</text>
+<text x="50" y="472" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">192.0.1～223.255.255</text>
+<rect x="360" y="390" width="78" height="70" rx="8" fill="#fbbf24"/>
+<text x="399.0" y="434" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">110</text>
+<rect x="438" y="390" width="546" height="70" rx="8" fill="#60a5fa"/>
+<text x="711.0" y="434" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" font-weight="700" fill="#0b1220">网络号 21 位</text>
+<rect x="984" y="390" width="208" height="70" rx="8" fill="#a78bfa"/>
+<text x="1088.0" y="434" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">主机号 8 位</text>
+<text x="1210" y="434" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">最大主机数 254</text>
+<text x="50" y="562" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">D 类</text>
+<text x="50" y="592" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">224.0.0.0 起</text>
+<rect x="360" y="510" width="104" height="70" rx="8" fill="#f87171"/>
+<text x="412.0" y="554" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">1110</text>
+<rect x="464" y="510" width="728" height="70" rx="8" fill="#334155"/>
+<text x="828.0" y="554" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">组播地址</text>
+<text x="50" y="682" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">E 类</text>
+<text x="50" y="712" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">240.0.0.0 起</text>
+<rect x="360" y="630" width="104" height="70" rx="8" fill="#c084fc"/>
+<text x="412.0" y="674" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#0b1220">1111</text>
+<rect x="464" y="630" width="728" height="70" rx="8" fill="#334155"/>
+<text x="828.0" y="674" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">保留</text>
+<text x="50" y="800" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">记忆：A 类以 0 开头，B 类以 10 开头，C 类以 110 开头，D 类以 1110 开头，E 类以 1111 开头。</text>
+<text x="50" y="838" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">网络号全 0 表示本网络，127 用于环回；主机号全 0 是网络地址，全 1 是广播地址。</text>
+</svg>

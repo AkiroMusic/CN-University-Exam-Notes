@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="34" font-weight="700" fill="#f8fafc">2025 统考：三种交换方式的时间线（2 MB = 16 Mbit）</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">拓扑：H1 — 10 Mb/s — R1 — 100 Mb/s — R2 — 1000 Mb/s — H2</text>
+<text x="50" y="225" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">电路交换</text>
+<rect x="280" y="170" width="90" height="80" rx="12" fill="#fb923c"/>
+<text x="325.0" y="218" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">建连 32 μs</text>
+<rect x="370" y="170" width="760" height="80" rx="12" fill="#60a5fa"/>
+<text x="750.0" y="218" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">传数据 16 Mbit ÷ 10 Mb/s = 1.6 s</text>
+<text x="1154" y="220" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fbbf24">T1 = 1.600032 s</text>
+<text x="50" y="405" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">报文交换</text>
+<rect x="280" y="350" width="650" height="80" rx="12" fill="#60a5fa"/>
+<text x="605.0" y="398" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">L1：1.6 s</text>
+<rect x="930" y="350" width="160" height="80" rx="12" fill="#34d399"/>
+<text x="1010.0" y="398" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">L2：0.16 s</text>
+<rect x="1090" y="350" width="80" height="80" rx="12" fill="#fbbf24"/>
+<text x="1130.0" y="398" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">L3 16 ms</text>
+<text x="1194" y="400" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fbbf24">T2 = 1.776 s</text>
+<text x="50" y="585" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">分组交换</text>
+<rect x="280" y="530" width="650" height="80" rx="12" fill="#60a5fa"/>
+<text x="605.0" y="578" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">L1 连续发 5000 包：1.6 s</text>
+<rect x="930" y="530" width="100" height="80" rx="12" fill="#34d399"/>
+<text x="980.0" y="578" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">L2 32 μs</text>
+<rect x="1030" y="530" width="60" height="80" rx="12" fill="#fbbf24"/>
+<text x="1060.0" y="578" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">L3 3.2 μs</text>
+<text x="1114" y="580" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fbbf24">T3 = 1.6000352 s</text>
+<text x="50" y="720" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">电路：建连 32 μs 后独占 10 Mb/s 通路，16 Mbit 需要 1.6 s。</text>
+<text x="50" y="755" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">报文：整份 2 MB 逐段存储转发，R1 收完整份（1.6 s）才开始往 R2 发，三段相加。</text>
+<text x="50" y="790" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">分组：5000 个 400 B 分组流水线；瓶颈 L1 每包 320 μs；最后一个包还要走 L2、L3 共 35.2 μs。</text>
+<text x="50" y="840" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fbbf24">T1 1.600032 s &lt; T3 1.6000352 s &lt; T2 1.776 s</text>
+</svg>

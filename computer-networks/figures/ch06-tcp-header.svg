@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080">
+<rect width="1600" height="1080" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">TCP 首部：固定 20 字节 + 可变选项</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">首部最小 20 字节，最长 60 字节；数据偏移的单位是 4 字节（32 位字）</text>
+<rect x="120" y="150" width="680.0" height="82" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+<text x="460.0" y="199.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">源端口 16 位</text>
+<rect x="800.0" y="150" width="680.0" height="82" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+<text x="1140.0" y="199.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">目的端口 16 位</text>
+<rect x="120" y="232" width="1360" height="82" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+<text x="800.0" y="281.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">序号 seq（32 位）：本报文段数据的第一个字节的序号</text>
+<rect x="120" y="314" width="1360" height="82" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+<text x="800.0" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">确认号 ack（32 位）：期望收到的下一个字节的序号</text>
+<rect x="120" y="396" width="170.0" height="82" fill="#111c2e" stroke="#334155" stroke-width="2"/>
+<text x="205.0" y="445.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#f8fafc">数据偏移 4 位</text>
+<rect x="290.0" y="396" width="255.0" height="82" fill="#111c2e" stroke="#334155" stroke-width="2"/>
+<text x="417.5" y="445.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#f8fafc">保留 6 位</text>
+<rect x="545.0" y="396" width="42.5" height="82" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="566.25" y="443.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">URG</text>
+<rect x="587.5" y="396" width="42.5" height="82" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="608.75" y="443.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">ACK</text>
+<rect x="630.0" y="396" width="42.5" height="82" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="651.25" y="443.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">PSH</text>
+<rect x="672.5" y="396" width="42.5" height="82" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="693.75" y="443.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">RST</text>
+<rect x="715.0" y="396" width="42.5" height="82" fill="#f472b6" stroke="#334155" stroke-width="2"/>
+<text x="736.25" y="443.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">SYN</text>
+<rect x="757.5" y="396" width="42.5" height="82" fill="#f472b6" stroke="#334155" stroke-width="2"/>
+<text x="778.75" y="443.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">FIN</text>
+<rect x="800.0" y="396" width="680.0" height="82" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+<text x="1140.0" y="445.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">窗口 16 位（以字节为单位）</text>
+<rect x="120" y="478" width="680.0" height="82" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+<text x="460.0" y="527.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">检验和 16 位</text>
+<rect x="800.0" y="478" width="680.0" height="82" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+<text x="1140.0" y="527.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">紧急指针 16 位（URG=1 有效）</text>
+<rect x="120" y="560" width="1360" height="82" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+<text x="800.0" y="609.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#fbbf24">选项（长度可变，最长 40 字节；如 MSS、窗口扩大、时间戳） + 填充</text>
+<rect x="120" y="642" width="1360" height="70" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="800.0" y="685" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#34d399">数据部分（TCP 是面向字节流的，字节按序编号）</text>
+<text x="50" y="322" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#64748b">字节偏移</text>
+<text x="55" y="198.0" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">0</text>
+<text x="55" y="280.0" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">4</text>
+<text x="55" y="362.0" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">8</text>
+<text x="55" y="444.0" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">12</text>
+<text x="55" y="526.0" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">16</text>
+<text x="55" y="608.0" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">20</text>
+<text x="50" y="985" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">要点：SYN 和 FIN 各消耗一个序号；纯 ACK 不携带数据时不消耗序号；ACK 标志为 1 时确认号才有效。</text>
+<text x="50" y="1025" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#94a3b8">MSS 是数据字段最大长度，不含 TCP 首部；默认 536 字节，加上 20 字节 TCP 首部和 20 字节 IP 首部是 576 字节。</text>
+</svg>

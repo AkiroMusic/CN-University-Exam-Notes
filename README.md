@@ -16,8 +16,8 @@ Exam review notes for Chinese university courses, collected in one repository: *
 | [`java/`](java/) | Java Programming | Deduplicated 157-question final-exam bank (137 distinct questions), grouped by topic, with errata for flawed original items (MD/PDF) |
 | [`probability-statistics/`](probability-statistics/) | Probability Theory and Mathematical Statistics | Chapters 1–7 exam key-point handbook, plus all 178 workbook problems with detailed and brief solutions (MD/PDF) |
 | [`operating-systems/`](operating-systems/) | Operating Systems | Concept handbook, Part 1 lectures 01–02, a beginner walkthrough of Homework 1, and fully worked solutions to Homework 1–4 with diagrams (MD/PDF) |
-| [`computer-networks/`](computer-networks/) | Computer Networks | Deduplicated 180-question practice bank and 6 homework assignments with 22 figures (MD/PDF) |
-| [`database-principles/`](database-principles/) | Database Principles and Applications | 180-question chapter test bank, 6 mock tests + 2 unit tests, detailed solutions, and a 12-chapter review outline (MD/PDF) |
+| [`computer-networks/`](computer-networks/) | Computer Networks | Chapter-by-chapter concept and calculation notes, 180-question practice bank with answers, 6 assignments with solutions, 73 figures, and two quiz web apps (MD/PDF) |
+| [`database-principles/`](database-principles/) | Database Principles and Applications | Chapter notes, quick review and cram plan, 180-question test bank with answers, 6 mock tests + 2 unit tests, detailed solutions, 12-chapter review outline, and a quiz web app (MD/PDF) |
 
 > **License note:** Everything is MIT-licensed — see the root [`LICENSE`](LICENSE); each folder carries its own copy.
 
@@ -54,8 +54,8 @@ Exam review notes for Chinese university courses, collected in one repository: *
 | [`java/`](java/) | Java 程序设计 | 157 题期末题库去重整理（137 道不同题目），按主题归类，附原卷勘误（MD/PDF） |
 | [`probability-statistics/`](probability-statistics/) | 概率论与数理统计 | 第 1–7 章考点精讲，练习册 178 题详细解析与简要解析（MD/PDF） |
 | [`operating-systems/`](operating-systems/) | 操作系统 | 概念手册、第一部分第 01–02 讲、HW1 零基础逐题精讲，以及作业 1–4 完整参考答案（配图，MD/PDF） |
-| [`computer-networks/`](computer-networks/) | 计算机网络 | 去重后 180 题练习题库、6 次作业与 22 张配图（MD/PDF） |
-| [`database-principles/`](database-principles/) | 数据库原理及应用 | 180 题章节测试库、6 套模拟测试 + 2 套单元测试、参考答案详解与 12 章复习提纲（MD/PDF） |
+| [`computer-networks/`](computer-networks/) | 计算机网络 | 分章概念版与计算版笔记、180 题练习题库（含答案）、6 次作业（含解析）、73 张配图与两个刷题 Web 应用（MD/PDF） |
+| [`database-principles/`](database-principles/) | 数据库原理及应用 | 分章笔记、考前速通与冲刺计划、180 题题库（含标准答案）、6 套模拟测试 + 2 套单元测试、参考答案详解、12 章复习提纲与答题卡 Web 应用（MD/PDF） |
 
 > **许可说明：** 全部内容均采用 MIT 许可——见根目录 [`LICENSE`](LICENSE)，各文件夹内附相同副本。
 

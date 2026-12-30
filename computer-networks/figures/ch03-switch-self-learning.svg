@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">交换机自学习：源地址学习，目的地址查表</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">收到帧先记源 MAC 和进入端口，再查目的 MAC；查不到就洪泛，查到就精准转发</text>
+<rect x="300" y="300" width="400" height="260" rx="22" fill="#1e293b" stroke="#60a5fa" stroke-width="4"/>
+<text x="500" y="430" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#93c5fd">交换机</text>
+<text x="500" y="468" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">MAC 地址表（自学习）</text>
+<circle cx="300" cy="380" r="14" fill="#60a5fa"/>
+<text x="300" y="386" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">1</text>
+<circle cx="500" cy="300" r="14" fill="#60a5fa"/>
+<text x="500" y="306" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">2</text>
+<circle cx="700" cy="380" r="14" fill="#60a5fa"/>
+<text x="700" y="386" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">3</text>
+<circle cx="500" cy="560" r="14" fill="#60a5fa"/>
+<text x="500" y="566" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">4</text>
+<rect x="60" y="335" width="120" height="90" rx="14" fill="#111827" stroke="#60a5fa" stroke-width="3"/>
+<text x="120" y="388" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#60a5fa">A</text>
+<rect x="440" y="125" width="120" height="90" rx="14" fill="#111827" stroke="#34d399" stroke-width="3"/>
+<text x="500" y="178" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#34d399">B</text>
+<rect x="770" y="335" width="120" height="90" rx="14" fill="#111827" stroke="#fbbf24" stroke-width="3"/>
+<text x="830" y="388" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#fbbf24">C</text>
+<rect x="440" y="635" width="120" height="90" rx="14" fill="#111827" stroke="#c084fc" stroke-width="3"/>
+<text x="500" y="688" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#c084fc">D</text>
+<line x1="180" y1="380" x2="300" y2="380" stroke="#475569" stroke-width="4"/>
+<line x1="500" y1="215" x2="500" y2="300" stroke="#475569" stroke-width="4"/>
+<line x1="700" y1="380" x2="770" y2="380" stroke="#475569" stroke-width="4"/>
+<line x1="500" y1="560" x2="500" y2="635" stroke="#475569" stroke-width="4"/>
+<rect x="900" y="160" width="620" height="270" rx="16" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="925" y="205" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">MAC 地址表</text>
+<text x="925" y="242" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">A → 端口 1</text>
+<text x="925" y="278" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">B → 端口 3</text>
+<text x="925" y="314" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">C → 端口 2</text>
+<text x="925" y="350" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">D → 端口 4</text>
+<text x="925" y="395" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#64748b">表项有老化时间，默认 5 分钟</text>
+<rect x="900" y="470" width="620" height="300" rx="16" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="925" y="510" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">转发步骤</text>
+<text x="925" y="550" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">1. 收到帧，先看源 MAC：把「源 MAC + 进入端口」写入/更新交换表</text>
+<text x="925" y="592" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">2. 再看目的 MAC：查交换表</text>
+<text x="925" y="634" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">3. 查到，且端口不同：从对应端口转发</text>
+<text x="925" y="676" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">4. 查到，但端口相同：丢弃</text>
+<text x="925" y="718" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">5. 查不到：向除进入端口外的所有端口广播（洪泛）</text>
+<text x="50" y="820" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">每个端口是一个独立的冲突域；默认所有端口在同一个广播域，VLAN 可以再切分广播域。</text>
+<text x="50" y="855" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">注意：交换机只学习源 MAC；未知目的地址是洪泛，不是丢弃。</text>
+</svg>

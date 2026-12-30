@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="950" viewBox="0 0 1600 950">
+<rect width="1600" height="950" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">IPv4 数据报首部：固定 20 字节，最长 60 字节</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">首部长度单位 4 字节；片偏移单位 8 字节；首部检验和只检验首部</text>
+<text x="180" y="140" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">0</text>
+<text x="320" y="140" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">4</text>
+<text x="460" y="140" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">8</text>
+<text x="740" y="140" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">16</text>
+<text x="845" y="140" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">19</text>
+<text x="1020" y="140" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">24</text>
+<text x="1265" y="140" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">31</text>
+<rect x="180" y="150" width="140" height="75" rx="6" fill="#f87171" stroke="#0b1220" stroke-width="2"/>
+<text x="250.0" y="195" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">版本 4</text>
+<rect x="320" y="150" width="140" height="75" rx="6" fill="#fb923c" stroke="#0b1220" stroke-width="2"/>
+<text x="390.0" y="195" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">首部长度 4</text>
+<rect x="460" y="150" width="280" height="75" rx="6" fill="#fbbf24" stroke="#0b1220" stroke-width="2"/>
+<text x="600.0" y="195" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">区分服务 8</text>
+<rect x="740" y="150" width="560" height="75" rx="6" fill="#60a5fa" stroke="#0b1220" stroke-width="2"/>
+<text x="1020.0" y="195" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">总长度 16</text>
+<rect x="180" y="245" width="560" height="75" rx="6" fill="#34d399" stroke="#0b1220" stroke-width="2"/>
+<text x="460.0" y="290" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">标识 16</text>
+<rect x="740" y="245" width="105" height="75" rx="6" fill="#f87171" stroke="#0b1220" stroke-width="2"/>
+<text x="792.5" y="290" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">标志 3</text>
+<rect x="845" y="245" width="455" height="75" rx="6" fill="#60a5fa" stroke="#0b1220" stroke-width="2"/>
+<text x="1072.5" y="290" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">片偏移 13</text>
+<rect x="180" y="340" width="280" height="75" rx="6" fill="#fbbf24" stroke="#0b1220" stroke-width="2"/>
+<text x="320.0" y="385" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">TTL 8</text>
+<rect x="460" y="340" width="280" height="75" rx="6" fill="#34d399" stroke="#0b1220" stroke-width="2"/>
+<text x="600.0" y="385" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">协议 8</text>
+<rect x="740" y="340" width="560" height="75" rx="6" fill="#a78bfa" stroke="#0b1220" stroke-width="2"/>
+<text x="1020.0" y="385" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">首部检验和 16</text>
+<rect x="180" y="435" width="1120" height="75" rx="6" fill="#60a5fa" stroke="#0b1220" stroke-width="2"/>
+<text x="740.0" y="480" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">源 IP 地址 32 位</text>
+<rect x="180" y="530" width="1120" height="75" rx="6" fill="#60a5fa" stroke="#0b1220" stroke-width="2"/>
+<text x="740.0" y="575" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">目的 IP 地址 32 位</text>
+<rect x="180" y="625" width="840" height="75" rx="6" fill="#cbd5e1" stroke="#0b1220" stroke-width="2"/>
+<text x="600.0" y="670" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">可选字段（长度可变）</text>
+<rect x="1020" y="625" width="280" height="75" rx="6" fill="#334155" stroke="#0b1220" stroke-width="2"/>
+<text x="1160.0" y="670" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">填充</text>
+<rect x="180" y="720" width="1120" height="75" rx="6" fill="#1e293b" stroke="#0b1220" stroke-width="2"/>
+<text x="740.0" y="765" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#0b1220">数据部分</text>
+<text x="50" y="870" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">标志位：DF=1 不允许分片；MF=1 后面还有分片，MF=0 最后一片。协议字段：ICMP=1，TCP=6，UDP=17，OSPF=89。</text>
+<text x="50" y="905" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">分片时每个分片都有首部；标识相同；片偏移以 8 字节为单位；重组只在目的主机进行。</text>
+</svg>

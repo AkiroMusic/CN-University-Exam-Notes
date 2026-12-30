@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">VLAN 与 802.1Q：一个 VLAN 一个广播域</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">VLAN 按逻辑分组隔离广播；交换机之间用带 802.1Q 标记的帧传输</text>
+<rect x="300" y="250" width="360" height="400" rx="20" fill="#111827" stroke="#60a5fa" stroke-width="4"/>
+<text x="480" y="470" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="28" font-weight="700" fill="#93c5fd">交换机</text>
+<text x="480" y="505" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">VLAN 10 / VLAN 20</text>
+<rect x="115" y="260" width="110" height="80" rx="12" fill="#111827" stroke="#60a5fa" stroke-width="3"/>
+<text x="170" y="308" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#60a5fa">A1</text>
+<line x1="225" y1="300" x2="300" y2="300" stroke="#475569" stroke-width="4"/>
+<rect x="115" y="410" width="110" height="80" rx="12" fill="#111827" stroke="#60a5fa" stroke-width="3"/>
+<text x="170" y="458" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#60a5fa">A2</text>
+<line x1="225" y1="450" x2="300" y2="450" stroke="#475569" stroke-width="4"/>
+<rect x="115" y="560" width="110" height="80" rx="12" fill="#111827" stroke="#60a5fa" stroke-width="3"/>
+<text x="170" y="608" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#60a5fa">A3</text>
+<line x1="225" y1="600" x2="300" y2="600" stroke="#475569" stroke-width="4"/>
+<rect x="735" y="260" width="110" height="80" rx="12" fill="#111827" stroke="#34d399" stroke-width="3"/>
+<text x="790" y="308" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#34d399">B1</text>
+<line x1="660" y1="300" x2="735" y2="300" stroke="#475569" stroke-width="4"/>
+<rect x="735" y="410" width="110" height="80" rx="12" fill="#111827" stroke="#34d399" stroke-width="3"/>
+<text x="790" y="458" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#34d399">B2</text>
+<line x1="660" y1="450" x2="735" y2="450" stroke="#475569" stroke-width="4"/>
+<rect x="735" y="560" width="110" height="80" rx="12" fill="#111827" stroke="#34d399" stroke-width="3"/>
+<text x="790" y="608" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#34d399">B3</text>
+<line x1="660" y1="600" x2="735" y2="600" stroke="#475569" stroke-width="4"/>
+<rect x="90" y="220" width="220" height="430" rx="18" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="100" y="212" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa">VLAN 10（广播域 1）</text>
+<rect x="650" y="220" width="220" height="430" rx="18" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="660" y="212" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#34d399">VLAN 20（广播域 2）</text>
+<text x="950" y="170" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">802.1Q 帧：在源地址和类型之间插入 4 字节标记</text>
+<rect x="910" y="220" width="80" height="90" rx="8" fill="#60a5fa"/>
+<text x="950.0" y="260" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">目的地址</text>
+<text x="950.0" y="286" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="14" fill="#0b1220">6 B</text>
+<rect x="990" y="220" width="80" height="90" rx="8" fill="#60a5fa"/>
+<text x="1030.0" y="260" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">源地址</text>
+<text x="1030.0" y="286" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="14" fill="#0b1220">6 B</text>
+<rect x="1070" y="220" width="150" height="90" rx="8" fill="#fbbf24"/>
+<text x="1145.0" y="260" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">802.1Q 标记</text>
+<text x="1145.0" y="286" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="14" fill="#0b1220">4 B</text>
+<rect x="1220" y="220" width="80" height="90" rx="8" fill="#34d399"/>
+<text x="1260.0" y="260" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">类型/长度</text>
+<text x="1260.0" y="286" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="14" fill="#0b1220">2 B</text>
+<rect x="1300" y="220" width="170" height="90" rx="8" fill="#a78bfa"/>
+<text x="1385.0" y="260" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">数据</text>
+<text x="1385.0" y="286" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="14" fill="#0b1220">46～1500 B</text>
+<rect x="1470" y="220" width="70" height="90" rx="8" fill="#fb923c"/>
+<text x="1505.0" y="260" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700" fill="#0b1220">FCS</text>
+<text x="1505.0" y="286" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="14" fill="#0b1220">4 B</text>
+<rect x="910" y="360" width="640" height="260" rx="16" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="935" y="400" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">802.1Q 标记（4 字节）</text>
+<text x="935" y="440" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">TPID（2 B）= 0x8100，表示这是一个带 VLAN 标记的帧</text>
+<text x="935" y="480" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">TCI（2 B）：PRI 3 位优先级 + CFI 1 位 + VID 12 位</text>
+<text x="935" y="520" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">VID 12 位，最多 4096 个 VLAN</text>
+<text x="935" y="560" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">带标记的最大帧长：1518 B + 4 B = 1522 B</text>
+<text x="935" y="600" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">交换机之间的链路叫汇聚链路（trunk link）</text>
+<text x="50" y="760" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">VLAN 不是新型局域网，只是局域网提供的一种服务；VLAN 间通信要通过路由器或三层交换机。</text>
+<text x="50" y="800" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">划分方法：基于端口（最常用）、MAC 地址、协议类型、IP 子网、应用或服务。</text>
+<text x="50" y="840" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">VLAN 的作用：隔离广播域、增强安全性、灵活管理。</text>
+</svg>

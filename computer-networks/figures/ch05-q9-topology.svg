@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="35" font-weight="700" fill="#f8fafc">图 5-36：RIP 看跳数，OSPF 看链路代价</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">TR=16 Mb/s，Eth=10 Mb/s，FE=100 Mb/s，T1=1.544 Mb/s；OSPF 默认代价 = 100 Mb/s ÷ 带宽</text>
+<line x1="130" y1="400" x2="520" y2="220" stroke="#60a5fa" stroke-width="5" opacity="0.8"/>
+<rect x="283" y="294" width="84" height="30" rx="8" fill="#0b1220" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="325" y="316" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#60a5fa">TR</text>
+<line x1="520" y1="220" x2="1050" y2="300" stroke="#60a5fa" stroke-width="5" opacity="0.8"/>
+<rect x="743" y="244" width="84" height="30" rx="8" fill="#0b1220" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="785" y="266" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#60a5fa">TR</text>
+<line x1="1050" y1="300" x2="760" y2="490" stroke="#c084fc" stroke-width="5" opacity="0.8"/>
+<rect x="863" y="379" width="84" height="30" rx="8" fill="#0b1220" stroke="#c084fc" stroke-width="1.5"/>
+<text x="905" y="401" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#c084fc">Eth</text>
+<line x1="760" y1="490" x2="350" y2="600" stroke="#f472b6" stroke-width="5" opacity="0.8"/>
+<rect x="513" y="529" width="84" height="30" rx="8" fill="#0b1220" stroke="#f472b6" stroke-width="1.5"/>
+<text x="555" y="551" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#f472b6">T1</text>
+<line x1="350" y1="600" x2="130" y2="400" stroke="#34d399" stroke-width="5" opacity="0.8"/>
+<rect x="198" y="484" width="84" height="30" rx="8" fill="#0b1220" stroke="#34d399" stroke-width="1.5"/>
+<text x="240" y="506" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#34d399">Eth</text>
+<line x1="350" y1="600" x2="320" y2="800" stroke="#34d399" stroke-width="5" opacity="0.8"/>
+<rect x="293" y="684" width="84" height="30" rx="8" fill="#0b1220" stroke="#34d399" stroke-width="1.5"/>
+<text x="335" y="706" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#34d399">FE</text>
+<line x1="320" y1="800" x2="720" y2="790" stroke="#fbbf24" stroke-width="5" opacity="0.8"/>
+<rect x="478" y="779" width="84" height="30" rx="8" fill="#0b1220" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="520" y="801" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#fbbf24">FE</text>
+<line x1="720" y1="790" x2="760" y2="490" stroke="#34d399" stroke-width="5" opacity="0.8"/>
+<rect x="698" y="624" width="84" height="30" rx="8" fill="#0b1220" stroke="#34d399" stroke-width="1.5"/>
+<text x="740" y="646" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#34d399">FE</text>
+<line x1="720" y1="790" x2="1160" y2="620" stroke="#fbbf24" stroke-width="5" opacity="0.8"/>
+<rect x="898" y="689" width="84" height="30" rx="8" fill="#0b1220" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="940" y="711" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#fbbf24">Eth</text>
+<line x1="1160" y1="620" x2="1050" y2="300" stroke="#c084fc" stroke-width="5" opacity="0.8"/>
+<rect x="1063" y="444" width="84" height="30" rx="8" fill="#0b1220" stroke="#c084fc" stroke-width="1.5"/>
+<text x="1105" y="466" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" font-weight="700" fill="#c084fc">Eth</text>
+<circle cx="520" cy="220" r="42" fill="#1e293b" stroke="#60a5fa" stroke-width="4"/>
+<text x="520" y="229" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">R1</text>
+<circle cx="130" cy="400" r="42" fill="#1e293b" stroke="#60a5fa" stroke-width="4"/>
+<text x="130" y="409" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">R2</text>
+<circle cx="350" cy="600" r="42" fill="#1e293b" stroke="#34d399" stroke-width="4"/>
+<text x="350" y="609" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">R5</text>
+<circle cx="320" cy="800" r="42" fill="#1e293b" stroke="#fbbf24" stroke-width="4"/>
+<text x="320" y="809" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">R3</text>
+<circle cx="760" cy="490" r="42" fill="#1e293b" stroke="#f472b6" stroke-width="4"/>
+<text x="760" y="499" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">R6</text>
+<circle cx="1050" cy="300" r="42" fill="#1e293b" stroke="#c084fc" stroke-width="4"/>
+<text x="1050" y="309" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">R4</text>
+<circle cx="1160" cy="620" r="42" fill="#1e293b" stroke="#fbbf24" stroke-width="4"/>
+<text x="1160" y="629" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">R7</text>
+<circle cx="720" cy="790" r="42" fill="#1e293b" stroke="#34d399" stroke-width="4"/>
+<text x="720" y="799" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">R8</text>
+<text x="50" y="930" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">边标签是链路类型；OSPF 中 FE 代价 1，Eth 代价 10，TR 约 6.25，T1 约 64.77。</text>
+</svg>

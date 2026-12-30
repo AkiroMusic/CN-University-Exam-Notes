@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">OSPF：区域划分与路由器角色</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">区域 0 是主干；非主干区域之间必须经过主干区域交换路由信息</text>
+<rect x="470" y="220" width="660" height="440" rx="120" fill="#111827" stroke="#60a5fa" stroke-width="4"/>
+<text x="800" y="280" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#93c5fd">主干区域 0.0.0.0</text>
+<rect x="60" y="250" width="330" height="380" rx="80" fill="#111827" stroke="#34d399" stroke-width="3"/>
+<text x="225" y="300" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#6ee7b7">区域 1</text>
+<rect x="1210" y="250" width="330" height="380" rx="80" fill="#111827" stroke="#fbbf24" stroke-width="3"/>
+<text x="1375" y="300" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#fde68a">区域 2</text>
+<rect x="680" y="380" width="240" height="100" rx="14" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+<text x="800.0" y="426.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#93c5fd">R1 主干路由器</text>
+<text x="800.0" y="454.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#cbd5e1">BR</text>
+<rect x="470" y="440" width="160" height="90" rx="14" fill="#1e293b" stroke="#c084fc" stroke-width="2"/>
+<text x="550.0" y="481.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#e9d5ff">ABR R2</text>
+<rect x="970" y="440" width="160" height="90" rx="14" fill="#1e293b" stroke="#c084fc" stroke-width="2"/>
+<text x="1050.0" y="481.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#e9d5ff">ABR R3</text>
+<rect x="680" y="540" width="240" height="90" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+<text x="800.0" y="581.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fde68a">ASBR R4</text>
+<line x1="400" y1="440" x2="470" y2="480" stroke="#94a3b8" stroke-width="3"/>
+<line x1="1130" y1="480" x2="1210" y2="440" stroke="#94a3b8" stroke-width="3"/>
+<line x1="800" y1="480" x2="800" y2="540" stroke="#94a3b8" stroke-width="3"/>
+<text x="50" y="730" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">IR：区域内部路由器；ABR：区域边界路由器；BR：主干路由器；ASBR：自治系统边界路由器。</text>
+<text x="50" y="770" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">每个区域内部洪泛链路状态；区域边界只向主干汇总路由，减少全 AS 的洪泛量。</text>
+<text x="50" y="810" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">Hello 默认 10 秒一次；连续 4 个周期收不到 Hello 认为邻居不可达。</text>
+<text x="50" y="850" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">五类报文：Hello、DDP、LSR、LSU、LSAck；LSU 用可靠洪泛；每 30 分钟刷新链路状态。</text>
+<text x="50" y="890" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">DR/BDR：广播型局域网里由指定路由器代表网段发送链路状态，减少广播量。</text>
+</svg>

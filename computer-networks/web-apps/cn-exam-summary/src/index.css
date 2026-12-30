@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+/* 配色取自 T568B 网线：橙、绿、蓝、棕四对线分别对应链路、网络、运输、物理层 */
+:root {
+  --bg: #17191b;
+  --panel: #1d2022;
+  --raise: #262a2d;
+  --line: #34393d;
+  --tx: #d3d7d9;
+  --hi: #f3f4f4;
+  --mut: #9ca4a9;
+  --ok: #74bd8c;
+  --no: #e5857a;
+  --w1: #b8c0c5;
+  --w2: #c99b70;
+  --w3: #eb9347;
+  --w4: #74bd8c;
+  --w5: #6fa8dc;
+  --w6: #e2d2a0;
+  --w7: #e0796d;
+  --w8: #c99db4;
+  --w9: #7cc0bd;
+  --c: var(--w1);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-raise: var(--raise);
+  --color-line: var(--line);
+  --color-tx: var(--tx);
+  --color-hi: var(--hi);
+  --color-mut: var(--mut);
+  --color-ok: var(--ok);
+  --color-no: var(--no);
+  --color-c: var(--c);
+  --font-sans: "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", monospace;
+  --font-math: "STIX Two Math", "Cambria Math", "Latin Modern Math", Georgia, "Songti SC", "Noto Sans SC", serif;
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--tx);
+    -webkit-text-size-adjust: 100%;
+    scrollbar-color: var(--line) var(--bg);
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.8;
+    text-rendering: optimizeSpeed;
+  }
+  h1, h2, h3 { color: var(--hi); font-weight: 600; line-height: 1.35; text-wrap: balance; }
+  strong { color: var(--hi); font-weight: 600; }
+  a { color: inherit; }
+  button, summary, select, [role="button"] { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 2px solid var(--c); outline-offset: 2px; border-radius: 3px; }
+  dialog { margin: 0; max-width: none; max-height: none; border: 0; color: inherit; }
+  ::selection { background: color-mix(in srgb, var(--c) 35%, transparent); color: var(--hi); }
+  sub, sup { font-size: 0.72em; line-height: 0; }
+}
+
+@layer components {
+  .code {
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+    background: var(--raise);
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    color: var(--hi);
+    overflow-wrap: anywhere;
+  }
+  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.35; font-size: 0.9em; margin: 0 0.2em; }
+  .frac > :first-child { border-bottom: 1px solid currentColor; padding: 0 0.35em 0.1em; }
+  .frac > :last-child { padding: 0.1em 0.35em 0; }
+
+  .tbl { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.65; }
+  .tbl th { text-align: left; font-weight: 600; color: var(--hi); padding: 8px 14px 8px 0; border-bottom: 1px solid var(--mut); vertical-align: bottom; white-space: nowrap; }
+  .tbl td { padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; min-width: 5.5em; }
+  .tbl td:first-child { color: var(--hi); }
+  .tbl th:last-child, .tbl td:last-child { padding-right: 0; }
+  .scroll-x { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
+
+  .list > li { position: relative; padding-left: 1.15em; }
+  .list > li + li { margin-top: 0.35em; }
+  .list > li::before { content: ""; position: absolute; left: 0.1em; top: 0.8em; width: 5px; height: 5px; background: var(--c); opacity: 0.8; }
+  .olist { counter-reset: n; }
+  .olist > li { counter-increment: n; position: relative; padding-left: 1.8em; }
+  .olist > li + li { margin-top: 0.35em; }
+  .olist > li::before { content: counter(n) "."; position: absolute; left: 0; color: var(--c); font-variant-numeric: tabular-nums; }
+
+  .btn { display: inline-flex; align-items: center; gap: 0.4em; min-height: 36px; padding: 0 14px; border: 1px solid var(--line); border-radius: 5px; font-size: 14px; line-height: 1.2; color: var(--tx); background: transparent; transition: background-color 0.12s, border-color 0.12s, color 0.12s; white-space: nowrap; }
+  .btn:hover { background: var(--raise); color: var(--hi); }
+  .btn[aria-pressed="true"], .btn-on { background: var(--c); border-color: var(--c); color: var(--bg); font-weight: 600; }
+  .btn[aria-pressed="true"]:hover, .btn-on:hover { background: var(--c); color: var(--bg); }
+
+  .field { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; color: var(--mut); min-width: 0; }
+  .field input, .field select, .input { height: 38px; width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: var(--hi); padding: 0 10px; font-size: 15px; font-family: var(--font-mono); }
+  .field select { font-family: var(--font-sans); }
+  .field input:focus-visible, .field select:focus-visible, .input:focus-visible { outline-offset: 0; }
+  input[type="range"] { accent-color: var(--c); }
+  input[type="checkbox"] { accent-color: var(--c); width: 17px; height: 17px; }
+
+  .lab { background: var(--panel); border-radius: 8px; padding: 18px 20px 20px; }
+  .out { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px 24px; }
+  .out dt { font-size: 13.5px; color: var(--mut); line-height: 1.5; }
+  .out dd { font-family: var(--font-mono); font-size: 17px; color: var(--hi); line-height: 1.5; overflow-wrap: anywhere; }
+
+  .link { color: var(--c); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--c) 45%, transparent); text-underline-offset: 3px; }
+  .link:hover { text-decoration-color: var(--c); }
+}
+
+.sec { scroll-margin-top: 76px; }
+@media (min-width: 1024px) { .sec { scroll-margin-top: 32px; } }
+
+dialog::backdrop { background: rgb(8 9 10 / 0.7); }
+mark { background: transparent; color: var(--c); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* 打印：切换成白底黑字，隐藏导航与控件 */
+@media print {
+  :root {
+    --bg: #fff; --panel: #fff; --raise: #eee; --line: #bbb; --tx: #222; --hi: #000; --mut: #555; --ok: #24683d; --no: #b03a2e;
+    --w1: #444; --w2: #7a4f26; --w3: #a8540b; --w4: #24683d; --w5: #1f5c94; --w6: #6d5a15; --w7: #a5352a; --w8: #7d4564; --w9: #1d6a67;
+    color-scheme: light;
+  }
+  html { background: #fff !important; }
+  body { font-size: 11.5pt; line-height: 1.6; }
+  .no-print { display: none !important; }
+  figure, table, .lab { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+}

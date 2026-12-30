@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#0b1220"/>
+<text x="50" y="62" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">端口：16 位，只在本机有意义</text>
+<text x="50" y="102" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#cbd5e1">范围 0～65535（课件口径 65,535 个端口号）；TCP 连接由两个套接字唯一确定</text>
+<rect x="80.0" y="230" width="468.0" height="130" rx="14" fill="#111c2e" stroke="#60a5fa" stroke-width="4"/>
+<text x="314.0" y="270" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#60a5fa">熟知端口</text>
+<text x="314.0" y="308" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" fill="#f8fafc">0 ～ 1023</text>
+<text x="314.0" y="338" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">IANA 分配，服务器常用</text>
+<rect x="560.0" y="230" width="468.0" height="130" rx="14" fill="#111c2e" stroke="#fbbf24" stroke-width="4"/>
+<text x="794.0" y="270" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#fbbf24">登记端口</text>
+<text x="794.0" y="308" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" fill="#f8fafc">1024 ～ 49151</text>
+<text x="794.0" y="338" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">在 IANA 登记</text>
+<rect x="1040.0" y="230" width="468.0" height="130" rx="14" fill="#111c2e" stroke="#34d399" stroke-width="4"/>
+<text x="1274.0" y="270" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#34d399">短暂端口</text>
+<text x="1274.0" y="308" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" fill="#f8fafc">49152 ～ 65535</text>
+<text x="1274.0" y="338" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">客户端临时使用</text>
+<text x="80" y="390" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#64748b">示意图，三段宽度不按真实比例</text>
+<rect x="180" y="470" width="1240" height="170" rx="22" fill="#0f172a" stroke="#a78bfa" stroke-width="3"/>
+<text x="800" y="525" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="26" font-weight="700" fill="#c4b5fd">套接字 socket = (IP 地址 : 端口号)</text>
+<text x="800" y="575" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" fill="#f8fafc">TCP 连接 = { (IP₁ : port₁) , (IP₂ : port₂) }</text>
+<text x="800" y="615" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#94a3b8">同一个 IP 可以有多个连接；同一个端口号也可以出现在多个连接中（只要四元组不同）</text>
+<text x="80" y="720" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">常考熟知端口</text>
+<rect x="80" y="750" width="165" height="90" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="162" y="788" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">FTP</text>
+<text x="162" y="818" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#93c5fd">21 / 20</text>
+<rect x="265" y="750" width="165" height="90" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="347" y="788" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">Telnet</text>
+<text x="347" y="818" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#93c5fd">23</text>
+<rect x="450" y="750" width="165" height="90" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="532" y="788" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">SMTP</text>
+<text x="532" y="818" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#93c5fd">25</text>
+<rect x="635" y="750" width="165" height="90" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="717" y="788" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">DNS</text>
+<text x="717" y="818" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#93c5fd">53</text>
+<rect x="820" y="750" width="165" height="90" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="902" y="788" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">TFTP</text>
+<text x="902" y="818" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#93c5fd">69</text>
+<rect x="1005" y="750" width="165" height="90" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="1087" y="788" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">HTTP</text>
+<text x="1087" y="818" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#93c5fd">80</text>
+<rect x="1190" y="750" width="165" height="90" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="1272" y="788" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">HTTPS</text>
+<text x="1272" y="818" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#93c5fd">443</text>
+<rect x="1375" y="750" width="165" height="90" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="1457" y="788" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">SNMP</text>
+<text x="1457" y="818" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#93c5fd">161 / 162</text>
+<text x="80" y="900" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#94a3b8">端口号只具有本地意义：不同主机上的同一个端口号没有联系。</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="950" viewBox="0 0 1600 950">
+<rect width="1600" height="950" fill="#0b1220"/>
+<text x="50" y="60" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">零窗口与持续计时器：防止死锁</text>
+<text x="50" y="100" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#cbd5e1">B 通知 rwnd=0 后，A 停止发送；A 启动持续计时器，超时发零窗口探测报文</text>
+<text x="350" y="175" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="26" font-weight="700" fill="#60a5fa">发送方 A</text>
+<line x1="350" y1="200" x2="350" y2="800" stroke="#475569" stroke-width="3"/>
+<text x="1250" y="175" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="26" font-weight="700" fill="#34d399">接收方 B</text>
+<line x1="1250" y1="200" x2="1250" y2="800" stroke="#475569" stroke-width="3"/>
+<line x1="350" y1="260" x2="1250" y2="300" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1250" y1="300" x2="1234.179219095857" y2="308.5850388224575" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1250" y1="300" x2="1235.0032078761799" y2="290.0452912651886" stroke="#60a5fa" stroke-width="4"/>
+<text x="800" y="245" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#60a5fa">B 的窗口通知：rwnd = 200 → 100 → 0</text>
+<text x="800" y="273" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">A 逐渐停发</text>
+<line x1="1250" y1="430" x2="350" y2="470" stroke="#34d399" stroke-width="4"/>
+<line x1="350" y1="470" x2="364.99679212382" y2="460.0452912651886" stroke="#34d399" stroke-width="4"/>
+<line x1="350" y1="470" x2="365.8207809041431" y2="478.5850388224575" stroke="#34d399" stroke-width="4"/>
+<text x="800" y="410" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#34d399">ACK 中窗口字段 = 0</text>
+<text x="800" y="438" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">A 停止发送，启动持续计时器</text>
+<rect x="430" y="520" width="720" height="70" rx="14" fill="#2a1f0b" stroke="#fbbf24" stroke-width="3"/>
+<text x="790" y="562" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" fill="#fbbf24">持续计时器到期 → A 发送零窗口探测报文（1 字节）</text>
+<line x1="350" y1="680" x2="1250" y2="720" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1250" y1="720" x2="1234.179219095857" y2="728.5850388224575" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1250" y1="720" x2="1235.0032078761799" y2="710.0452912651886" stroke="#60a5fa" stroke-width="4"/>
+<text x="800" y="655" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#60a5fa">零窗口探测：seq = x，携带 1 字节</text>
+<text x="800" y="683" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">即使窗口为 0，B 也必须接收探测、ACK、紧急数据</text>
+<line x1="1250" y1="800" x2="350" y2="840" stroke="#34d399" stroke-width="4"/>
+<line x1="350" y1="840" x2="364.99679212382" y2="830.0452912651886" stroke="#34d399" stroke-width="4"/>
+<line x1="350" y1="840" x2="365.8207809041431" y2="848.5850388224575" stroke="#34d399" stroke-width="4"/>
+<text x="800" y="775" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700" fill="#34d399">B 确认探测，并给出当前窗口</text>
+<text x="800" y="803" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">若 rwnd > 0，A 恢复发送；若仍为 0，重置计时器</text>
+<text x="50" y="905" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#94a3b8">零窗口不是永久关闭：A 不能一直等，否则 B 的非零窗口通知丢失时会死锁。</text>
+</svg>

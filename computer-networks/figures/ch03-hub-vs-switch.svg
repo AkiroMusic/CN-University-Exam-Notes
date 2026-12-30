@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">集线器 vs 交换机：冲突域与广播域</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">集线器：所有端口一个冲突域；交换机：每个端口一个冲突域，默认仍是一个广播域</text>
+<rect x="40" y="130" width="740" height="620" rx="20" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="70" y="178" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">集线器 Hub</text>
+<text x="70" y="210" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">工作在物理层；向除输入端口外的所有端口广播</text>
+<rect x="320" y="380" width="180" height="100" rx="16" fill="#1e293b" stroke="#60a5fa" stroke-width="3"/>
+<text x="410" y="440" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#93c5fd">Hub</text>
+<rect x="85" y="295" width="90" height="70" rx="12" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+<text x="130" y="337" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa">A</text>
+<line x1="175" y1="330" x2="320" y2="330" stroke="#475569" stroke-width="4"/>
+<rect x="85" y="515" width="90" height="70" rx="12" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+<text x="130" y="557" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa">B</text>
+<line x1="175" y1="550" x2="320" y2="550" stroke="#475569" stroke-width="4"/>
+<rect x="645" y="295" width="90" height="70" rx="12" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+<text x="690" y="337" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa">C</text>
+<line x1="645" y1="330" x2="500" y2="330" stroke="#475569" stroke-width="4"/>
+<rect x="645" y="515" width="90" height="70" rx="12" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+<text x="690" y="557" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa">D</text>
+<line x1="645" y1="550" x2="500" y2="550" stroke="#475569" stroke-width="4"/>
+<rect x="70" y="250" width="680" height="390" rx="24" fill="none" stroke="#fb923c" stroke-width="3" stroke-dasharray="12 10"/>
+<text x="90" y="285" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fdba74">1 个冲突域，1 个广播域</text>
+<rect x="820" y="130" width="740" height="620" rx="20" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="850" y="178" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">交换机 Switch</text>
+<text x="850" y="210" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">工作在数据链路层；按 MAC 地址转发</text>
+<rect x="1100" y="380" width="180" height="100" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+<text x="1190" y="440" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#6ee7b7">Switch</text>
+<rect x="865" y="295" width="90" height="70" rx="12" fill="#0b1220" stroke="#34d399" stroke-width="3"/>
+<text x="910" y="337" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#34d399">A</text>
+<line x1="955" y1="330" x2="1100" y2="330" stroke="#475569" stroke-width="4"/>
+<ellipse cx="1005" cy="330" rx="85" ry="35" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="865" y="515" width="90" height="70" rx="12" fill="#0b1220" stroke="#34d399" stroke-width="3"/>
+<text x="910" y="557" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#34d399">B</text>
+<line x1="955" y1="550" x2="1100" y2="550" stroke="#475569" stroke-width="4"/>
+<ellipse cx="1005" cy="550" rx="85" ry="35" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="1425" y="295" width="90" height="70" rx="12" fill="#0b1220" stroke="#34d399" stroke-width="3"/>
+<text x="1470" y="337" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#34d399">C</text>
+<line x1="1425" y1="330" x2="1280" y2="330" stroke="#475569" stroke-width="4"/>
+<ellipse cx="1375" cy="330" rx="85" ry="35" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="1425" y="515" width="90" height="70" rx="12" fill="#0b1220" stroke="#34d399" stroke-width="3"/>
+<text x="1470" y="557" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#34d399">D</text>
+<line x1="1425" y1="550" x2="1280" y2="550" stroke="#475569" stroke-width="4"/>
+<ellipse cx="1375" cy="550" rx="85" ry="35" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="850" y="250" width="680" height="390" rx="24" fill="none" stroke="#34d399" stroke-width="3" stroke-dasharray="12 10"/>
+<text x="870" y="285" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#6ee7b7">默认 1 个广播域；4 个冲突域</text>
+<text x="50" y="800" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">集线器：所有端口共享带宽，同一时刻只能一个端口发送；N 个用户共享 B，平均每人 B/N。</text>
+<text x="50" y="835" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">交换机：每端口独享带宽 B，N 个用户总容量 B×N；全双工时双向算，16 口 100 Mb/s 全双工总带宽 3.2 Gb/s。</text>
+<text x="50" y="870" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">VLAN 可以把交换机的默认广播域再切成多个广播域。</text>
+</svg>

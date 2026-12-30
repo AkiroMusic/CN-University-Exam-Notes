@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">NAT：私有地址与全球地址的转换</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">出方向换源 IP，入方向换目的 IP；通过 NAT 的通信必须由内部主机发起</text>
+<rect x="40" y="160" width="360" height="360" rx="20" fill="#111827" stroke="#60a5fa" stroke-width="3"/>
+<text x="70" y="205" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#93c5fd">专用网 192.168.0.0/24</text>
+<rect x="110" y="300" width="220" height="110" rx="14" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+<text x="220" y="345" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">主机 A</text>
+<text x="220" y="378" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">192.168.0.3</text>
+<rect x="580" y="230" width="400" height="260" rx="22" fill="#1e293b" stroke="#fbbf24" stroke-width="4"/>
+<text x="780" y="285" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="28" font-weight="700" fill="#fde68a">NAT 路由器</text>
+<text x="780" y="325" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">全球 IP：172.38.1.5</text>
+<text x="780" y="370" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">NAT 转换表</text>
+<text x="780" y="405" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#e5e7eb">192.168.0.3 ↔ 172.38.1.5</text>
+<text x="780" y="440" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">NAPT 还可加端口号，多台主机共用一个全球 IP</text>
+<rect x="1160" y="260" width="360" height="200" rx="20" fill="#111827" stroke="#34d399" stroke-width="3"/>
+<text x="1340" y="320" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="24" font-weight="700" fill="#6ee7b7">互联网主机 B</text>
+<text x="1340" y="360" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">213.18.2.4</text>
+<line x1="400" y1="330" x2="580" y2="330" stroke="#60a5fa" stroke-width="4" marker-end="url(#arr)"/>
+<line x1="980" y1="330" x2="1160" y2="330" stroke="#60a5fa" stroke-width="4" marker-end="url(#arr)"/>
+<defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#60a5fa"/></marker></defs>
+<text x="420" y="300" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#cbd5e1">源 192.168.0.3 → 目的 213.18.2.4</text>
+<text x="990" y="300" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#cbd5e1">源 172.38.1.5 → 目的 213.18.2.4</text>
+<line x1="1160" y1="430" x2="980" y2="430" stroke="#34d399" stroke-width="4" marker-end="url(#arrg)"/>
+<line x1="580" y1="430" x2="400" y2="430" stroke="#34d399" stroke-width="4" marker-end="url(#arrg)"/>
+<defs><marker id="arrg" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#34d399"/></marker></defs>
+<text x="990" y="470" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#cbd5e1">目的 172.38.1.5 → 换回 192.168.0.3</text>
+<rect x="40" y="560" width="1480" height="250" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="70" y="605" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#f8fafc">私有地址（可重用地址）</text>
+<text x="70" y="650" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">10.0.0.0/8（10/8）　　172.16.0.0/12（172.16/12）　　192.168.0.0/16（192.168/16）</text>
+<text x="70" y="695" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">互联网路由器不转发目的地址是私有地址的数据报；私有地址只能内部使用。</text>
+<text x="70" y="735" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">NAT 破坏端到端完整性；内部主机不能直接充当互联网服务器。</text>
+<text x="70" y="775" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">VPN 用隧道技术 + 加密技术，在公共互联网上构建虚拟专用网。</text>
+</svg>

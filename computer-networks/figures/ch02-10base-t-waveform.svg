@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
+<rect width="1600" height="560" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="34" font-weight="700" fill="#f8fafc">10Base-T 波形（曼彻斯特编码）：0011 0110</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">每个位周期中心：低→高 = 0，高→低 = 1；橙色圆点标出中心跳变</text>
+<line x1="160" y1="130" x2="160" y2="470" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="320" y1="130" x2="320" y2="470" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="480" y1="130" x2="480" y2="470" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="640" y1="130" x2="640" y2="470" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="800" y1="130" x2="800" y2="470" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="960" y1="130" x2="960" y2="470" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="1120" y1="130" x2="1120" y2="470" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="1280" y1="130" x2="1280" y2="470" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="1440" y1="130" x2="1440" y2="470" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="240.0" y="190" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">0</text>
+<text x="400.0" y="190" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">0</text>
+<text x="560.0" y="190" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">1</text>
+<text x="720.0" y="190" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">1</text>
+<text x="880.0" y="190" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">0</text>
+<text x="1040.0" y="190" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">1</text>
+<text x="1200.0" y="190" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">1</text>
+<text x="1360.0" y="190" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">0</text>
+<line x1="160" y1="270" x2="1440" y2="270" stroke="#334155" stroke-width="1"/>
+<line x1="160" y1="390" x2="1440" y2="390" stroke="#334155" stroke-width="1"/>
+<path d="M 160.0 390.0 L 240.0 390.0 L 240.0 270.0 L 320.0 270.0 L 320.0 390.0 L 400.0 390.0 L 400.0 270.0 L 480.0 270.0 L 560.0 270.0 L 560.0 390.0 L 640.0 390.0 L 640.0 270.0 L 720.0 270.0 L 720.0 390.0 L 800.0 390.0 L 880.0 390.0 L 880.0 270.0 L 960.0 270.0 L 1040.0 270.0 L 1040.0 390.0 L 1120.0 390.0 L 1120.0 270.0 L 1200.0 270.0 L 1200.0 390.0 L 1280.0 390.0 L 1360.0 390.0 L 1360.0 270.0 L 1440.0 270.0" fill="none" stroke="#60a5fa" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="240.0" cy="330" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="400.0" cy="330" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="560.0" cy="330" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="720.0" cy="330" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="880.0" cy="330" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="1040.0" cy="330" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="1200.0" cy="330" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<circle cx="1360.0" cy="330" r="6" fill="#fb923c" stroke="#0b1220" stroke-width="1.5"/>
+<text x="50" y="515" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">按位周期读出：0 0 1 1 0 1 1 0，选项 A。</text>
+</svg>

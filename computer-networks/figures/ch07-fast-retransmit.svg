@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<rect width="1600" height="1100" fill="#0b1220"/>
+<text x="50" y="60" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">快重传：连续 3 个重复 ACK 就立即重传</text>
+<text x="50" y="100" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#cbd5e1">M3 丢失；M4、M5、M6 到达后都重复确认 M2；收到 3 个重复 ACK 后立即重传 M3</text>
+<text x="280" y="175" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="26" font-weight="700" fill="#60a5fa">发送方 A</text>
+<line x1="280" y1="200" x2="280" y2="990" stroke="#475569" stroke-width="3"/>
+<text x="1320" y="175" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="26" font-weight="700" fill="#34d399">接收方 B</text>
+<line x1="1320" y1="200" x2="1320" y2="990" stroke="#475569" stroke-width="3"/>
+<line x1="280" y1="245" x2="1320" y2="275" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="275" x2="1304.3148627145695" y2="283.83042854776585" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="275" x2="1304.8499684776127" y2="265.28009542893176" stroke="#60a5fa" stroke-width="4"/>
+<text x="800" y="245" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa" stroke="#0b1220" stroke-width="6" paint-order="stroke">M1</text>
+<line x1="1320" y1="300" x2="280" y2="330" stroke="#34d399" stroke-width="4"/>
+<line x1="280" y1="330" x2="295.1500315223872" y2="320.28009542893176" stroke="#34d399" stroke-width="4"/>
+<line x1="280" y1="330" x2="295.6851372854305" y2="338.83042854776585" stroke="#34d399" stroke-width="4"/>
+<text x="800" y="300" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#34d399" stroke="#0b1220" stroke-width="6" paint-order="stroke">ACK M1</text>
+<line x1="280" y1="365" x2="1320" y2="395" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="395" x2="1304.3148627145695" y2="403.83042854776585" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="395" x2="1304.8499684776127" y2="385.28009542893176" stroke="#60a5fa" stroke-width="4"/>
+<text x="800" y="365" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa" stroke="#0b1220" stroke-width="6" paint-order="stroke">M2</text>
+<line x1="1320" y1="420" x2="280" y2="450" stroke="#34d399" stroke-width="4"/>
+<line x1="280" y1="450" x2="295.1500315223872" y2="440.28009542893176" stroke="#34d399" stroke-width="4"/>
+<line x1="280" y1="450" x2="295.6851372854305" y2="458.83042854776585" stroke="#34d399" stroke-width="4"/>
+<text x="800" y="420" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#34d399" stroke="#0b1220" stroke-width="6" paint-order="stroke">ACK M2</text>
+<line x1="280" y1="500" x2="620" y2="530" stroke="#fb923c" stroke-width="4"/>
+<line x1="620" y1="530" x2="603.8201267870438" y2="537.8874395600006" stroke="#fb923c" stroke-width="4"/>
+<line x1="620" y1="530" x2="605.4512644592098" y2="519.4012126087864" stroke="#fb923c" stroke-width="4"/>
+<text x="440" y="490" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#fb923c" stroke="#0b1220" stroke-width="6" paint-order="stroke">M3 丢失</text>
+<line x1="280" y1="565" x2="1320" y2="590" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="590" x2="1304.3574678085615" y2="598.905682828386" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="590" x2="1304.8034459298535" y2="580.3529929826336" stroke="#60a5fa" stroke-width="4"/>
+<text x="800" y="565" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa" stroke="#0b1220" stroke-width="6" paint-order="stroke">M4</text>
+<line x1="1320" y1="610" x2="280" y2="635" stroke="#f472b6" stroke-width="4"/>
+<line x1="280" y1="635" x2="295.1965540701464" y2="625.3529929826336" stroke="#f472b6" stroke-width="4"/>
+<line x1="280" y1="635" x2="295.64253219143853" y2="643.905682828386" stroke="#f472b6" stroke-width="4"/>
+<text x="800" y="610" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#f472b6" stroke="#0b1220" stroke-width="6" paint-order="stroke">重复 ACK M2（第 1 个）</text>
+<line x1="280" y1="650" x2="1320" y2="675" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="675" x2="1304.3574678085615" y2="683.905682828386" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="675" x2="1304.8034459298535" y2="665.3529929826336" stroke="#60a5fa" stroke-width="4"/>
+<text x="800" y="650" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa" stroke="#0b1220" stroke-width="6" paint-order="stroke">M5</text>
+<line x1="1320" y1="695" x2="280" y2="720" stroke="#f472b6" stroke-width="4"/>
+<line x1="280" y1="720" x2="295.1965540701464" y2="710.3529929826336" stroke="#f472b6" stroke-width="4"/>
+<line x1="280" y1="720" x2="295.64253219143853" y2="728.905682828386" stroke="#f472b6" stroke-width="4"/>
+<text x="800" y="695" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#f472b6" stroke="#0b1220" stroke-width="6" paint-order="stroke">重复 ACK M2（第 2 个）</text>
+<line x1="280" y1="735" x2="1320" y2="760" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="760" x2="1304.3574678085615" y2="768.905682828386" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1320" y1="760" x2="1304.8034459298535" y2="750.3529929826336" stroke="#60a5fa" stroke-width="4"/>
+<text x="800" y="735" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#60a5fa" stroke="#0b1220" stroke-width="6" paint-order="stroke">M6</text>
+<line x1="1320" y1="780" x2="280" y2="805" stroke="#f472b6" stroke-width="4"/>
+<line x1="280" y1="805" x2="295.1965540701464" y2="795.3529929826336" stroke="#f472b6" stroke-width="4"/>
+<line x1="280" y1="805" x2="295.64253219143853" y2="813.905682828386" stroke="#f472b6" stroke-width="4"/>
+<text x="800" y="780" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#f472b6" stroke="#0b1220" stroke-width="6" paint-order="stroke">重复 ACK M2（第 3 个）</text>
+<line x1="280" y1="850" x2="1320" y2="880" stroke="#fbbf24" stroke-width="4"/>
+<line x1="1320" y1="880" x2="1304.3148627145695" y2="888.8304285477658" stroke="#fbbf24" stroke-width="4"/>
+<line x1="1320" y1="880" x2="1304.8499684776127" y2="870.2800954289318" stroke="#fbbf24" stroke-width="4"/>
+<text x="800" y="845" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#fbbf24" stroke="#0b1220" stroke-width="6" paint-order="stroke">立即重传 M3</text>
+<line x1="1320" y1="900" x2="280" y2="925" stroke="#34d399" stroke-width="4"/>
+<line x1="280" y1="925" x2="295.1965540701464" y2="915.3529929826336" stroke="#34d399" stroke-width="4"/>
+<line x1="280" y1="925" x2="295.64253219143853" y2="933.905682828386" stroke="#34d399" stroke-width="4"/>
+<text x="800" y="900" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" font-weight="700" fill="#34d399" stroke="#0b1220" stroke-width="6" paint-order="stroke">ACK M3</text>
+<text x="50" y="1010" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">M3 的计时器未到期，但已收到 3 个重复 ACK → 立即重传 M3；随后进入快恢复，ssthresh = cwnd/2，cwnd = ssthresh。</text>
+</svg>

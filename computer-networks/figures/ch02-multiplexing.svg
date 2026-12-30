@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<rect width="1600" height="1100" fill="#0b1220"/>
+<text x="50" y="60" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">四种多路复用：怎么共享一条信道</text>
+<text x="50" y="98" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#cbd5e1">频分、时分、波分、码分，从不同维度让多个用户共用同一条物理信道</text>
+<rect x="40" y="130" width="745" height="440" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+<circle cx="74" cy="170" r="18" fill="#60a5fa"/>
+<text x="74" y="177" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">1</text>
+<text x="104" y="178" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">FDM 频分复用</text>
+<text x="104" y="210" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">同时，不同频段（每个用户占一段带宽）</text>
+<rect x="115" y="255" width="635" height="72" rx="10" fill="#60a5fa" opacity="0.9"/>
+<text x="135" y="299.0" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="600" fill="#0b1220">用户 A</text>
+<text x="730" y="298.0" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#0b1220">固定频带</text>
+<rect x="115" y="353" width="635" height="72" rx="10" fill="#34d399" opacity="0.9"/>
+<text x="135" y="397.0" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="600" fill="#0b1220">用户 B</text>
+<text x="730" y="396.0" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#0b1220">固定频带</text>
+<rect x="115" y="451" width="635" height="72" rx="10" fill="#fbbf24" opacity="0.9"/>
+<text x="135" y="495.0" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="600" fill="#0b1220">用户 C</text>
+<text x="730" y="494.0" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#0b1220">固定频带</text>
+<text x="115" y="243" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">频率 ↑（三条频带同时使用）</text>
+<text x="115" y="557" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">时间 →</text>
+<rect x="815" y="130" width="745" height="440" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+<circle cx="849" cy="170" r="18" fill="#60a5fa"/>
+<text x="849" y="177" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">2</text>
+<text x="879" y="178" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">TDM 时分复用</text>
+<text x="879" y="210" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">同频段，轮流占用时隙</text>
+<rect x="882.0" y="310" width="64.33333333333333" height="90" rx="8" fill="#60a5fa" opacity="0.9"/>
+<text x="914.1666666666666" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#0b1220">A</text>
+<rect x="950.3333333333334" y="310" width="64.33333333333333" height="90" rx="8" fill="#34d399" opacity="0.9"/>
+<text x="982.5" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#0b1220">B</text>
+<rect x="1018.6666666666666" y="310" width="64.33333333333333" height="90" rx="8" fill="#fbbf24" opacity="0.9"/>
+<text x="1050.8333333333333" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#0b1220">C</text>
+<rect x="1087.0" y="310" width="64.33333333333333" height="90" rx="8" fill="#60a5fa" opacity="0.9"/>
+<text x="1119.1666666666667" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#0b1220">A</text>
+<rect x="1155.3333333333333" y="310" width="64.33333333333333" height="90" rx="8" fill="#34d399" opacity="0.9"/>
+<text x="1187.5" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#0b1220">B</text>
+<rect x="1223.6666666666665" y="310" width="64.33333333333333" height="90" rx="8" fill="#fbbf24" opacity="0.9"/>
+<text x="1255.8333333333333" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#0b1220">C</text>
+<rect x="1292.0" y="310" width="64.33333333333333" height="90" rx="8" fill="#60a5fa" opacity="0.9"/>
+<text x="1324.1666666666667" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#0b1220">A</text>
+<rect x="1360.3333333333333" y="310" width="64.33333333333333" height="90" rx="8" fill="#34d399" opacity="0.9"/>
+<text x="1392.5" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#0b1220">B</text>
+<rect x="1428.6666666666665" y="310" width="64.33333333333333" height="90" rx="8" fill="#fbbf24" opacity="0.9"/>
+<text x="1460.8333333333333" y="363.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700" fill="#0b1220">C</text>
+<text x="880" y="292" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">时间 →（每个时隙轮流给一个用户）</text>
+<text x="880" y="438" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">一个时间片 = A、B、C 各一个时隙</text>
+<text x="880" y="470" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">传统 TDM 固定分配；统计 TDM 按需分配，利用率更高</text>
+<rect x="40" y="610" width="745" height="440" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+<circle cx="74" cy="650" r="18" fill="#60a5fa"/>
+<text x="74" y="657" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">3</text>
+<text x="104" y="658" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">WDM 波分复用</text>
+<text x="104" y="690" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">同时，不同波长（光纤里的频分复用）</text>
+<line x1="110" y1="845" x2="695" y2="845" stroke="#475569" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M 110.0 845.0 L 112.9 834.0 L 115.8 823.4 L 118.8 813.2 L 121.7 803.9 L 124.6 795.5 L 127.5 788.4 L 130.5 782.6 L 133.4 778.4 L 136.3 775.9 L 139.2 775.0 L 142.2 775.9 L 145.1 778.4 L 148.0 782.6 L 150.9 788.4 L 153.9 795.5 L 156.8 803.9 L 159.7 813.2 L 162.7 823.4 L 165.6 834.0 L 168.5 845.0 L 171.4 856.0 L 174.3 866.6 L 177.3 876.8 L 180.2 886.1 L 183.1 894.5 L 186.1 901.6 L 189.0 907.4 L 191.9 911.6 L 194.8 914.1 L 197.8 915.0 L 200.7 914.1 L 203.6 911.6 L 206.5 907.4 L 209.4 901.6 L 212.4 894.5 L 215.3 886.1 L 218.2 876.8 L 221.2 866.6 L 224.1 856.0 L 227.0 845.0 L 229.9 834.0 L 232.8 823.4 L 235.8 813.2 L 238.7 803.9 L 241.6 795.5 L 244.6 788.4 L 247.5 782.6 L 250.4 778.4 L 253.3 775.9 L 256.2 775.0 L 259.2 775.9 L 262.1 778.4 L 265.0 782.6 L 268.0 788.4 L 270.9 795.5 L 273.8 803.9 L 276.7 813.2 L 279.6 823.4 L 282.6 834.0 L 285.5 845.0 L 288.4 856.0 L 291.4 866.6 L 294.3 876.8 L 297.2 886.1 L 300.1 894.5 L 303.1 901.6 L 306.0 907.4 L 308.9 911.6 L 311.8 914.1 L 314.8 915.0 L 317.7 914.1 L 320.6 911.6 L 323.5 907.4 L 326.4 901.6 L 329.4 894.5 L 332.3 886.1 L 335.2 876.8 L 338.1 866.6 L 341.1 856.0 L 344.0 845.0 L 346.9 834.0 L 349.9 823.4 L 352.8 813.2 L 355.7 803.9 L 358.6 795.5 L 361.5 788.4 L 364.5 782.6 L 367.4 778.4 L 370.3 775.9 L 373.2 775.0 L 376.2 775.9 L 379.1 778.4 L 382.0 782.6 L 384.9 788.4 L 387.9 795.5 L 390.8 803.9 L 393.7 813.2 L 396.6 823.4 L 399.6 834.0 L 402.5 845.0 L 405.4 856.0 L 408.4 866.6 L 411.3 876.8 L 414.2 886.1 L 417.1 894.5 L 420.1 901.6 L 423.0 907.4 L 425.9 911.6 L 428.8 914.1 L 431.8 915.0 L 434.7 914.1 L 437.6 911.6 L 440.5 907.4 L 443.4 901.6 L 446.4 894.5 L 449.3 886.1 L 452.2 876.8 L 455.1 866.6 L 458.1 856.0 L 461.0 845.0 L 463.9 834.0 L 466.8 823.4 L 469.8 813.2 L 472.7 803.9 L 475.6 795.5 L 478.6 788.4 L 481.5 782.6 L 484.4 778.4 L 487.3 775.9 L 490.2 775.0 L 493.2 775.9 L 496.1 778.4 L 499.0 782.6 L 502.0 788.4 L 504.9 795.5 L 507.8 803.9 L 510.7 813.2 L 513.6 823.4 L 516.6 834.0 L 519.5 845.0 L 522.4 856.0 L 525.3 866.6 L 528.3 876.8 L 531.2 886.1 L 534.1 894.5 L 537.0 901.6 L 540.0 907.4 L 542.9 911.6 L 545.8 914.1 L 548.8 915.0 L 551.7 914.1 L 554.6 911.6 L 557.5 907.4 L 560.5 901.6 L 563.4 894.5 L 566.3 886.1 L 569.2 876.8 L 572.2 866.6 L 575.1 856.0 L 578.0 845.0 L 580.9 834.0 L 583.9 823.4 L 586.8 813.2 L 589.7 803.9 L 592.6 795.5 L 595.5 788.4 L 598.5 782.6 L 601.4 778.4 L 604.3 775.9 L 607.2 775.0 L 610.2 775.9 L 613.1 778.4 L 616.0 782.6 L 619.0 788.4 L 621.9 795.5 L 624.8 803.9 L 627.7 813.2 L 630.6 823.4 L 633.6 834.0 L 636.5 845.0 L 639.4 856.0 L 642.4 866.6 L 645.3 876.8 L 648.2 886.1 L 651.1 894.5 L 654.1 901.6 L 657.0 907.4 L 659.9 911.6 L 662.8 914.1 L 665.8 915.0 L 668.7 914.1 L 671.6 911.6 L 674.5 907.4 L 677.4 901.6 L 680.4 894.5 L 683.3 886.1 L 686.2 876.8 L 689.1 866.6 L 692.1 856.0 L 695.0 845.0" fill="none" stroke="#60a5fa" stroke-width="3.5" opacity="0.9"/>
+<text x="709" y="805" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="600" fill="#60a5fa">λ1</text>
+<path d="M 110.0 805.5 L 112.9 792.3 L 115.8 782.5 L 118.8 776.6 L 121.7 775.0 L 124.6 777.8 L 127.5 784.9 L 130.5 795.7 L 133.4 809.6 L 136.3 825.7 L 139.2 843.0 L 142.2 860.5 L 145.1 877.0 L 148.0 891.5 L 150.9 903.0 L 153.9 910.9 L 156.8 914.7 L 159.7 914.1 L 162.7 909.2 L 165.6 900.2 L 168.5 887.7 L 171.4 872.6 L 174.3 855.7 L 177.3 838.2 L 180.2 821.1 L 183.1 805.5 L 186.1 792.3 L 189.0 782.5 L 191.9 776.6 L 194.8 775.0 L 197.8 777.8 L 200.7 784.9 L 203.6 795.7 L 206.5 809.6 L 209.4 825.7 L 212.4 843.0 L 215.3 860.5 L 218.2 877.0 L 221.2 891.5 L 224.1 903.0 L 227.0 910.9 L 229.9 914.7 L 232.8 914.1 L 235.8 909.2 L 238.7 900.2 L 241.6 887.7 L 244.6 872.6 L 247.5 855.7 L 250.4 838.2 L 253.3 821.1 L 256.2 805.5 L 259.2 792.3 L 262.1 782.5 L 265.0 776.6 L 268.0 775.0 L 270.9 777.8 L 273.8 784.9 L 276.7 795.7 L 279.6 809.6 L 282.6 825.7 L 285.5 843.0 L 288.4 860.5 L 291.4 877.0 L 294.3 891.5 L 297.2 903.0 L 300.1 910.9 L 303.1 914.7 L 306.0 914.1 L 308.9 909.2 L 311.8 900.2 L 314.8 887.7 L 317.7 872.6 L 320.6 855.7 L 323.5 838.2 L 326.4 821.1 L 329.4 805.5 L 332.3 792.3 L 335.2 782.5 L 338.1 776.6 L 341.1 775.0 L 344.0 777.8 L 346.9 784.9 L 349.9 795.7 L 352.8 809.6 L 355.7 825.7 L 358.6 843.0 L 361.5 860.5 L 364.5 877.0 L 367.4 891.5 L 370.3 903.0 L 373.2 910.9 L 376.2 914.7 L 379.1 914.1 L 382.0 909.2 L 384.9 900.2 L 387.9 887.7 L 390.8 872.6 L 393.7 855.7 L 396.6 838.2 L 399.6 821.1 L 402.5 805.5 L 405.4 792.3 L 408.4 782.5 L 411.3 776.6 L 414.2 775.0 L 417.1 777.8 L 420.1 784.9 L 423.0 795.7 L 425.9 809.6 L 428.8 825.7 L 431.8 843.0 L 434.7 860.5 L 437.6 877.0 L 440.5 891.5 L 443.4 903.0 L 446.4 910.9 L 449.3 914.7 L 452.2 914.1 L 455.1 909.2 L 458.1 900.2 L 461.0 887.7 L 463.9 872.6 L 466.8 855.7 L 469.8 838.2 L 472.7 821.1 L 475.6 805.5 L 478.6 792.3 L 481.5 782.5 L 484.4 776.6 L 487.3 775.0 L 490.2 777.8 L 493.2 784.9 L 496.1 795.7 L 499.0 809.6 L 502.0 825.7 L 504.9 843.0 L 507.8 860.5 L 510.7 877.0 L 513.6 891.5 L 516.6 903.0 L 519.5 910.9 L 522.4 914.7 L 525.3 914.1 L 528.3 909.2 L 531.2 900.2 L 534.1 887.7 L 537.0 872.6 L 540.0 855.7 L 542.9 838.2 L 545.8 821.1 L 548.8 805.5 L 551.7 792.3 L 554.6 782.5 L 557.5 776.6 L 560.5 775.0 L 563.4 777.8 L 566.3 784.9 L 569.2 795.7 L 572.2 809.6 L 575.1 825.7 L 578.0 843.0 L 580.9 860.5 L 583.9 877.0 L 586.8 891.5 L 589.7 903.0 L 592.6 910.9 L 595.5 914.7 L 598.5 914.1 L 601.4 909.2 L 604.3 900.2 L 607.2 887.7 L 610.2 872.6 L 613.1 855.7 L 616.0 838.2 L 619.0 821.1 L 621.9 805.5 L 624.8 792.3 L 627.7 782.5 L 630.6 776.6 L 633.6 775.0 L 636.5 777.8 L 639.4 784.9 L 642.4 795.7 L 645.3 809.6 L 648.2 825.7 L 651.1 843.0 L 654.1 860.5 L 657.0 877.0 L 659.9 891.5 L 662.8 903.0 L 665.8 910.9 L 668.7 914.7 L 671.6 914.1 L 674.5 909.2 L 677.4 900.2 L 680.4 887.7 L 683.3 872.6 L 686.2 855.7 L 689.1 838.2 L 692.1 821.1 L 695.0 805.5" fill="none" stroke="#34d399" stroke-width="3.5" opacity="0.9"/>
+<text x="709" y="841" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="600" fill="#34d399">λ2</text>
+<path d="M 110.0 779.8 L 112.9 775.0 L 115.8 778.6 L 118.8 790.0 L 121.7 807.9 L 124.6 830.2 L 127.5 854.2 L 130.5 877.2 L 133.4 896.3 L 136.3 909.4 L 139.2 914.9 L 142.2 912.1 L 145.1 901.4 L 148.0 884.0 L 150.9 862.0 L 153.9 838.0 L 156.8 814.8 L 159.7 795.2 L 162.7 781.5 L 165.6 775.3 L 168.5 777.3 L 171.4 787.3 L 174.3 804.2 L 177.3 825.9 L 180.2 849.8 L 183.1 873.2 L 186.1 893.2 L 189.0 907.6 L 191.9 914.5 L 194.8 913.2 L 197.8 903.9 L 200.7 887.6 L 203.6 866.2 L 206.5 842.4 L 209.4 818.8 L 212.4 798.4 L 215.3 783.5 L 218.2 775.8 L 221.2 776.3 L 224.1 785.0 L 227.0 800.7 L 229.9 821.7 L 232.8 845.4 L 235.8 869.1 L 238.7 890.0 L 241.6 905.5 L 244.6 913.8 L 247.5 914.1 L 250.4 906.1 L 253.3 891.0 L 256.2 870.4 L 259.2 846.8 L 262.1 823.0 L 265.0 801.8 L 268.0 785.7 L 270.9 776.6 L 273.8 775.6 L 276.7 782.8 L 279.6 797.4 L 282.6 817.6 L 285.5 841.0 L 288.4 864.9 L 291.4 886.5 L 294.3 903.1 L 297.2 912.9 L 300.1 914.6 L 303.1 908.2 L 306.0 894.2 L 308.9 874.4 L 311.8 851.2 L 314.8 827.2 L 317.7 805.3 L 320.6 788.1 L 323.5 777.7 L 326.4 775.2 L 329.4 780.9 L 332.3 794.3 L 335.2 813.6 L 338.1 836.7 L 341.1 860.7 L 344.0 882.9 L 346.9 900.6 L 349.9 911.7 L 352.8 915.0 L 355.7 909.9 L 358.6 897.2 L 361.5 878.3 L 364.5 855.5 L 367.4 831.5 L 370.3 809.0 L 373.2 790.8 L 376.2 779.0 L 379.1 775.0 L 382.0 779.3 L 384.9 791.3 L 387.9 809.7 L 390.8 832.3 L 393.7 856.4 L 396.6 879.1 L 399.6 897.8 L 402.5 910.2 L 405.4 915.0 L 408.4 911.4 L 411.3 900.0 L 414.2 882.1 L 417.1 859.8 L 420.1 835.8 L 423.0 812.8 L 425.9 793.7 L 428.8 780.6 L 431.8 775.1 L 434.7 777.9 L 437.6 788.6 L 440.5 806.0 L 443.4 828.0 L 446.4 852.0 L 449.3 875.2 L 452.2 894.8 L 455.1 908.5 L 458.1 914.7 L 461.0 912.7 L 463.9 902.7 L 466.8 885.8 L 469.8 864.1 L 472.7 840.2 L 475.6 816.8 L 478.6 796.8 L 481.5 782.4 L 484.4 775.5 L 487.3 776.8 L 490.2 786.1 L 493.2 802.4 L 496.1 823.8 L 499.0 847.6 L 502.0 871.2 L 504.9 891.6 L 507.8 906.5 L 510.7 914.2 L 513.6 913.7 L 516.6 905.0 L 519.5 889.3 L 522.4 868.3 L 525.3 844.6 L 528.3 820.9 L 531.2 800.0 L 534.1 784.5 L 537.0 776.2 L 540.0 775.9 L 542.9 783.9 L 545.8 799.0 L 548.8 819.6 L 551.7 843.2 L 554.6 867.0 L 557.5 888.2 L 560.5 904.3 L 563.4 913.4 L 566.3 914.4 L 569.2 907.2 L 572.2 892.6 L 575.1 872.4 L 578.0 849.0 L 580.9 825.1 L 583.9 803.5 L 586.8 786.9 L 589.7 777.1 L 592.6 775.4 L 595.5 781.8 L 598.5 795.8 L 601.4 815.6 L 604.3 838.8 L 607.2 862.8 L 610.2 884.7 L 613.1 901.9 L 616.0 912.3 L 619.0 914.8 L 621.9 909.1 L 624.8 895.7 L 627.7 876.4 L 630.6 853.3 L 633.6 829.3 L 636.5 807.1 L 639.4 789.4 L 642.4 778.3 L 645.3 775.0 L 648.2 780.1 L 651.1 792.8 L 654.1 811.7 L 657.0 834.5 L 659.9 858.5 L 662.8 881.0 L 665.8 899.2 L 668.7 911.0 L 671.6 915.0 L 674.5 910.7 L 677.4 898.7 L 680.4 880.3 L 683.3 857.7 L 686.2 833.6 L 689.1 810.9 L 692.1 792.2 L 695.0 779.8" fill="none" stroke="#fbbf24" stroke-width="3.5" opacity="0.9"/>
+<text x="709" y="877" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="600" fill="#fbbf24">λ3</text>
+<text x="110" y="950" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">一根光纤里同时传多个不同波长的光</text>
+<text x="110" y="982" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" fill="#94a3b8">WDM 的本质是光信号中的频分复用</text>
+<rect x="815" y="610" width="745" height="440" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+<circle cx="849" cy="650" r="18" fill="#60a5fa"/>
+<text x="849" y="657" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">4</text>
+<text x="879" y="658" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">CDMA 码分复用</text>
+<text x="879" y="690" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#94a3b8">同时同频，不同码片序列（两两正交）</text>
+<text x="882" y="769.48" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#60a5fa">A</text>
+<rect x="910" y="745" width="34" height="34" rx="5" fill="#60a5fa" stroke="#60a5fa" stroke-width="2"/>
+<text x="927.0" y="769.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="948" y="745" width="34" height="34" rx="5" fill="#60a5fa" stroke="#60a5fa" stroke-width="2"/>
+<text x="965.0" y="769.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="986" y="745" width="34" height="34" rx="5" fill="#60a5fa" stroke="#60a5fa" stroke-width="2"/>
+<text x="1003.0" y="769.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="1024" y="745" width="34" height="34" rx="5" fill="#0b1220" stroke="#60a5fa" stroke-width="2"/>
+<text x="1041.0" y="769.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#60a5fa">+</text>
+<rect x="1062" y="745" width="34" height="34" rx="5" fill="#0b1220" stroke="#60a5fa" stroke-width="2"/>
+<text x="1079.0" y="769.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#60a5fa">+</text>
+<rect x="1100" y="745" width="34" height="34" rx="5" fill="#60a5fa" stroke="#60a5fa" stroke-width="2"/>
+<text x="1117.0" y="769.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="1138" y="745" width="34" height="34" rx="5" fill="#0b1220" stroke="#60a5fa" stroke-width="2"/>
+<text x="1155.0" y="769.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#60a5fa">+</text>
+<rect x="1176" y="745" width="34" height="34" rx="5" fill="#0b1220" stroke="#60a5fa" stroke-width="2"/>
+<text x="1193.0" y="769.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#60a5fa">+</text>
+<text x="882" y="821.48" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#34d399">B</text>
+<rect x="910" y="797" width="34" height="34" rx="5" fill="#34d399" stroke="#34d399" stroke-width="2"/>
+<text x="927.0" y="821.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="948" y="797" width="34" height="34" rx="5" fill="#34d399" stroke="#34d399" stroke-width="2"/>
+<text x="965.0" y="821.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="986" y="797" width="34" height="34" rx="5" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
+<text x="1003.0" y="821.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#34d399">+</text>
+<rect x="1024" y="797" width="34" height="34" rx="5" fill="#34d399" stroke="#34d399" stroke-width="2"/>
+<text x="1041.0" y="821.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="1062" y="797" width="34" height="34" rx="5" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
+<text x="1079.0" y="821.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#34d399">+</text>
+<rect x="1100" y="797" width="34" height="34" rx="5" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
+<text x="1117.0" y="821.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#34d399">+</text>
+<rect x="1138" y="797" width="34" height="34" rx="5" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
+<text x="1155.0" y="821.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#34d399">+</text>
+<rect x="1176" y="797" width="34" height="34" rx="5" fill="#34d399" stroke="#34d399" stroke-width="2"/>
+<text x="1193.0" y="821.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<text x="882" y="873.48" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fbbf24">C</text>
+<rect x="910" y="849" width="34" height="34" rx="5" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+<text x="927.0" y="873.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="948" y="849" width="34" height="34" rx="5" fill="#0b1220" stroke="#fbbf24" stroke-width="2"/>
+<text x="965.0" y="873.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fbbf24">+</text>
+<rect x="986" y="849" width="34" height="34" rx="5" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+<text x="1003.0" y="873.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="1024" y="849" width="34" height="34" rx="5" fill="#0b1220" stroke="#fbbf24" stroke-width="2"/>
+<text x="1041.0" y="873.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fbbf24">+</text>
+<rect x="1062" y="849" width="34" height="34" rx="5" fill="#0b1220" stroke="#fbbf24" stroke-width="2"/>
+<text x="1079.0" y="873.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fbbf24">+</text>
+<rect x="1100" y="849" width="34" height="34" rx="5" fill="#0b1220" stroke="#fbbf24" stroke-width="2"/>
+<text x="1117.0" y="873.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fbbf24">+</text>
+<rect x="1138" y="849" width="34" height="34" rx="5" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+<text x="1155.0" y="873.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="1176" y="849" width="34" height="34" rx="5" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+<text x="1193.0" y="873.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<text x="882" y="925.48" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#c084fc">D</text>
+<rect x="910" y="901" width="34" height="34" rx="5" fill="#c084fc" stroke="#c084fc" stroke-width="2"/>
+<text x="927.0" y="925.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="948" y="901" width="34" height="34" rx="5" fill="#0b1220" stroke="#c084fc" stroke-width="2"/>
+<text x="965.0" y="925.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#c084fc">+</text>
+<rect x="986" y="901" width="34" height="34" rx="5" fill="#c084fc" stroke="#c084fc" stroke-width="2"/>
+<text x="1003.0" y="925.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="1024" y="901" width="34" height="34" rx="5" fill="#c084fc" stroke="#c084fc" stroke-width="2"/>
+<text x="1041.0" y="925.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="1062" y="901" width="34" height="34" rx="5" fill="#c084fc" stroke="#c084fc" stroke-width="2"/>
+<text x="1079.0" y="925.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="1100" y="901" width="34" height="34" rx="5" fill="#c084fc" stroke="#c084fc" stroke-width="2"/>
+<text x="1117.0" y="925.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<rect x="1138" y="901" width="34" height="34" rx="5" fill="#0b1220" stroke="#c084fc" stroke-width="2"/>
+<text x="1155.0" y="925.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#c084fc">+</text>
+<rect x="1176" y="901" width="34" height="34" rx="5" fill="#c084fc" stroke="#c084fc" stroke-width="2"/>
+<text x="1193.0" y="925.48" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#0b1220">−</text>
+<text x="879" y="990" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">接收方拿每个用户的码片序列做内积：</text>
+<text x="879" y="1020" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">结果 +1 表示发 1，−1 表示发 0，0 表示没发。</text>
+</svg>

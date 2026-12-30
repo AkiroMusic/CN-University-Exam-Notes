@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">TCP 三次握手：同步序号 + 确认双方收发能力</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">客户 A 主动打开，服务器 B 被动打开；第三次确认是为了防止失效的旧连接请求突然到达</text>
+<text x="330" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="28" font-weight="700" fill="#60a5fa">客户 A</text>
+<line x1="330" y1="200" x2="330" y2="850" stroke="#475569" stroke-width="3"/>
+<text x="1270" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="28" font-weight="700" fill="#34d399">服务器 B</text>
+<line x1="1270" y1="200" x2="1270" y2="850" stroke="#475569" stroke-width="3"/>
+<rect x="180" y="250" width="250" height="48" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="305" y="282" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">CLOSED</text>
+<rect x="180" y="390" width="250" height="48" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="305" y="422" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">SYN-SENT</text>
+<rect x="180" y="690" width="250" height="48" rx="12" fill="#111c2e" stroke="#60a5fa" stroke-width="2"/>
+<text x="305" y="722" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">ESTABLISHED</text>
+<rect x="1130" y="250" width="250" height="48" rx="12" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="1255" y="282" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">CLOSED</text>
+<rect x="1130" y="330" width="250" height="48" rx="12" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="1255" y="362" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">LISTEN</text>
+<rect x="1130" y="510" width="250" height="48" rx="12" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="1255" y="542" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">SYN-RCVD</text>
+<rect x="1130" y="690" width="250" height="48" rx="12" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="1255" y="722" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#f8fafc">ESTABLISHED</text>
+<line x1="330" y1="340" x2="1270" y2="390" stroke="#60a5fa" stroke-width="5"/>
+<line x1="1270" y1="390" x2="1252.3387863112848" y2="399.38517613268607" stroke="#60a5fa" stroke-width="5"/>
+<line x1="1270" y1="390" x2="1253.4340494022633" y2="378.7942300222899" stroke="#60a5fa" stroke-width="5"/>
+<text x="800" y="300" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#60a5fa">① SYN = 1, seq = x</text>
+<text x="800" y="330" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">客户选择初始序号 x</text>
+<line x1="1270" y1="480" x2="330" y2="520" stroke="#34d399" stroke-width="5"/>
+<line x1="330" y1="520" x2="346.68395189352736" y2="508.97068682036524" stroke="#34d399" stroke-width="5"/>
+<line x1="330" y1="520" x2="347.56060768323505" y2="529.5720978784959" stroke="#34d399" stroke-width="5"/>
+<text x="800" y="450" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#34d399">② SYN = 1, ACK = 1</text>
+<text x="800" y="480" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">seq = y, ack = x + 1</text>
+<line x1="330" y1="650" x2="1270" y2="700" stroke="#60a5fa" stroke-width="5"/>
+<line x1="1270" y1="700" x2="1252.3387863112848" y2="709.3851761326861" stroke="#60a5fa" stroke-width="5"/>
+<line x1="1270" y1="700" x2="1253.4340494022633" y2="688.7942300222899" stroke="#60a5fa" stroke-width="5"/>
+<text x="800" y="620" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#60a5fa">③ ACK = 1, seq = x + 1, ack = y + 1</text>
+<text x="800" y="650" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">确认并进入 ESTABLISHED</text>
+<text x="50" y="920" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">SYN 报文段不能携带数据，但消耗 1 个序号；第三次 ACK 不携带数据时不消耗序号，下一个数据仍从 seq=x+1 开始。</text>
+<text x="50" y="960" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#94a3b8">状态：A 发送 SYN 后进入 SYN-SENT；B 收到后进入 SYN-RCVD；双方收齐确认后进入 ESTABLISHED。</text>
+</svg>

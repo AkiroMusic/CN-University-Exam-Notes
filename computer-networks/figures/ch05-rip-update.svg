@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">RIP：距离向量路由的更新规则</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">邻居发来完整路由表；先全部加 1，再把下一跳改成这个邻居，然后逐项比较</text>
+<rect x="90" y="160" width="620" height="300" rx="14" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="400.0" y="306.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">路由器 A 的本地路由表</text>
+<text x="400.0" y="334.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">目的网络 | 距离 | 下一跳</text>
+<text x="120" y="360" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">N1    4    B</text>
+<text x="120" y="395" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">N2    2    C</text>
+<text x="120" y="430" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">N3    2    C</text>
+<rect x="890" y="160" width="620" height="300" rx="14" fill="#111827" stroke="#334155" stroke-width="2"/>
+<text x="1200.0" y="306.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">收到邻居 C 发来的路由表</text>
+<text x="1200.0" y="334.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">目的网络 | 距离 | 下一跳</text>
+<text x="920" y="360" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">N1    2    B</text>
+<text x="920" y="395" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">N2    1    F</text>
+<text x="920" y="430" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">N3    3    G</text>
+<defs><marker id="arr6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#60a5fa"/></marker></defs>
+<line x1="890" y1="310" x2="710" y2="310" stroke="#60a5fa" stroke-width="4" marker-end="url(#arr6)"/>
+<text x="800" y="285" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#93c5fd">邻居发来</text>
+<rect x="250" y="530" width="1100" height="220" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+<text x="800.0" y="636.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="28" font-weight="700" fill="#fde68a">收到后先做两步</text>
+<text x="800.0" y="664.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#cbd5e1">① 所有距离 +1　② 下一跳统一改成 C</text>
+<text x="80" y="820" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">逐项判断：本地没有 N → 加入；下一跳本来就是 C → 用新值替换（以最新消息为准）；下一跳不是 C 且新距离更小 → 替换；否则不动。</text>
+<text x="80" y="860" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">RIP 的距离是跳数：直连网络距离为 1，经过一个路由器加 1；16 表示不可达。</text>
+<text x="80" y="900" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">只和相邻路由器交换；默认每 30 秒交换一次完整路由表；180 秒收不到更新就把邻居记为不可达。</text>
+<text x="80" y="940" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">缺点：好消息传得快，坏消息传得慢；对策：水平分割、毒性反转。</text>
+</svg>

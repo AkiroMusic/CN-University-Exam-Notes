@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#0b1220"/>
+<text x="50" y="60" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">DNS：递归查询与迭代查询</text>
+<text x="50" y="100" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" fill="#cbd5e1">主机向本地 DNS 通常递归；本地 DNS 向根/顶级/权限通常迭代，逐级拿下一台服务器地址</text>
+<rect x="680" y="150" width="240" height="100" rx="16" fill="#111c2e" stroke="#fbbf24" stroke-width="3"/>
+<text x="800.0" y="196.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#fbbf24">根 DNS</text>
+<rect x="1050" y="330" width="240" height="100" rx="16" fill="#111c2e" stroke="#60a5fa" stroke-width="3"/>
+<text x="1170.0" y="376.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#60a5fa">.com TLD</text>
+<text x="1170.0" y="405.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">顶级域名服务器</text>
+<rect x="1050" y="530" width="240" height="100" rx="16" fill="#111c2e" stroke="#34d399" stroke-width="3"/>
+<text x="1170.0" y="576.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#34d399">abc.com</text>
+<text x="1170.0" y="605.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">权限域名服务器</text>
+<rect x="1050" y="730" width="240" height="100" rx="16" fill="#111c2e" stroke="#c084fc" stroke-width="3"/>
+<text x="1170.0" y="776.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#c084fc">www.abc.com</text>
+<text x="1170.0" y="805.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">主机 A 记录</text>
+<rect x="250" y="430" width="270" height="100" rx="16" fill="#111c2e" stroke="#60a5fa" stroke-width="3"/>
+<text x="385.0" y="476.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#60a5fa">本地 DNS</text>
+<text x="385.0" y="505.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">缓存 / 递归入口</text>
+<rect x="250" y="730" width="270" height="100" rx="16" fill="#111c2e" stroke="#f8fafc" stroke-width="3"/>
+<text x="385.0" y="776.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="23" font-weight="700" fill="#f8fafc">主机 H</text>
+<text x="385.0" y="805.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#cbd5e1">浏览器</text>
+<line x1="385" y1="730" x2="385" y2="530" stroke="#60a5fa" stroke-width="4"/>
+<line x1="385" y1="530" x2="394.2790246927864" y2="545.423997560641" stroke="#60a5fa" stroke-width="4"/>
+<line x1="385" y1="530" x2="375.7209753072136" y2="545.423997560641" stroke="#60a5fa" stroke-width="4"/>
+<text x="385" y="690" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#60a5fa" stroke="#0b1220" stroke-width="6" paint-order="stroke">① 递归查询</text>
+<line x1="520" y1="460" x2="680" y2="200" stroke="#fbbf24" stroke-width="4"/>
+<line x1="680" y1="200" x2="679.8188811355334" y2="217.99908875351568" stroke="#fbbf24" stroke-width="4"/>
+<line x1="680" y1="200" x2="664.0137640344967" y2="208.27286284518541" stroke="#fbbf24" stroke-width="4"/>
+<text x="520" y="340" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#fbbf24" stroke="#0b1220" stroke-width="6" paint-order="stroke">② 迭代问根</text>
+<line x1="680" y1="240" x2="520" y2="500" stroke="#fbbf24" stroke-width="4"/>
+<line x1="520" y1="500" x2="520.1811188644666" y2="482.00091124648435" stroke="#fbbf24" stroke-width="4"/>
+<line x1="520" y1="500" x2="535.9862359655033" y2="491.72713715481456" stroke="#fbbf24" stroke-width="4"/>
+<text x="680" y="400" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#fbbf24" stroke="#0b1220" stroke-width="6" paint-order="stroke">③ 返回 .com</text>
+<line x1="520" y1="480" x2="1050" y2="370" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1050" y1="370" x2="1036.7834926003031" y2="382.2198171898666" stroke="#60a5fa" stroke-width="4"/>
+<line x1="1050" y1="370" x2="1033.0121915584405" y2="364.04900307907343" stroke="#60a5fa" stroke-width="4"/>
+<text x="780" y="420" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#60a5fa" stroke="#0b1220" stroke-width="6" paint-order="stroke">④ 问 .com</text>
+<line x1="1050" y1="390" x2="520" y2="500" stroke="#60a5fa" stroke-width="4"/>
+<line x1="520" y1="500" x2="533.2165073996969" y2="487.7801828101334" stroke="#60a5fa" stroke-width="4"/>
+<line x1="520" y1="500" x2="536.9878084415595" y2="505.95099692092657" stroke="#60a5fa" stroke-width="4"/>
+<text x="780" y="520" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#60a5fa" stroke="#0b1220" stroke-width="6" paint-order="stroke">⑤ 返回 abc.com</text>
+<line x1="520" y1="500" x2="1050" y2="570" stroke="#34d399" stroke-width="4"/>
+<line x1="1050" y1="570" x2="1033.4938148294907" y2="577.1795439351579" stroke="#34d399" stroke-width="4"/>
+<line x1="1050" y1="570" x2="1035.9237755525828" y2="558.7812698888896" stroke="#34d399" stroke-width="4"/>
+<text x="780" y="565" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#34d399" stroke="#0b1220" stroke-width="6" paint-order="stroke">⑥ 问 abc.com</text>
+<line x1="1050" y1="590" x2="520" y2="520" stroke="#34d399" stroke-width="4"/>
+<line x1="520" y1="520" x2="536.5061851705092" y2="512.8204560648422" stroke="#34d399" stroke-width="4"/>
+<line x1="520" y1="520" x2="534.0762244474172" y2="531.2187301111104" stroke="#34d399" stroke-width="4"/>
+<text x="780" y="640" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#34d399" stroke="#0b1220" stroke-width="6" paint-order="stroke">⑦ 返回 IP</text>
+<line x1="250" y1="600" x2="250" y2="730" stroke="#c084fc" stroke-width="4"/>
+<line x1="250" y1="730" x2="240.72097530721365" y2="714.576002439359" stroke="#c084fc" stroke-width="4"/>
+<line x1="250" y1="730" x2="259.2790246927864" y2="714.576002439359" stroke="#c084fc" stroke-width="4"/>
+<text x="250" y="670" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#c084fc" stroke="#0b1220" stroke-width="6" paint-order="stroke">⑧ 返回 IP 给主机</text>
+<text x="50" y="900" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#cbd5e1">递归：你问别人，别人替你继续问到底；迭代：别人只告诉你下一步找谁，你自己继续问。</text>
+<text x="50" y="940" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="19" fill="#94a3b8">缓存：主机/本地 DNS 缓存查询结果，TTL 到期删除；根服务器有 13 套装置，用任播分散负载。</text>
+</svg>

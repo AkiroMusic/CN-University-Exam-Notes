@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#0b1220"/>
+<text x="50" y="58" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">BGP：AS 之间的路径向量与 AS-PATH</text>
+<text x="50" y="96" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">BGP 不是找绝对最短路径，而是在可达路径里按策略选一条比较好的</text>
+<rect x="80" y="180" width="360" height="360" rx="24" fill="#111827" stroke="#60a5fa" stroke-width="3"/>
+<text x="260" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#60a5fa">AS1</text>
+<rect x="620" y="180" width="360" height="360" rx="24" fill="#111827" stroke="#34d399" stroke-width="3"/>
+<text x="800" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#34d399">AS2</text>
+<rect x="1160" y="180" width="360" height="360" rx="24" fill="#111827" stroke="#fbbf24" stroke-width="3"/>
+<text x="1340" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="30" font-weight="700" fill="#fbbf24">AS3</text>
+<rect x="170" y="320" width="180" height="90" rx="14" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+<text x="260.0" y="361.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#93c5fd">R1</text>
+<text x="260.0" y="389.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#cbd5e1">BGP 发言人</text>
+<rect x="710" y="320" width="180" height="90" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+<text x="800.0" y="361.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#6ee7b7">R2</text>
+<text x="800.0" y="389.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#cbd5e1">BGP 发言人</text>
+<rect x="1250" y="320" width="180" height="90" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+<text x="1340.0" y="361.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" font-weight="700" fill="#fde68a">R3</text>
+<text x="1340.0" y="389.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" fill="#cbd5e1">BGP 发言人</text>
+<defs><marker id="arr7" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#c084fc"/></marker></defs>
+<line x1="350" y1="365" x2="710" y2="365" stroke="#c084fc" stroke-width="4" marker-end="url(#arr7)"/>
+<line x1="890" y1="365" x2="1250" y2="365" stroke="#c084fc" stroke-width="4" marker-end="url(#arr7)"/>
+<text x="530" y="345" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#e9d5ff">eBGP</text>
+<text x="1070" y="345" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="17" fill="#e9d5ff">eBGP</text>
+<rect x="250" y="620" width="1100" height="140" rx="14" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="800.0" y="686.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">AS-PATH 示例：[X, AS3, AS2]</text>
+<text x="800.0" y="714.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#cbd5e1">收到这个 AS-PATH 的路由器知道：去 X 要经过 AS3、AS2</text>
+<text x="50" y="840" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">AS-PATH 中不能出现重复 AS 号：AS3 收到已经包含 AS3 的路由，就丢弃，防止兜圈。</text>
+<text x="50" y="880" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">BGP 使用 TCP 179；四种报文：OPEN、UPDATE、NOTIFICATION、KEEPALIVE。</text>
+<text x="50" y="920" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="20" fill="#cbd5e1">选路顺序（课件口径）：本地偏好最高 → AS 跳数最小 → 热土豆 → BGP ID 最小；MED 在热土豆之前，用于邻居 AS 指定入口。</text>
+<text x="50" y="955" font-family="PingFang SC, Hiragino Sans GB, Heiti SC, sans-serif" font-size="18" fill="#94a3b8">iBGP 在 AS 内传播外部路由，eBGP 在 AS 之间交换；eBGP 学到的可传给 iBGP，iBGP 学到的不能再传给另一个 iBGP。</text>
+</svg>
